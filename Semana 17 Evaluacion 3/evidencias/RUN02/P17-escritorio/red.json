@@ -1,0 +1,1503 @@
+[
+  {
+    "hora": "2026-11-29T18:58:50-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "ee60141c8a5c4a17a60c4aff6c64f7cd",
+    "cabeceras_respuesta": {
+      "x-request-id": "ee60141c8a5c4a17a60c4aff6c64f7cd",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "ee60141c8a5c4a17a60c4aff6c64f7cd"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:50-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "e2b1641f337841529a100ec0cd35231f",
+    "cabeceras_respuesta": {
+      "x-request-id": "e2b1641f337841529a100ec0cd35231f",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "e2b1641f337841529a100ec0cd35231f"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:51-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 200,
+    "x_request_id": "228c8c411d044758a2dfa56d586c1aad",
+    "cabeceras_respuesta": {
+      "x-request-id": "228c8c411d044758a2dfa56d586c1aad",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "username": "ana",
+      "password": "[oculto]"
+    },
+    "respuesta": {
+      "user_id": "USR-001",
+      "username": "ana",
+      "roles": [
+        "user"
+      ],
+      "expires_in": 1799
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:51-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "ab0eb2d1505b475bb3eb20a1b03ee700",
+    "cabeceras_respuesta": {
+      "x-request-id": "ab0eb2d1505b475bb3eb20a1b03ee700",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-001",
+        "nombre": "Ana Perez",
+        "email": "ana@example.com",
+        "telefono": "+56911111111",
+        "direccion": "Av. Siempre Viva 742",
+        "comuna": "Providencia"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:51-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "c712b0f2f77e4151bc422aa078be619e",
+    "cabeceras_respuesta": {
+      "x-request-id": "c712b0f2f77e4151bc422aa078be619e",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-001",
+      "username": "ana",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:51-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/products/choco-1",
+    "estado": 200,
+    "x_request_id": "c89407e83e3644459d6c31f08c2ad770",
+    "cabeceras_respuesta": {
+      "x-request-id": "c89407e83e3644459d6c31f08c2ad770",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "product": {
+        "id": "choco-1",
+        "nombre": "Torta tres leches de chocolate",
+        "descripcion": "Bizcocho húmedo bañado en tres leches con cobertura de chocolate.",
+        "precio": 15800,
+        "categoria": "De leche",
+        "stock": 20,
+        "disponible": true,
+        "tags": [
+          "cumpleaños",
+          "para compartir"
+        ],
+        "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop",
+        "imagenes": [
+          "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+        ],
+        "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+        "alergenos": [
+          "gluten",
+          "huevo",
+          "lácteos"
+        ]
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:51-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/products?tamano=50",
+    "estado": 200,
+    "x_request_id": "0383ff1c60864189820f742b02554cfe",
+    "cabeceras_respuesta": {
+      "x-request-id": "0383ff1c60864189820f742b02554cfe",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "products": [
+        {
+          "id": "choco-1",
+          "nombre": "Torta tres leches de chocolate",
+          "descripcion": "Bizcocho húmedo bañado en tres leches con cobertura de chocolate.",
+          "precio": 15800,
+          "categoria": "De leche",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "cumpleaños",
+            "para compartir"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-2",
+          "nombre": "Torta frutos del bosque",
+          "descripcion": "Bizcocho de vainilla, crema chantilly y frutos rojos frescos.",
+          "precio": 16600,
+          "categoria": "De leche",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "frutal",
+            "para compartir"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-3",
+          "nombre": "Torta de cumpleaños",
+          "descripcion": "Personalizable con mensaje y color a elección.",
+          "precio": 17900,
+          "categoria": "De leche",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "cumpleaños",
+            "para compartir",
+            "personalizable"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-4",
+          "nombre": "Caja de cupcakes surtidos",
+          "descripcion": "Chocolate, red velvet y limón. Caja de 3 unidades.",
+          "precio": 6500,
+          "categoria": "Postres",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "para regalar"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, mantequilla, azúcar, chocolate",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-5",
+          "nombre": "Brownie de chocolate 70%",
+          "descripcion": "Chocolate 70% cacao con nueces tostadas.",
+          "precio": 4200,
+          "categoria": "Amargo",
+          "stock": 18,
+          "disponible": true,
+          "tags": [
+            "con nueces",
+            "individual",
+            "intenso"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "chocolate 70% cacao, azúcar, manteca de cacao",
+          "alergenos": [
+            "lácteos",
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-6",
+          "nombre": "Torta red velvet",
+          "descripcion": "Bizcocho aterciopelado con relleno de queso crema y toque de cacao.",
+          "precio": 18500,
+          "categoria": "De leche",
+          "stock": 18,
+          "disponible": true,
+          "tags": [
+            "cumpleaños",
+            "para compartir"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-7",
+          "nombre": "Alfajores bañados en chocolate",
+          "descripcion": "Alfajores artesanales rellenos de manjar, bañados en chocolate con leche.",
+          "precio": 5200,
+          "categoria": "De leche",
+          "stock": 19,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "para regalar"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-8",
+          "nombre": "Barra chocolate amargo 85%",
+          "descripcion": "Chocolate 85% cacao de origen único, intenso y sin relleno.",
+          "precio": 4800,
+          "categoria": "Amargo",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "intenso"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "chocolate 70% cacao, azúcar, manteca de cacao",
+          "alergenos": [
+            "lácteos",
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-9",
+          "nombre": "Trufas de chocolate amargo",
+          "descripcion": "Trufas artesanales con ganache 70% cacao y cobertura amarga.",
+          "precio": 6900,
+          "categoria": "Amargo",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "intenso",
+            "para regalar"
+          ],
+          "imagen": "img/servicio-cocteles.jpg",
+          "imagenes": [
+            "img/servicio-cocteles.jpg"
+          ],
+          "ingredientes": "chocolate 70% cacao, azúcar, manteca de cacao",
+          "alergenos": [
+            "lácteos",
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-10",
+          "nombre": "Torta vegana de chocolate",
+          "descripcion": "Bizcocho 100% plant-based con ganache vegano, sin huevo ni lácteos.",
+          "precio": 19900,
+          "categoria": "Vegana",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "para compartir",
+            "sin huevo",
+            "sin lácteos"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina sin gluten, bebida vegetal, aceite, cacao, azúcar de coco",
+          "alergenos": [
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-11",
+          "nombre": "Brownie vegano sin gluten",
+          "descripcion": "Brownie húmedo con harina de almendras, sin gluten, huevo ni lácteos.",
+          "precio": 4700,
+          "categoria": "Vegana",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "sin gluten",
+            "sin huevo",
+            "sin lácteos"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina sin gluten, bebida vegetal, aceite, cacao, azúcar de coco",
+          "alergenos": []
+        },
+        {
+          "id": "choco-12",
+          "nombre": "Chocolate sin azúcar con stevia",
+          "descripcion": "Barra de chocolate endulzada con stevia, ideal para un consumo más consciente.",
+          "precio": 5500,
+          "categoria": "Sin azúcar",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "chocolate 70% cacao, stevia, eritritol",
+          "alergenos": [
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-13",
+          "nombre": "Bombones sin azúcar surtidos",
+          "descripcion": "Caja de bombones rellenos endulzados con maltitol, sin azúcar añadida.",
+          "precio": 7200,
+          "categoria": "Sin azúcar",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "para regalar"
+          ],
+          "imagen": "img/servicio-cocteles.jpg",
+          "imagenes": [
+            "img/servicio-cocteles.jpg"
+          ],
+          "ingredientes": "chocolate 70% cacao, stevia, eritritol",
+          "alergenos": [
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-14",
+          "nombre": "Caja por mayor 50 chocolates",
+          "descripcion": "Caja al por mayor con 50 chocolates surtidos, ideal para eventos y revendedores.",
+          "precio": 45000,
+          "categoria": "Por mayor",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "eventos",
+            "para regalar"
+          ],
+          "imagen": "img/servicio-regalos.png",
+          "imagenes": [
+            "img/servicio-regalos.png"
+          ],
+          "ingredientes": "",
+          "alergenos": []
+        },
+        {
+          "id": "choco-15",
+          "nombre": "Pack por mayor 100 mini brownies",
+          "descripcion": "Pack al por mayor de 100 mini brownies individuales, precio especial por volumen.",
+          "precio": 62000,
+          "categoria": "Por mayor",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "eventos",
+            "para compartir"
+          ],
+          "imagen": "img/servicio-regalos.png",
+          "imagenes": [
+            "img/servicio-regalos.png"
+          ],
+          "ingredientes": "",
+          "alergenos": []
+        }
+      ],
+      "total": 15,
+      "pagina": 1,
+      "tamano": 50
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:51-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "2299dbad1d2a4c3aac142253ba30a211",
+    "cabeceras_respuesta": {
+      "x-request-id": "2299dbad1d2a4c3aac142253ba30a211",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-001",
+      "username": "ana",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:52-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/products?tamano=50",
+    "estado": 200,
+    "x_request_id": "791c82a8be3a48298640d71fb0d64e1d",
+    "cabeceras_respuesta": {
+      "x-request-id": "791c82a8be3a48298640d71fb0d64e1d",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "products": [
+        {
+          "id": "choco-1",
+          "nombre": "Torta tres leches de chocolate",
+          "descripcion": "Bizcocho húmedo bañado en tres leches con cobertura de chocolate.",
+          "precio": 15800,
+          "categoria": "De leche",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "cumpleaños",
+            "para compartir"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-2",
+          "nombre": "Torta frutos del bosque",
+          "descripcion": "Bizcocho de vainilla, crema chantilly y frutos rojos frescos.",
+          "precio": 16600,
+          "categoria": "De leche",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "frutal",
+            "para compartir"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-3",
+          "nombre": "Torta de cumpleaños",
+          "descripcion": "Personalizable con mensaje y color a elección.",
+          "precio": 17900,
+          "categoria": "De leche",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "cumpleaños",
+            "para compartir",
+            "personalizable"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-4",
+          "nombre": "Caja de cupcakes surtidos",
+          "descripcion": "Chocolate, red velvet y limón. Caja de 3 unidades.",
+          "precio": 6500,
+          "categoria": "Postres",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "para regalar"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, mantequilla, azúcar, chocolate",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-5",
+          "nombre": "Brownie de chocolate 70%",
+          "descripcion": "Chocolate 70% cacao con nueces tostadas.",
+          "precio": 4200,
+          "categoria": "Amargo",
+          "stock": 18,
+          "disponible": true,
+          "tags": [
+            "con nueces",
+            "individual",
+            "intenso"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "chocolate 70% cacao, azúcar, manteca de cacao",
+          "alergenos": [
+            "lácteos",
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-6",
+          "nombre": "Torta red velvet",
+          "descripcion": "Bizcocho aterciopelado con relleno de queso crema y toque de cacao.",
+          "precio": 18500,
+          "categoria": "De leche",
+          "stock": 18,
+          "disponible": true,
+          "tags": [
+            "cumpleaños",
+            "para compartir"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-7",
+          "nombre": "Alfajores bañados en chocolate",
+          "descripcion": "Alfajores artesanales rellenos de manjar, bañados en chocolate con leche.",
+          "precio": 5200,
+          "categoria": "De leche",
+          "stock": 19,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "para regalar"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-8",
+          "nombre": "Barra chocolate amargo 85%",
+          "descripcion": "Chocolate 85% cacao de origen único, intenso y sin relleno.",
+          "precio": 4800,
+          "categoria": "Amargo",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "intenso"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "chocolate 70% cacao, azúcar, manteca de cacao",
+          "alergenos": [
+            "lácteos",
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-9",
+          "nombre": "Trufas de chocolate amargo",
+          "descripcion": "Trufas artesanales con ganache 70% cacao y cobertura amarga.",
+          "precio": 6900,
+          "categoria": "Amargo",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "intenso",
+            "para regalar"
+          ],
+          "imagen": "img/servicio-cocteles.jpg",
+          "imagenes": [
+            "img/servicio-cocteles.jpg"
+          ],
+          "ingredientes": "chocolate 70% cacao, azúcar, manteca de cacao",
+          "alergenos": [
+            "lácteos",
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-10",
+          "nombre": "Torta vegana de chocolate",
+          "descripcion": "Bizcocho 100% plant-based con ganache vegano, sin huevo ni lácteos.",
+          "precio": 19900,
+          "categoria": "Vegana",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "para compartir",
+            "sin huevo",
+            "sin lácteos"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina sin gluten, bebida vegetal, aceite, cacao, azúcar de coco",
+          "alergenos": [
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-11",
+          "nombre": "Brownie vegano sin gluten",
+          "descripcion": "Brownie húmedo con harina de almendras, sin gluten, huevo ni lácteos.",
+          "precio": 4700,
+          "categoria": "Vegana",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "sin gluten",
+            "sin huevo",
+            "sin lácteos"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina sin gluten, bebida vegetal, aceite, cacao, azúcar de coco",
+          "alergenos": []
+        },
+        {
+          "id": "choco-12",
+          "nombre": "Chocolate sin azúcar con stevia",
+          "descripcion": "Barra de chocolate endulzada con stevia, ideal para un consumo más consciente.",
+          "precio": 5500,
+          "categoria": "Sin azúcar",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "chocolate 70% cacao, stevia, eritritol",
+          "alergenos": [
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-13",
+          "nombre": "Bombones sin azúcar surtidos",
+          "descripcion": "Caja de bombones rellenos endulzados con maltitol, sin azúcar añadida.",
+          "precio": 7200,
+          "categoria": "Sin azúcar",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "para regalar"
+          ],
+          "imagen": "img/servicio-cocteles.jpg",
+          "imagenes": [
+            "img/servicio-cocteles.jpg"
+          ],
+          "ingredientes": "chocolate 70% cacao, stevia, eritritol",
+          "alergenos": [
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-14",
+          "nombre": "Caja por mayor 50 chocolates",
+          "descripcion": "Caja al por mayor con 50 chocolates surtidos, ideal para eventos y revendedores.",
+          "precio": 45000,
+          "categoria": "Por mayor",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "eventos",
+            "para regalar"
+          ],
+          "imagen": "img/servicio-regalos.png",
+          "imagenes": [
+            "img/servicio-regalos.png"
+          ],
+          "ingredientes": "",
+          "alergenos": []
+        },
+        {
+          "id": "choco-15",
+          "nombre": "Pack por mayor 100 mini brownies",
+          "descripcion": "Pack al por mayor de 100 mini brownies individuales, precio especial por volumen.",
+          "precio": 62000,
+          "categoria": "Por mayor",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "eventos",
+            "para compartir"
+          ],
+          "imagen": "img/servicio-regalos.png",
+          "imagenes": [
+            "img/servicio-regalos.png"
+          ],
+          "ingredientes": "",
+          "alergenos": []
+        }
+      ],
+      "total": 15,
+      "pagina": 1,
+      "tamano": 50
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:52-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "0deedb4f7b694e61a7d48e6daaf32fd4",
+    "cabeceras_respuesta": {
+      "x-request-id": "0deedb4f7b694e61a7d48e6daaf32fd4",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-001",
+      "username": "ana",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:53-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/products/choco-1",
+    "estado": 200,
+    "x_request_id": "f8514d0b21ae4d6e80446ed7a0411acd",
+    "cabeceras_respuesta": {
+      "x-request-id": "f8514d0b21ae4d6e80446ed7a0411acd",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "product": {
+        "id": "choco-1",
+        "nombre": "Torta tres leches de chocolate",
+        "descripcion": "Bizcocho húmedo bañado en tres leches con cobertura de chocolate.",
+        "precio": 15800,
+        "categoria": "De leche",
+        "stock": 20,
+        "disponible": true,
+        "tags": [
+          "cumpleaños",
+          "para compartir"
+        ],
+        "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop",
+        "imagenes": [
+          "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+        ],
+        "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+        "alergenos": [
+          "gluten",
+          "huevo",
+          "lácteos"
+        ]
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:53-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/products?tamano=50",
+    "estado": 200,
+    "x_request_id": "ad45ab834f86443b8c4cd3d147cd76e5",
+    "cabeceras_respuesta": {
+      "x-request-id": "ad45ab834f86443b8c4cd3d147cd76e5",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "products": [
+        {
+          "id": "choco-1",
+          "nombre": "Torta tres leches de chocolate",
+          "descripcion": "Bizcocho húmedo bañado en tres leches con cobertura de chocolate.",
+          "precio": 15800,
+          "categoria": "De leche",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "cumpleaños",
+            "para compartir"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-2",
+          "nombre": "Torta frutos del bosque",
+          "descripcion": "Bizcocho de vainilla, crema chantilly y frutos rojos frescos.",
+          "precio": 16600,
+          "categoria": "De leche",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "frutal",
+            "para compartir"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-3",
+          "nombre": "Torta de cumpleaños",
+          "descripcion": "Personalizable con mensaje y color a elección.",
+          "precio": 17900,
+          "categoria": "De leche",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "cumpleaños",
+            "para compartir",
+            "personalizable"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-4",
+          "nombre": "Caja de cupcakes surtidos",
+          "descripcion": "Chocolate, red velvet y limón. Caja de 3 unidades.",
+          "precio": 6500,
+          "categoria": "Postres",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "para regalar"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, mantequilla, azúcar, chocolate",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-5",
+          "nombre": "Brownie de chocolate 70%",
+          "descripcion": "Chocolate 70% cacao con nueces tostadas.",
+          "precio": 4200,
+          "categoria": "Amargo",
+          "stock": 18,
+          "disponible": true,
+          "tags": [
+            "con nueces",
+            "individual",
+            "intenso"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "chocolate 70% cacao, azúcar, manteca de cacao",
+          "alergenos": [
+            "lácteos",
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-6",
+          "nombre": "Torta red velvet",
+          "descripcion": "Bizcocho aterciopelado con relleno de queso crema y toque de cacao.",
+          "precio": 18500,
+          "categoria": "De leche",
+          "stock": 18,
+          "disponible": true,
+          "tags": [
+            "cumpleaños",
+            "para compartir"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-7",
+          "nombre": "Alfajores bañados en chocolate",
+          "descripcion": "Alfajores artesanales rellenos de manjar, bañados en chocolate con leche.",
+          "precio": 5200,
+          "categoria": "De leche",
+          "stock": 19,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "para regalar"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-8",
+          "nombre": "Barra chocolate amargo 85%",
+          "descripcion": "Chocolate 85% cacao de origen único, intenso y sin relleno.",
+          "precio": 4800,
+          "categoria": "Amargo",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "intenso"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "chocolate 70% cacao, azúcar, manteca de cacao",
+          "alergenos": [
+            "lácteos",
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-9",
+          "nombre": "Trufas de chocolate amargo",
+          "descripcion": "Trufas artesanales con ganache 70% cacao y cobertura amarga.",
+          "precio": 6900,
+          "categoria": "Amargo",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "intenso",
+            "para regalar"
+          ],
+          "imagen": "img/servicio-cocteles.jpg",
+          "imagenes": [
+            "img/servicio-cocteles.jpg"
+          ],
+          "ingredientes": "chocolate 70% cacao, azúcar, manteca de cacao",
+          "alergenos": [
+            "lácteos",
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-10",
+          "nombre": "Torta vegana de chocolate",
+          "descripcion": "Bizcocho 100% plant-based con ganache vegano, sin huevo ni lácteos.",
+          "precio": 19900,
+          "categoria": "Vegana",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "para compartir",
+            "sin huevo",
+            "sin lácteos"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina sin gluten, bebida vegetal, aceite, cacao, azúcar de coco",
+          "alergenos": [
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-11",
+          "nombre": "Brownie vegano sin gluten",
+          "descripcion": "Brownie húmedo con harina de almendras, sin gluten, huevo ni lácteos.",
+          "precio": 4700,
+          "categoria": "Vegana",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "sin gluten",
+            "sin huevo",
+            "sin lácteos"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina sin gluten, bebida vegetal, aceite, cacao, azúcar de coco",
+          "alergenos": []
+        },
+        {
+          "id": "choco-12",
+          "nombre": "Chocolate sin azúcar con stevia",
+          "descripcion": "Barra de chocolate endulzada con stevia, ideal para un consumo más consciente.",
+          "precio": 5500,
+          "categoria": "Sin azúcar",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "chocolate 70% cacao, stevia, eritritol",
+          "alergenos": [
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-13",
+          "nombre": "Bombones sin azúcar surtidos",
+          "descripcion": "Caja de bombones rellenos endulzados con maltitol, sin azúcar añadida.",
+          "precio": 7200,
+          "categoria": "Sin azúcar",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "para regalar"
+          ],
+          "imagen": "img/servicio-cocteles.jpg",
+          "imagenes": [
+            "img/servicio-cocteles.jpg"
+          ],
+          "ingredientes": "chocolate 70% cacao, stevia, eritritol",
+          "alergenos": [
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-14",
+          "nombre": "Caja por mayor 50 chocolates",
+          "descripcion": "Caja al por mayor con 50 chocolates surtidos, ideal para eventos y revendedores.",
+          "precio": 45000,
+          "categoria": "Por mayor",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "eventos",
+            "para regalar"
+          ],
+          "imagen": "img/servicio-regalos.png",
+          "imagenes": [
+            "img/servicio-regalos.png"
+          ],
+          "ingredientes": "",
+          "alergenos": []
+        },
+        {
+          "id": "choco-15",
+          "nombre": "Pack por mayor 100 mini brownies",
+          "descripcion": "Pack al por mayor de 100 mini brownies individuales, precio especial por volumen.",
+          "precio": 62000,
+          "categoria": "Por mayor",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "eventos",
+            "para compartir"
+          ],
+          "imagen": "img/servicio-regalos.png",
+          "imagenes": [
+            "img/servicio-regalos.png"
+          ],
+          "ingredientes": "",
+          "alergenos": []
+        }
+      ],
+      "total": 15,
+      "pagina": 1,
+      "tamano": 50
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:53-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "e66536aec5dd4c9f8378177cd9d91db3",
+    "cabeceras_respuesta": {
+      "x-request-id": "e66536aec5dd4c9f8378177cd9d91db3",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-001",
+      "username": "ana",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:54-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "08d1ae71cccb4918bc7813ff8fddfacd",
+    "cabeceras_respuesta": {
+      "x-request-id": "08d1ae71cccb4918bc7813ff8fddfacd",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-001",
+      "username": "ana",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:54-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "8547482083894660b288a3910b9dc093",
+    "cabeceras_respuesta": {
+      "x-request-id": "8547482083894660b288a3910b9dc093",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-001",
+      "username": "ana",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:54-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "dc743b8f459045788116ba945dd769f9",
+    "cabeceras_respuesta": {
+      "x-request-id": "dc743b8f459045788116ba945dd769f9",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-001",
+        "nombre": "Ana Perez",
+        "email": "ana@example.com",
+        "telefono": "+56911111111",
+        "direccion": "Av. Siempre Viva 742",
+        "comuna": "Providencia"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:56-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "069e1a91783a48749a16b81d1461b719",
+    "cabeceras_respuesta": {
+      "x-request-id": "069e1a91783a48749a16b81d1461b719",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-001",
+      "username": "ana",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:56-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "c79e660c4751441db6eb2d41589d9b0f",
+    "cabeceras_respuesta": {
+      "x-request-id": "c79e660c4751441db6eb2d41589d9b0f",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-001",
+      "username": "ana",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:56-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "ce9c6baa1e484a3faae9525d3444d055",
+    "cabeceras_respuesta": {
+      "x-request-id": "ce9c6baa1e484a3faae9525d3444d055",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-001",
+        "nombre": "Ana Perez",
+        "email": "ana@example.com",
+        "telefono": "+56911111111",
+        "direccion": "Av. Siempre Viva 742",
+        "comuna": "Providencia"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:56-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/graphql",
+    "estado": 200,
+    "x_request_id": "71e5a4d96c40400f9be9dc6e72bd9bfd",
+    "cabeceras_respuesta": {
+      "x-request-id": "71e5a4d96c40400f9be9dc6e72bd9bfd",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "query": "query { misPedidos(tamano: 20) { total pedidos { id estado entrega comuna total creado metodoPago\n    items { nombre cantidad productoId producto { imagen } }\n    pago { id estado metodo } } } }",
+      "variables": {}
+    },
+    "respuesta": {
+      "data": {
+        "misPedidos": {
+          "total": 2,
+          "pedidos": [
+            {
+              "id": 1003,
+              "estado": "pendiente_pago",
+              "entrega": "retiro",
+              "comuna": "",
+              "total": 10400,
+              "creado": "2026-11-29 21:57:54",
+              "metodoPago": "tarjeta",
+              "items": [
+                {
+                  "nombre": "Alfajores bañados en chocolate",
+                  "cantidad": 2,
+                  "productoId": "choco-7",
+                  "producto": {
+                    "imagen": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop"
+                  }
+                }
+              ],
+              "pago": null
+            },
+            {
+              "id": 1001,
+              "estado": "pagado",
+              "entrega": "retiro",
+              "comuna": "",
+              "total": 15800,
+              "creado": "2026-11-29 21:57:54",
+              "metodoPago": "tarjeta",
+              "items": [
+                {
+                  "nombre": "Torta tres leches de chocolate",
+                  "cantidad": 1,
+                  "productoId": "choco-1",
+                  "producto": {
+                    "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+                  }
+                }
+              ],
+              "pago": {
+                "id": "PAY-SEED-1001",
+                "estado": "aprobado",
+                "metodo": "tarjeta"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "error": null
+  }
+]

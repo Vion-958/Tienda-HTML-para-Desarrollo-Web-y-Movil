@@ -1,0 +1,461 @@
+[
+  {
+    "hora": "2026-11-29T18:56:05-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "09cf6863e8444573b9e47922dd106625",
+    "cabeceras_respuesta": {
+      "x-request-id": "09cf6863e8444573b9e47922dd106625",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "09cf6863e8444573b9e47922dd106625"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:56:05-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "700a0fdbd3834f43951e0dd2195c96e6",
+    "cabeceras_respuesta": {
+      "x-request-id": "700a0fdbd3834f43951e0dd2195c96e6",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "700a0fdbd3834f43951e0dd2195c96e6"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:56:06-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 200,
+    "x_request_id": "db135b49a05a4a849e9175394b2d022c",
+    "cabeceras_respuesta": {
+      "x-request-id": "db135b49a05a4a849e9175394b2d022c",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "username": "ana",
+      "password": "[oculto]"
+    },
+    "respuesta": {
+      "user_id": "USR-001",
+      "username": "ana",
+      "roles": [
+        "user"
+      ],
+      "expires_in": 1799
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:56:06-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "130426d8a38944a39340a4ad57022e53",
+    "cabeceras_respuesta": {
+      "x-request-id": "130426d8a38944a39340a4ad57022e53",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-001",
+        "nombre": "Ana Perez",
+        "email": "ana@example.com",
+        "telefono": "+56911111111",
+        "direccion": "Av. Siempre Viva 742",
+        "comuna": "Providencia"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:56:06-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/graphql",
+    "estado": 200,
+    "x_request_id": "0d013c0772aa457e8f5b71de232f141d",
+    "cabeceras_respuesta": {
+      "x-request-id": "0d013c0772aa457e8f5b71de232f141d",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "query": "query { misPedidos(tamano: 20) { total pedidos { id estado entrega comuna total creado metodoPago\n    items { nombre cantidad productoId producto { imagen } }\n    pago { id estado metodo } } } }",
+      "variables": {}
+    },
+    "respuesta": {
+      "data": {
+        "misPedidos": {
+          "total": 2,
+          "pedidos": [
+            {
+              "id": 1003,
+              "estado": "pendiente_pago",
+              "entrega": "retiro",
+              "comuna": "",
+              "total": 10400,
+              "creado": "2026-11-29 21:55:30",
+              "metodoPago": "tarjeta",
+              "items": [
+                {
+                  "nombre": "Alfajores bañados en chocolate",
+                  "cantidad": 2,
+                  "productoId": "choco-7",
+                  "producto": {
+                    "imagen": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop"
+                  }
+                }
+              ],
+              "pago": null
+            },
+            {
+              "id": 1001,
+              "estado": "pagado",
+              "entrega": "retiro",
+              "comuna": "",
+              "total": 15800,
+              "creado": "2026-11-29 21:55:30",
+              "metodoPago": "tarjeta",
+              "items": [
+                {
+                  "nombre": "Torta tres leches de chocolate",
+                  "cantidad": 1,
+                  "productoId": "choco-1",
+                  "producto": {
+                    "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+                  }
+                }
+              ],
+              "pago": {
+                "id": "PAY-SEED-1001",
+                "estado": "aprobado",
+                "metodo": "tarjeta"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:56:06-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "1051622218314ff1a2f02b7c4ec3f006",
+    "cabeceras_respuesta": {
+      "x-request-id": "1051622218314ff1a2f02b7c4ec3f006",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-001",
+      "username": "ana",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:56:06-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "15beaf31bb5b4cfc82af1575235d18e8",
+    "cabeceras_respuesta": {
+      "x-request-id": "15beaf31bb5b4cfc82af1575235d18e8",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-001",
+      "username": "ana",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:56:06-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "c7a34ba5a6934dae92eff3d26658f56e",
+    "cabeceras_respuesta": {
+      "x-request-id": "c7a34ba5a6934dae92eff3d26658f56e",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-001",
+        "nombre": "Ana Perez",
+        "email": "ana@example.com",
+        "telefono": "+56911111111",
+        "direccion": "Av. Siempre Viva 742",
+        "comuna": "Providencia"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:56:06-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/graphql",
+    "estado": 200,
+    "x_request_id": "a4aba33cac4f45a68a95147a9a1e1afe",
+    "cabeceras_respuesta": {
+      "x-request-id": "a4aba33cac4f45a68a95147a9a1e1afe",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "query": "query { misPedidos(tamano: 20) { total pedidos { id estado entrega comuna total creado metodoPago\n    items { nombre cantidad productoId producto { imagen } }\n    pago { id estado metodo } } } }",
+      "variables": {}
+    },
+    "respuesta": {
+      "data": {
+        "misPedidos": {
+          "total": 2,
+          "pedidos": [
+            {
+              "id": 1003,
+              "estado": "pendiente_pago",
+              "entrega": "retiro",
+              "comuna": "",
+              "total": 10400,
+              "creado": "2026-11-29 21:55:30",
+              "metodoPago": "tarjeta",
+              "items": [
+                {
+                  "nombre": "Alfajores bañados en chocolate",
+                  "cantidad": 2,
+                  "productoId": "choco-7",
+                  "producto": {
+                    "imagen": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop"
+                  }
+                }
+              ],
+              "pago": null
+            },
+            {
+              "id": 1001,
+              "estado": "pagado",
+              "entrega": "retiro",
+              "comuna": "",
+              "total": 15800,
+              "creado": "2026-11-29 21:55:30",
+              "metodoPago": "tarjeta",
+              "items": [
+                {
+                  "nombre": "Torta tres leches de chocolate",
+                  "cantidad": 1,
+                  "productoId": "choco-1",
+                  "producto": {
+                    "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+                  }
+                }
+              ],
+              "pago": null
+            }
+          ]
+        }
+      },
+      "errors": [
+        {
+          "message": "payments no disponible",
+          "locations": [
+            {
+              "line": 3,
+              "column": 5
+            }
+          ],
+          "path": [
+            "misPedidos",
+            "pedidos",
+            0,
+            "pago"
+          ]
+        },
+        {
+          "message": "payments no disponible",
+          "locations": [
+            {
+              "line": 3,
+              "column": 5
+            }
+          ],
+          "path": [
+            "misPedidos",
+            "pedidos",
+            1,
+            "pago"
+          ]
+        }
+      ]
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:56:07-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "defc163c16024fb1a3b25c017644a330",
+    "cabeceras_respuesta": {
+      "x-request-id": "defc163c16024fb1a3b25c017644a330",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-001",
+      "username": "ana",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:56:07-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "8dc282d1e1884196aeb88afad5427608",
+    "cabeceras_respuesta": {
+      "x-request-id": "8dc282d1e1884196aeb88afad5427608",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-001",
+      "username": "ana",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:56:07-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "bfc97fce603d41e7903111b2a49e3df0",
+    "cabeceras_respuesta": {
+      "x-request-id": "bfc97fce603d41e7903111b2a49e3df0",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-001",
+        "nombre": "Ana Perez",
+        "email": "ana@example.com",
+        "telefono": "+56911111111",
+        "direccion": "Av. Siempre Viva 742",
+        "comuna": "Providencia"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:56:07-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/graphql",
+    "estado": 200,
+    "x_request_id": "71f73e9453854412aa262fe246338d26",
+    "cabeceras_respuesta": {
+      "x-request-id": "71f73e9453854412aa262fe246338d26",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "query": "query { misPedidos(tamano: 20) { total pedidos { id estado entrega comuna total creado metodoPago\n    items { nombre cantidad productoId producto { imagen } }\n    pago { id estado metodo } } } }",
+      "variables": {}
+    },
+    "respuesta": {
+      "data": {
+        "misPedidos": {
+          "total": 2,
+          "pedidos": [
+            {
+              "id": 1003,
+              "estado": "pendiente_pago",
+              "entrega": "retiro",
+              "comuna": "",
+              "total": 10400,
+              "creado": "2026-11-29 21:55:30",
+              "metodoPago": "tarjeta",
+              "items": [
+                {
+                  "nombre": "Alfajores bañados en chocolate",
+                  "cantidad": 2,
+                  "productoId": "choco-7",
+                  "producto": {
+                    "imagen": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop"
+                  }
+                }
+              ],
+              "pago": null
+            },
+            {
+              "id": 1001,
+              "estado": "pagado",
+              "entrega": "retiro",
+              "comuna": "",
+              "total": 15800,
+              "creado": "2026-11-29 21:55:30",
+              "metodoPago": "tarjeta",
+              "items": [
+                {
+                  "nombre": "Torta tres leches de chocolate",
+                  "cantidad": 1,
+                  "productoId": "choco-1",
+                  "producto": {
+                    "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+                  }
+                }
+              ],
+              "pago": {
+                "id": "PAY-SEED-1001",
+                "estado": "aprobado",
+                "metodo": "tarjeta"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "error": null
+  }
+]

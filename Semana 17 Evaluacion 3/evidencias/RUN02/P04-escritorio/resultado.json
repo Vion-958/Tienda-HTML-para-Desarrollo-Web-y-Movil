@@ -1,0 +1,110 @@
+{
+  "prueba": "P04",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA04",
+  "inicio": "2026-11-29T18:58:11-03:00",
+  "fin": "2026-11-29T18:58:14-03:00",
+  "estado": "fallida",
+  "esperado": "Interfaz: tras el reintento, el pedido queda registrado. Datos: un solo pedido visible y una sola reserva para ese carrito.",
+  "observado": "un solo pedido para el carrito: esperado 1, observado 2 pedido(s): [1008, 1009]; una sola reserva de stock: esperado 1, observado 2",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r02ecli",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "detalle de choco-5 cargado",
+      "esperado": "botón de cantidad visible",
+      "observado": "botón de cantidad visible",
+      "ok": true
+    },
+    {
+      "criterio": "formulario de contacto visible",
+      "esperado": "#contactPanel visible",
+      "observado": "#contactPanel visible",
+      "ok": true
+    },
+    {
+      "criterio": "perfil precargado",
+      "esperado": "correo precargado desde clients",
+      "observado": "correo precargado desde clients",
+      "ok": true
+    },
+    {
+      "criterio": "el navegador informa un error tras el corte",
+      "esperado": "mensaje de error en el carrito",
+      "observado": "mensaje de error en el carrito",
+      "ok": true
+    },
+    {
+      "criterio": "el reintento termina",
+      "esperado": "«pendiente de pago»",
+      "observado": "«pendiente de pago»",
+      "ok": true
+    },
+    {
+      "criterio": "un solo pedido para el carrito",
+      "esperado": "1",
+      "observado": "2 pedido(s): [1008, 1009]",
+      "ok": false
+    },
+    {
+      "criterio": "una sola reserva de stock",
+      "esperado": "1",
+      "observado": "2",
+      "ok": false
+    }
+  ],
+  "notas": [
+    "mensaje tras el corte: No pudimos crear el pedido. Intenta de nuevo."
+  ],
+  "evidencias": [
+    "RUN02-E022",
+    "RUN02-E023",
+    "RUN02-E024",
+    "RUN02-E025",
+    "RUN02-E026",
+    "RUN02-E027"
+  ],
+  "x_request_ids": [
+    "0c47d63736dd4a05ae48e49cd1668983",
+    "2b816d34caa748699d64dfc8a6c70b29",
+    "2e910ac7fccf4a72aedefa65d7106b22",
+    "3c1ed42a98cd4cfe97f4c52054148cb3",
+    "51c2780744e0441d9726a7c7a0879272",
+    "58ff5ff8b32347a2b3023a26b6218d7c",
+    "621962a1462a4d3abd55be2f35b18ff1",
+    "71c321e5b67940a08fc48a14cb16641f",
+    "71d5b17261564949a605bc78921f67eb",
+    "811b31ed7bb947b4bf775c0aeb37cd7d",
+    "856d7a85c8f44879a600eb37b47293cc",
+    "b6a98a51094545a39b9ac97f9313f75d",
+    "ca063c05948c49ed8e8e303869c344e5",
+    "ce8c6b1d872b460b8e7eb28766d15d71",
+    "e806ec80c9514d9a94f42051be932ba8",
+    "ec216d5d7d5d4a769f988b6b0db88a44"
+  ],
+  "referencias": [
+    "3c1ed42a98cd4cfe97f4c52054148cb3",
+    "71c321e5b67940a08fc48a14cb16641f",
+    "71d5b17261564949a605bc78921f67eb",
+    "811b31ed7bb947b4bf775c0aeb37cd7d",
+    "PAY-7975B1AEFD7D",
+    "b6a98a51094545a39b9ac97f9313f75d",
+    "ce8c6b1d872b460b8e7eb28766d15d71",
+    "pedido=1008",
+    "pedido=1009"
+  ],
+  "motivo": ""
+}

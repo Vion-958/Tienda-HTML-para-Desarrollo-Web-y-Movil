@@ -1,0 +1,137 @@
+{
+  "prueba": "P08",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA08",
+  "inicio": "2026-11-29T18:56:00-03:00",
+  "fin": "2026-11-29T18:56:03-03:00",
+  "estado": "fallida",
+  "esperado": "Interfaz: «Cancelado» y pago «Anulado». Contrato: POST /api/orders/{id}/cancel 200. Datos: pedido cancelado, reserva liberada, stock devuelto, pago anulado, evento registrado.",
+  "observado": "pago anulado: esperado anulado, observado ['pendiente']",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r01ecli",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "pedido pendiente visible",
+      "esperado": "Pendiente de pago",
+      "observado": "Pendiente de pago",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje de cancelación",
+      "esperado": "«Pedido #1012 cancelado»",
+      "observado": "«Pedido #1012 cancelado»",
+      "ok": true
+    },
+    {
+      "criterio": "fila «Cancelado»",
+      "esperado": "Cancelado",
+      "observado": "Cancelado",
+      "ok": true
+    },
+    {
+      "criterio": "pago «Anulado»",
+      "esperado": "Anulado",
+      "observado": "Anulado",
+      "ok": true
+    },
+    {
+      "criterio": "persiste al recargar",
+      "esperado": "Cancelado",
+      "observado": "Cancelado",
+      "ok": true
+    },
+    {
+      "criterio": "pedido cancelado en orders",
+      "esperado": "cancelado",
+      "observado": "cancelado",
+      "ok": true
+    },
+    {
+      "criterio": "evento de cancelación registrado",
+      "esperado": "pendiente_pago → cancelado",
+      "observado": "[(None, 'pendiente_pago'), ('pendiente_pago', 'cancelado')]",
+      "ok": true
+    },
+    {
+      "criterio": "reserva liberada",
+      "esperado": "liberada",
+      "observado": "['liberada']",
+      "ok": true
+    },
+    {
+      "criterio": "stock devuelto",
+      "esperado": "20",
+      "observado": "20",
+      "ok": true
+    },
+    {
+      "criterio": "pago anulado",
+      "esperado": "anulado",
+      "observado": "['pendiente']",
+      "ok": false
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN01-E044",
+    "RUN01-E045",
+    "RUN01-E046",
+    "RUN01-E047",
+    "RUN01-E048",
+    "RUN01-E049"
+  ],
+  "x_request_ids": [
+    "08374109ebe54e40ab97f5488dd69dbf",
+    "10f6e277b6dc4fa1b4f0e35b55d972cd",
+    "1552b9c65dce4eacbcbe9f996c206669",
+    "2e31e52673384cda8aaf32958de0fcaa",
+    "2ff2696218bc451c95076723e6cba7c5",
+    "4e7c6644f3ad4dcba001d246f8a2c3e5",
+    "5281c6db7f9946b9a62d408f93702a9e",
+    "620e4d39306642f48f7800044979c940",
+    "683b67218e2f4adf85a3af7fa020e41b",
+    "8d531ce8cf0446478721bfd1cdb9bc97",
+    "8ffb6801038646c6a63f993554b7750c",
+    "95a27135d5b54fa59c5d3665eeaa8d19",
+    "a279eddcec5d4858b3295df0abe19543",
+    "ab078cd9f59148b9b1652e5b005efb0f",
+    "b3db517265264d5c8bea29d3b71fba09",
+    "bd52e3eb545c4a3b98ace6ae0836e161",
+    "d9fc4202416f465bb5ac5e87cbc6cc4d",
+    "dfb2991479004dcb98e99e012f7ee863",
+    "e2187ae823d04ec98e081ebd13e900b8",
+    "e9c69f6eb99a428597a6a896d604c122",
+    "f269c4721fbf43e59aa15446df84133a",
+    "f89b6c67f5d44088a125eb76463d61f9",
+    "fdc94402c056441b99b6277b912834a6"
+  ],
+  "referencias": [
+    "08374109ebe54e40ab97f5488dd69dbf",
+    "10f6e277b6dc4fa1b4f0e35b55d972cd",
+    "2e31e52673384cda8aaf32958de0fcaa",
+    "2ff2696218bc451c95076723e6cba7c5",
+    "PAY-44A13D2D7459",
+    "PAY-5AF0C2075D94",
+    "PAY-9C82B3033156",
+    "PAY-E1E7AD4B1C1D",
+    "PAY-F83637453C6C",
+    "e9c69f6eb99a428597a6a896d604c122",
+    "f269c4721fbf43e59aa15446df84133a",
+    "f89b6c67f5d44088a125eb76463d61f9",
+    "pedido=1012"
+  ],
+  "motivo": ""
+}

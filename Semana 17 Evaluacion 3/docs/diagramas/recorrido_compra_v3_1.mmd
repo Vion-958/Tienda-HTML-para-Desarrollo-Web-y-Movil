@@ -1,0 +1,41 @@
+sequenceDiagram
+    autonumber
+    actor C as Cliente (navegador)
+    participant S as Sitio PHP
+    participant G as API Gateway
+    participant A as Auth Service
+    participant V as Vault
+    participant O as orders
+    participant I as inventory
+    participant P as payments
+    participant W as Webpay Plus (Transbank, integracion)
+    participant DB as PostgreSQL
+    C->>G: GET /carrito.php
+    G->>S: pagina
+    C->>G: POST /api/orders + Idempotency-Key (cookie de sesion)
+    G->>A: POST /introspect (credencial de Vault secret/gateway)
+    A->>DB: SELECT sesiones (esquema auth)
+    A-->>G: sesion valida, roles
+    G->>O: POST /orders (X-Request-ID, credencial token_orders)
+    O->>V: lee secret/orders (cache 30 s)
+    O->>DB: INSERT pedidos (estado creando, clave)
+    O->>I: POST /internal/reservations (token_inventory)
+    I->>DB: UPDATE productos, INSERT reservas
+    O->>DB: INSERT pedido_items, UPDATE pedidos pendiente_pago
+    O-->>G: 201 pedido (un reintento con la misma clave devuelve el mismo)
+    C->>G: POST /api/payments
+    G->>P: POST /payments
+    P->>W: POST transactions (buy_order = pago, monto)
+    W-->>P: token, url
+    P-->>C: redirect_url + token_ws (POST)
+    C->>W: formulario de pago (tarjeta de prueba)
+    W-->>C: POST al retorno con token_ws
+    C->>G: POST /api/payments/webpay/retorno (S23)
+    G->>P: retorno
+    P->>W: PUT transactions/{token} (confirmar)
+    W-->>P: AUTHORIZED, response_code 0, monto, orden
+    P->>DB: UPDATE pagos aprobado
+    P->>O: POST /internal/orders/{id}/paid
+    O->>DB: UPDATE pedidos pagado
+    P-->>C: 303 a cuenta.php
+    C->>G: POST /api/graphql (Mis pedidos)

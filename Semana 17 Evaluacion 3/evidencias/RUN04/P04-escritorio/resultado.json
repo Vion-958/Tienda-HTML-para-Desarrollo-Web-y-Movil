@@ -1,0 +1,107 @@
+{
+  "prueba": "P04",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA04",
+  "inicio": "2026-11-29T19:20:30-03:00",
+  "fin": "2026-11-29T19:20:33-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: tras el reintento, el pedido queda registrado. Datos: un solo pedido visible y una sola reserva para ese carrito.",
+  "observado": "Se cumplieron las 8 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r04ecli",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "detalle de choco-5 cargado",
+      "esperado": "botón de cantidad visible",
+      "observado": "botón de cantidad visible",
+      "ok": true
+    },
+    {
+      "criterio": "formulario de contacto visible",
+      "esperado": "#contactPanel visible",
+      "observado": "#contactPanel visible",
+      "ok": true
+    },
+    {
+      "criterio": "perfil precargado",
+      "esperado": "correo precargado desde clients",
+      "observado": "correo precargado desde clients",
+      "ok": true
+    },
+    {
+      "criterio": "el navegador informa un error tras el corte",
+      "esperado": "mensaje de error en el carrito",
+      "observado": "mensaje de error en el carrito",
+      "ok": true
+    },
+    {
+      "criterio": "el reintento termina",
+      "esperado": "«pendiente de pago»",
+      "observado": "«pendiente de pago»",
+      "ok": true
+    },
+    {
+      "criterio": "un solo pedido para el carrito",
+      "esperado": "1",
+      "observado": "1 pedido(s): [1008]",
+      "ok": true
+    },
+    {
+      "criterio": "una sola reserva de stock",
+      "esperado": "1",
+      "observado": "1",
+      "ok": true
+    }
+  ],
+  "notas": [
+    "mensaje tras el corte: No pudimos confirmar si tu pedido quedó registrado. Vuelve a pulsar «Confirmar y pagar»: no se creará un pedido duplicado."
+  ],
+  "evidencias": [
+    "RUN04-E022",
+    "RUN04-E023",
+    "RUN04-E024",
+    "RUN04-E025",
+    "RUN04-E026",
+    "RUN04-E027"
+  ],
+  "x_request_ids": [
+    "1540d3b855f54b73a8d28d90def7386b",
+    "1ac18793038644a6b90637c9672eb313",
+    "24a44130e2264febb50744849f7ec7b0",
+    "259830dbd2264fce8141e4e73c94d384",
+    "2da7350f12ec4dccafed6a1f00ceee88",
+    "405f887caa12452a9de002c9f6fab4c6",
+    "5b68984d79ae4ad7860fee8eeee81246",
+    "5c2c84e123b94b1b910ae96fb8008c11",
+    "67e1d07ea4f64ad8964c23ca910549ed",
+    "7b53dd5368764f0e98bdfa7bf59c63d0",
+    "950b1246d83b495d8e42d6ecaf03416b",
+    "95b69d13730a42ada47e0d9bfab91099",
+    "aec80f1ac9cb406883e2315016fd29ab",
+    "b2c654c599e44e43808c5953f026a770",
+    "bd75f1ea66574536b150645f0653ddde"
+  ],
+  "referencias": [
+    "1540d3b855f54b73a8d28d90def7386b",
+    "5c2c84e123b94b1b910ae96fb8008c11",
+    "67e1d07ea4f64ad8964c23ca910549ed",
+    "7b53dd5368764f0e98bdfa7bf59c63d0",
+    "PAY-AD0066A7F928",
+    "aec80f1ac9cb406883e2315016fd29ab",
+    "pedido=1008"
+  ],
+  "motivo": ""
+}

@@ -1,0 +1,144 @@
+{
+  "prueba": "P20",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA22",
+  "inicio": "2026-11-29T19:25:30-03:00",
+  "fin": "2026-11-29T19:25:33-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: «Transferencia confirmada» y «En preparación». Contrato: 409 en el salto. Datos: pago aprobado y eventos en orden.",
+  "observado": "Se cumplieron las 10 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r05mcli",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "sesión iniciada como ernesto",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "pedido en Gestión de pedidos",
+      "esperado": "botón «Confirmar transferencia»",
+      "observado": "botón «Confirmar transferencia»",
+      "ok": true
+    },
+    {
+      "criterio": "transferencia confirmada",
+      "esperado": "«Transferencia confirmada…»",
+      "observado": "«Transferencia confirmada…»",
+      "ok": true
+    },
+    {
+      "criterio": "botón Preparar",
+      "esperado": "«Preparar»",
+      "observado": "«Preparar»",
+      "ok": true
+    },
+    {
+      "criterio": "pedido en preparación",
+      "esperado": "En preparación",
+      "observado": "En preparación",
+      "ok": true
+    },
+    {
+      "criterio": "transición inválida rechazada",
+      "esperado": "409",
+      "observado": "409",
+      "ok": true
+    },
+    {
+      "criterio": "pedido en_preparacion en orders",
+      "esperado": "en_preparacion",
+      "observado": "en_preparacion",
+      "ok": true
+    },
+    {
+      "criterio": "pago aprobado en payments",
+      "esperado": "aprobado",
+      "observado": "['aprobado']",
+      "ok": true
+    },
+    {
+      "criterio": "eventos registrados con el actor",
+      "esperado": "pendiente_pago → pagado → en_preparacion",
+      "observado": "['pendiente_pago', 'pagado', 'en_preparacion']",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN05-E226",
+    "RUN05-E227",
+    "RUN05-E228",
+    "RUN05-E229",
+    "RUN05-E230"
+  ],
+  "x_request_ids": [
+    "07a8f36c642e4ccf919dc7879743f7af",
+    "3165a5efb4c84ad7bfe49f4f3030d4b1",
+    "3786fc97e5154aa49a361a8f4ffeddc4",
+    "4b48e2df843543cba61a1b9e4fc4d839",
+    "4e896699fe5e453c89303848b77dea2a",
+    "4f94e28172fb47ecbdf80e90881ee05e",
+    "51672a177a794f3bb26efc1365a5b6a4",
+    "5abc9514b87e4894b1c9e98f29380867",
+    "661775ae97e54f659931ec03d1da3a2b",
+    "745ddb9a85974d4897665332df5e15ee",
+    "79edffd5679a452ba854730d7ab1bbec",
+    "a333bc1f26844f86a12b04e13869b0d3",
+    "a989afd6106b43ba83f31da437fa314f",
+    "ad92b0700245408689a5dbe07e4e5fc1",
+    "ad9d4e7d81b6422f8add6da84708ccab",
+    "b572fcf706de47668c595618a79f4c33",
+    "bcb0fe5f79f9472db76e287f0c7848cb",
+    "cf56012a216e40128635e9bfe39a9655",
+    "e573348f31854e97b0a07676af2432f5",
+    "ee96d1346cfe421c985fd219131440c0",
+    "f2987957bebb4f77963166f12358f233",
+    "fcae5672c0a0430e860aab4432d0592a"
+  ],
+  "referencias": [
+    "07a8f36c642e4ccf919dc7879743f7af",
+    "3165a5efb4c84ad7bfe49f4f3030d4b1",
+    "4b48e2df843543cba61a1b9e4fc4d839",
+    "4f94e28172fb47ecbdf80e90881ee05e",
+    "51672a177a794f3bb26efc1365a5b6a4",
+    "745ddb9a85974d4897665332df5e15ee",
+    "PAY-2E8F59A80869",
+    "PAY-33A1DEB36F56",
+    "PAY-46C3E890F72C",
+    "PAY-52F7D0F5CC4C",
+    "PAY-58F90E6E9405",
+    "PAY-5A7A065A513A",
+    "PAY-6073AD2AB23B",
+    "PAY-670602B8A928",
+    "PAY-B0C7306DFFD0",
+    "PAY-BE5F5586B1FA",
+    "PAY-C5EAA002AA79",
+    "PAY-C989A0B8C0BC",
+    "a989afd6106b43ba83f31da437fa314f",
+    "ad92b0700245408689a5dbe07e4e5fc1",
+    "bcb0fe5f79f9472db76e287f0c7848cb",
+    "f2987957bebb4f77963166f12358f233",
+    "fcae5672c0a0430e860aab4432d0592a",
+    "pedido=1021"
+  ],
+  "motivo": ""
+}

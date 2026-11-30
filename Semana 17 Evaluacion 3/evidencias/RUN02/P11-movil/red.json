@@ -1,0 +1,214 @@
+[
+  {
+    "hora": "2026-11-29T18:59:36-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "a9898c5336514315bcfee079bc3b78e6",
+    "cabeceras_respuesta": {
+      "x-request-id": "a9898c5336514315bcfee079bc3b78e6",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "a9898c5336514315bcfee079bc3b78e6"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:59:36-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "10eca5a0863f424d81674103db723b71",
+    "cabeceras_respuesta": {
+      "x-request-id": "10eca5a0863f424d81674103db723b71",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "10eca5a0863f424d81674103db723b71"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:59:36-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 200,
+    "x_request_id": "e1cc37b2a43a49a0a41642e6369e8491",
+    "cabeceras_respuesta": {
+      "x-request-id": "e1cc37b2a43a49a0a41642e6369e8491",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "username": "ana",
+      "password": "[oculto]"
+    },
+    "respuesta": {
+      "user_id": "USR-001",
+      "username": "ana",
+      "roles": [
+        "user"
+      ],
+      "expires_in": 1799
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:59:36-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "a986d61f5a574a018bad129b841f627c",
+    "cabeceras_respuesta": {
+      "x-request-id": "a986d61f5a574a018bad129b841f627c",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-001",
+        "nombre": "Ana Perez",
+        "email": "ana@example.com",
+        "telefono": "+56911111111",
+        "direccion": "Av. Siempre Viva 742",
+        "comuna": "Providencia"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:59:37-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/graphql",
+    "estado": 200,
+    "x_request_id": "c9c4cca4334749a487d6e832be91258f",
+    "cabeceras_respuesta": {
+      "x-request-id": "c9c4cca4334749a487d6e832be91258f",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "query": "query { misPedidos(tamano: 20) { total pedidos { id estado entrega comuna total creado metodoPago\n    items { nombre cantidad productoId producto { imagen } }\n    pago { id estado metodo } } } }",
+      "variables": {}
+    },
+    "respuesta": {
+      "data": {
+        "misPedidos": {
+          "total": 2,
+          "pedidos": [
+            {
+              "id": 1003,
+              "estado": "pendiente_pago",
+              "entrega": "retiro",
+              "comuna": "",
+              "total": 10400,
+              "creado": "2026-11-29 21:57:54",
+              "metodoPago": "tarjeta",
+              "items": [
+                {
+                  "nombre": "Alfajores bañados en chocolate",
+                  "cantidad": 2,
+                  "productoId": "choco-7",
+                  "producto": {
+                    "imagen": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop"
+                  }
+                }
+              ],
+              "pago": null
+            },
+            {
+              "id": 1001,
+              "estado": "pagado",
+              "entrega": "retiro",
+              "comuna": "",
+              "total": 15800,
+              "creado": "2026-11-29 21:57:54",
+              "metodoPago": "tarjeta",
+              "items": [
+                {
+                  "nombre": "Torta tres leches de chocolate",
+                  "cantidad": 1,
+                  "productoId": "choco-1",
+                  "producto": {
+                    "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+                  }
+                }
+              ],
+              "pago": {
+                "id": "PAY-SEED-1001",
+                "estado": "aprobado",
+                "metodo": "tarjeta"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:59:37-03:00",
+    "origen": "api",
+    "metodo": "POST",
+    "ruta": "/api/graphql",
+    "estado": 200,
+    "x_request_id": "6b7f7491d8054debbf6f1f20548ef6b9",
+    "cabeceras_respuesta": {
+      "content-type": "application/json",
+      "x-request-id": "6b7f7491d8054debbf6f1f20548ef6b9"
+    },
+    "enviado": {
+      "query": "query { a0: misPedidos(tamano: 1) { total } a1: misPedidos(tamano: 1) { total } a2: misPedidos(tamano: 1) { total } a3: misPedidos(tamano: 1) { total } a4: misPedidos(tamano: 1) { total } a5: misPedidos(tamano: 1) { total } a6: misPedidos(tamano: 1) { total } a7: misPedidos(tamano: 1) { total } a8: misPedidos(tamano: 1) { total } a9: misPedidos(tamano: 1) { total } a10: misPedidos(tamano: 1) { total } a11: misPedidos(tamano: 1) { total } }"
+    },
+    "respuesta": {
+      "data": null,
+      "errors": [
+        {
+          "message": "12 aliases found. Allowed: 10"
+        }
+      ]
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:59:37-03:00",
+    "origen": "api",
+    "metodo": "POST",
+    "ruta": "/api/graphql",
+    "estado": 200,
+    "x_request_id": "8122a4669dc847e3bde08db63e1a868b",
+    "cabeceras_respuesta": {
+      "content-type": "application/json",
+      "x-request-id": "8122a4669dc847e3bde08db63e1a868b"
+    },
+    "enviado": {
+      "query": "query { pedidosAdmin(tamano: 5) { total } }"
+    },
+    "respuesta": {
+      "data": null,
+      "errors": [
+        {
+          "message": "Se requiere el rol admin",
+          "locations": [
+            {
+              "line": 1,
+              "column": 9
+            }
+          ],
+          "path": [
+            "pedidosAdmin"
+          ]
+        }
+      ]
+    },
+    "error": null
+  }
+]

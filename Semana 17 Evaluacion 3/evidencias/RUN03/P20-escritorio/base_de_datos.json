@@ -1,0 +1,50 @@
+[
+  {
+    "hora": "2026-11-29T19:18:25-03:00",
+    "descripcion": "Pedido",
+    "consulta": "SELECT estado FROM orders.pedidos WHERE id = %s",
+    "parametros": [
+      1004
+    ],
+    "filas": [
+      {
+        "estado": "en_preparacion"
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T19:18:25-03:00",
+    "descripcion": "Pago",
+    "consulta": "SELECT estado FROM payments.pagos WHERE pedido_id = %s",
+    "parametros": [
+      1004
+    ],
+    "filas": [
+      {
+        "estado": "aprobado"
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T19:18:25-03:00",
+    "descripcion": "Eventos",
+    "consulta": "SELECT estado_nuevo, actor FROM orders.pedido_eventos WHERE pedido_id = %s ORDER BY id",
+    "parametros": [
+      1004
+    ],
+    "filas": [
+      {
+        "estado_nuevo": "pendiente_pago",
+        "actor": "USR-3D77BC"
+      },
+      {
+        "estado_nuevo": "pagado",
+        "actor": "payments"
+      },
+      {
+        "estado_nuevo": "en_preparacion",
+        "actor": "USR-003"
+      }
+    ]
+  }
+]

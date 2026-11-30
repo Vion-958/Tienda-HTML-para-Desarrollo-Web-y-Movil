@@ -1,0 +1,78 @@
+{
+  "prueba": "P15",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA15",
+  "inicio": "2026-11-29T18:57:35-03:00",
+  "fin": "2026-11-29T18:57:37-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: sin secciones de admin. Contrato: 403. Datos: 1003 sin cambios.",
+  "observado": "Se cumplieron las 5 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como ana",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "sin secciones de administración",
+      "esperado": "ocultas",
+      "observado": "ocultas",
+      "ok": true
+    },
+    {
+      "criterio": "GET /api/admin/orders: 403",
+      "esperado": "403",
+      "observado": "403",
+      "ok": true
+    },
+    {
+      "criterio": "PATCH estado de 1003: 403",
+      "esperado": "403",
+      "observado": "403",
+      "ok": true
+    },
+    {
+      "criterio": "1003 sin cambios",
+      "esperado": "[{'estado': 'pendiente_pago', 'actualizado': '2026-11-29 21:55:30'}]",
+      "observado": "[{'estado': 'pendiente_pago', 'actualizado': '2026-11-29 21:55:30'}]",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN01-E178",
+    "RUN01-E179",
+    "RUN01-E180",
+    "RUN01-E181",
+    "RUN01-E182"
+  ],
+  "x_request_ids": [
+    "0103b403c10a44d5b5eb3cf44ae0e553",
+    "1ce8df67171b433e8777aebc1483ea89",
+    "671aed29cc854dd285c96e72686cb966",
+    "6eaf099eced24c27b9e94b3b7344eaae",
+    "ad94960dd4c94173886215e77959aa6c",
+    "d9c9338188444723b916697c4bbc9128",
+    "e45c1e33044a4a339bfd0226afd5a722"
+  ],
+  "referencias": [
+    "0103b403c10a44d5b5eb3cf44ae0e553",
+    "6eaf099eced24c27b9e94b3b7344eaae",
+    "ad94960dd4c94173886215e77959aa6c"
+  ],
+  "motivo": ""
+}

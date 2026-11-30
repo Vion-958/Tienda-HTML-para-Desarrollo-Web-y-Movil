@@ -1,0 +1,121 @@
+{
+  "prueba": "P02",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA02",
+  "inicio": "2026-11-29T19:23:08-03:00",
+  "fin": "2026-11-29T19:23:12-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: «No hay stock suficiente…» y carrito conservado. Contrato: POST /api/orders 409. Datos: sin pedido nuevo visible; stock igual al que dejó el otro cliente.",
+  "observado": "Se cumplieron las 10 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r05ecli",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "detalle de choco-4 cargado",
+      "esperado": "botón de cantidad visible",
+      "observado": "botón de cantidad visible",
+      "ok": true
+    },
+    {
+      "criterio": "sesión iniciada como r05eotr",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "formulario de contacto visible",
+      "esperado": "#contactPanel visible",
+      "observado": "#contactPanel visible",
+      "ok": true
+    },
+    {
+      "criterio": "perfil precargado",
+      "esperado": "correo precargado desde clients",
+      "observado": "correo precargado desde clients",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje de falta de stock",
+      "esperado": "«No hay stock suficiente…»",
+      "observado": "«No hay stock suficiente…»",
+      "ok": true
+    },
+    {
+      "criterio": "POST /api/orders responde 409",
+      "esperado": "409",
+      "observado": "409",
+      "ok": true
+    },
+    {
+      "criterio": "no se crea un pedido visible",
+      "esperado": "1",
+      "observado": "1",
+      "ok": true
+    },
+    {
+      "criterio": "stock sin cambios por el intento rechazado",
+      "esperado": "19",
+      "observado": "19",
+      "ok": true
+    },
+    {
+      "criterio": "el carrito se conserva",
+      "esperado": "choco-4 en el carrito",
+      "observado": "1",
+      "ok": true
+    }
+  ],
+  "notas": [
+    "carrito con 20 unidades de choco-4 (todo el stock disponible)",
+    "otro cliente creó el pedido 1005 (201) antes de la confirmación"
+  ],
+  "evidencias": [
+    "RUN05-E009",
+    "RUN05-E010",
+    "RUN05-E011",
+    "RUN05-E012",
+    "RUN05-E013"
+  ],
+  "x_request_ids": [
+    "04f7c605535949f09947741f05e5d316",
+    "2f1c0a4ff72648c39d512ffdf627b89b",
+    "556c185eb232431180df2f4a638665e1",
+    "5aa58b1e2c7d475d88293b5229829ed7",
+    "737cb1de1447428893a9a5ffd31006c7",
+    "78d8ffdb824746608a76e8a1ffe18e91",
+    "7ba03f93dd2f4e8eb437c78902811709",
+    "82080aab9dbd49ae89f1af653d058429",
+    "82859619d8e94522bef0abb50a0ba6f0",
+    "b4e08d0ae1a94e368585821e43f9e0d0",
+    "ba5d72ff680e483a9fa0a6952c193eb5",
+    "caaa556789284c878aabfd89d4f8472f",
+    "e1296de7dbb54e5fb5f6fd49d254d0ca",
+    "ede21fdd91194a6997140cab2c0ed009",
+    "f48f863fe0fb483aa973c9d254a5de94",
+    "f52f1fba71a946e09d1bb4a76d3011b9",
+    "f8ee67d749304152a3c0a7bdfe722f6e",
+    "f9a3ae3068184d8eb0dcf91175c38439",
+    "fd1e6827e78743d7afee898dbf51b6df"
+  ],
+  "referencias": [
+    "b4e08d0ae1a94e368585821e43f9e0d0",
+    "caaa556789284c878aabfd89d4f8472f",
+    "ede21fdd91194a6997140cab2c0ed009",
+    "f52f1fba71a946e09d1bb4a76d3011b9",
+    "f8ee67d749304152a3c0a7bdfe722f6e"
+  ],
+  "motivo": ""
+}

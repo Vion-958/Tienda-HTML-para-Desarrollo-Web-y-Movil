@@ -1,0 +1,33 @@
+[
+  {
+    "hora": "2026-11-29T19:24:43-03:00",
+    "descripcion": "Pedidos visibles de ana",
+    "consulta": "SELECT id, estado, total FROM orders.pedidos WHERE user_id = 'USR-001' AND estado NOT IN ('creando', 'fallido')",
+    "parametros": [],
+    "filas": [
+      {
+        "id": 1001,
+        "estado": "pagado",
+        "total": 15800
+      },
+      {
+        "id": 1003,
+        "estado": "pendiente_pago",
+        "total": 10400
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T19:24:43-03:00",
+    "descripcion": "Pagos de ana",
+    "consulta": "SELECT id, pedido_id, estado FROM payments.pagos WHERE user_id = 'USR-001'",
+    "parametros": [],
+    "filas": [
+      {
+        "id": "PAY-SEED-1001",
+        "pedido_id": 1001,
+        "estado": "aprobado"
+      }
+    ]
+  }
+]

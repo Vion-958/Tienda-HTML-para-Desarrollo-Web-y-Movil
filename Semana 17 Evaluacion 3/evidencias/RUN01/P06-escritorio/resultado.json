@@ -1,0 +1,133 @@
+{
+  "prueba": "P06",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA06",
+  "inicio": "2026-11-29T18:55:54-03:00",
+  "fin": "2026-11-29T18:55:58-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: mensaje comprensible y carrito intacto; luego «pendiente de pago». Contrato: 503 y luego 201. Datos: sin pedido visible ni reserva durante el fallo; un pedido tras recuperarse.",
+  "observado": "Se cumplieron las 12 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r01ecli",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "detalle de choco-7 cargado",
+      "esperado": "botón de cantidad visible",
+      "observado": "botón de cantidad visible",
+      "ok": true
+    },
+    {
+      "criterio": "formulario de contacto visible",
+      "esperado": "#contactPanel visible",
+      "observado": "#contactPanel visible",
+      "ok": true
+    },
+    {
+      "criterio": "perfil precargado",
+      "esperado": "correo precargado desde clients",
+      "observado": "correo precargado desde clients",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje comprensible",
+      "esperado": "mensaje sobre la verificación de stock",
+      "observado": "mensaje sobre la verificación de stock",
+      "ok": true
+    },
+    {
+      "criterio": "POST /api/orders responde 503",
+      "esperado": "503",
+      "observado": "503",
+      "ok": true
+    },
+    {
+      "criterio": "el carrito se conserva",
+      "esperado": "1",
+      "observado": "1",
+      "ok": true
+    },
+    {
+      "criterio": "sin pedido visible durante el fallo",
+      "esperado": "4",
+      "observado": "4",
+      "ok": true
+    },
+    {
+      "criterio": "sin stock apartado por el intento fallido",
+      "esperado": "0",
+      "observado": "0",
+      "ok": true
+    },
+    {
+      "criterio": "la compra se completa tras recuperar inventory",
+      "esperado": "«pendiente de pago»",
+      "observado": "«pendiente de pago»",
+      "ok": true
+    },
+    {
+      "criterio": "un pedido nuevo tras recuperarse",
+      "esperado": "5",
+      "observado": "5",
+      "ok": true
+    },
+    {
+      "criterio": "stock de choco-7 baja en 1",
+      "esperado": "19",
+      "observado": "19",
+      "ok": true
+    }
+  ],
+  "notas": [
+    "2026-11-29T18:55:55-03:00 preparación del fallo: inventory detenido",
+    "mensaje con inventory detenido: No pudimos verificar el stock. Intenta de nuevo en unos minutos.",
+    "2026-11-29T18:55:56-03:00 inventory levantado de nuevo"
+  ],
+  "evidencias": [
+    "RUN01-E033",
+    "RUN01-E034",
+    "RUN01-E035",
+    "RUN01-E036",
+    "RUN01-E037",
+    "RUN01-E038"
+  ],
+  "x_request_ids": [
+    "0a749dc0408f4187a1c361333ba68a22",
+    "0e80463b20914e64a17c5e905878e14d",
+    "3ff26c1007bc40aaa30df95ff29e5545",
+    "421bbb77172744afa4eccc178d398010",
+    "440c2c1cf2814f53a8008c184afea9a3",
+    "489779ad732049b3a54e53398a44da15",
+    "4ad368524290410d979a2ef9082f5163",
+    "78e91bfdc0c94658ae08bac342fc3758",
+    "97fb02802f1e40fd851f1096701127ba",
+    "9f18d96326934208a2096588377f2920",
+    "d274edadbf2343f29927235e04d116ca",
+    "df3044925a1546a3899f8b49ec22f70b",
+    "f4c334ea0de4434cb49c70cf2a026328",
+    "fdc94402c056441b99b6277b912834a6",
+    "ffee77fb78154fe389bcfd55cff57de1"
+  ],
+  "referencias": [
+    "0e80463b20914e64a17c5e905878e14d",
+    "3ff26c1007bc40aaa30df95ff29e5545",
+    "440c2c1cf2814f53a8008c184afea9a3",
+    "489779ad732049b3a54e53398a44da15",
+    "PAY-9C82B3033156",
+    "fdc94402c056441b99b6277b912834a6",
+    "pedido=1011"
+  ],
+  "motivo": ""
+}

@@ -1,0 +1,75 @@
+2026-11-29 19:25:11,748 clients rid=- Vault: leido secret/clients v1 (cache de 30 s)
+2026-11-29 19:25:11,831 clients rid=- BD postgres clients: lista (postgresql://127.0.0.1:5433/postgres, esquema clients)
+INFO:     Started server process [16363]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9103 (Press CTRL+C to quit)
+2026-11-29 19:25:12,058 clients rid=9e6c759c6aec4152b72cd33a0abcbb0c Vault secret/clients v1: credencial de gateway verificada -> permitido
+2026-11-29 19:25:12,061 clients rid=9e6c759c6aec4152b72cd33a0abcbb0c BD postgres clients: SELECT clientes (0 filas)
+2026-11-29 19:25:12,061 clients rid=9e6c759c6aec4152b72cd33a0abcbb0c BD postgres clients: INSERT clientes (1 filas)
+2026-11-29 19:25:12,062 clients rid=9e6c759c6aec4152b72cd33a0abcbb0c BD postgres clients: SELECT clientes (1 filas)
+2026-11-29 19:25:12,063 clients perfil actualizado user=USR-6414C8
+2026-11-29 19:25:12,063 clients rid=9e6c759c6aec4152b72cd33a0abcbb0c caller=gateway PUT /clients/me -> 200 9ms
+2026-11-29 19:25:14,023 clients rid=8b9f5067828849e7bb48aa20252b2a9d Vault secret/clients v1: credencial de gateway verificada -> permitido
+2026-11-29 19:25:14,025 clients rid=8b9f5067828849e7bb48aa20252b2a9d BD postgres clients: SELECT clientes (1 filas)
+2026-11-29 19:25:14,026 clients rid=8b9f5067828849e7bb48aa20252b2a9d caller=gateway GET /clients/me -> 200 4ms
+2026-11-29 19:25:18,360 clients rid=1cb65baaaa824114917e987cca819d22 Vault secret/clients v1: credencial de gateway verificada -> permitido
+2026-11-29 19:25:18,362 clients rid=1cb65baaaa824114917e987cca819d22 BD postgres clients: SELECT clientes (1 filas)
+2026-11-29 19:25:18,363 clients rid=1cb65baaaa824114917e987cca819d22 caller=gateway GET /clients/me -> 200 3ms
+2026-11-29 19:25:19,696 clients rid=fa245a191a4c4136ba84f1c25f6bd92d Vault secret/clients v1: credencial de gateway verificada -> permitido
+2026-11-29 19:25:19,699 clients rid=fa245a191a4c4136ba84f1c25f6bd92d BD postgres clients: SELECT clientes (1 filas)
+2026-11-29 19:25:19,699 clients rid=fa245a191a4c4136ba84f1c25f6bd92d caller=gateway GET /clients/me -> 200 3ms
+2026-11-29 19:25:24,182 clients rid=a8bcc324c2604036b6abf06daeeacfeb Vault secret/clients v1: credencial de gateway verificada -> permitido
+2026-11-29 19:25:24,189 clients rid=a8bcc324c2604036b6abf06daeeacfeb BD postgres clients: INSERT solicitudes (1 filas)
+2026-11-29 19:25:24,194 clients solicitud recibida id=4 tipo=cotizacion
+2026-11-29 19:25:24,194 clients rid=a8bcc324c2604036b6abf06daeeacfeb caller=gateway POST /solicitudes -> 201 15ms
+2026-11-29 19:25:26,360 clients rid=6095f6957fec4bd8ad75256138abb85f Vault secret/clients v1: credencial de gateway verificada -> permitido
+2026-11-29 19:25:26,365 clients rid=6095f6957fec4bd8ad75256138abb85f BD postgres clients: INSERT solicitudes (1 filas)
+2026-11-29 19:25:26,366 clients solicitud recibida id=5 tipo=contacto
+2026-11-29 19:25:26,366 clients rid=6095f6957fec4bd8ad75256138abb85f caller=gateway POST /solicitudes -> 201 7ms
+2026-11-29 19:25:27,229 clients rid=95d8b287bb2d4084aa0daf0ea17254c3 Vault secret/clients v1: credencial de gateway verificada -> permitido
+2026-11-29 19:25:27,237 clients rid=ffc7674f04374f9f8940fe60412e23d3 Vault secret/clients v1: credencial de gateway verificada -> permitido
+2026-11-29 19:25:27,238 clients rid=ffc7674f04374f9f8940fe60412e23d3 BD postgres clients: SELECT solicitudes (4 filas)
+2026-11-29 19:25:27,239 clients rid=ffc7674f04374f9f8940fe60412e23d3 caller=gateway GET /admin/solicitudes -> 200 2ms
+2026-11-29 19:25:27,242 clients rid=95d8b287bb2d4084aa0daf0ea17254c3 BD postgres clients: SELECT clientes (1 filas)
+2026-11-29 19:25:27,242 clients rid=95d8b287bb2d4084aa0daf0ea17254c3 caller=gateway GET /clients/me -> 200 16ms
+2026-11-29 19:25:27,307 clients rid=ec327e556a5642cba50281112430f151 Vault secret/clients v1: credencial de graphql verificada -> permitido
+2026-11-29 19:25:27,311 clients rid=ec327e556a5642cba50281112430f151 BD postgres clients: SELECT clientes (6 filas)
+2026-11-29 19:25:27,311 clients rid=ec327e556a5642cba50281112430f151 caller=graphql GET /internal/clients -> 200 6ms
+2026-11-29 19:25:28,234 clients rid=e75f538c8d4b44188072ba39fd80dadb Vault secret/clients v1: credencial de gateway verificada -> permitido
+2026-11-29 19:25:28,236 clients rid=e75f538c8d4b44188072ba39fd80dadb BD postgres clients: UPDATE solicitudes (1 filas)
+2026-11-29 19:25:28,237 clients rid=e75f538c8d4b44188072ba39fd80dadb caller=gateway PATCH /admin/solicitudes/4 -> 200 4ms
+2026-11-29 19:25:28,250 clients rid=38793964fb2c45adb9faaf62bad00dae Vault secret/clients v1: credencial de gateway verificada -> permitido
+2026-11-29 19:25:28,251 clients rid=38793964fb2c45adb9faaf62bad00dae BD postgres clients: SELECT solicitudes (4 filas)
+2026-11-29 19:25:28,251 clients rid=38793964fb2c45adb9faaf62bad00dae caller=gateway GET /admin/solicitudes -> 200 2ms
+2026-11-29 19:25:30,658 clients rid=5abc9514b87e4894b1c9e98f29380867 Vault secret/clients v1: credencial de gateway verificada -> permitido
+2026-11-29 19:25:30,663 clients rid=5abc9514b87e4894b1c9e98f29380867 BD postgres clients: SELECT clientes (1 filas)
+2026-11-29 19:25:30,664 clients rid=5abc9514b87e4894b1c9e98f29380867 caller=gateway GET /clients/me -> 200 6ms
+2026-11-29 19:25:31,298 clients rid=cf56012a216e40128635e9bfe39a9655 Vault secret/clients v1: credencial de gateway verificada -> permitido
+2026-11-29 19:25:31,298 clients rid=b572fcf706de47668c595618a79f4c33 Vault secret/clients v1: credencial de gateway verificada -> permitido
+2026-11-29 19:25:31,299 clients rid=cf56012a216e40128635e9bfe39a9655 BD postgres clients: SELECT clientes (1 filas)
+2026-11-29 19:25:31,300 clients rid=cf56012a216e40128635e9bfe39a9655 caller=gateway GET /clients/me -> 200 7ms
+2026-11-29 19:25:31,304 clients rid=b572fcf706de47668c595618a79f4c33 BD postgres clients: SELECT solicitudes (4 filas)
+2026-11-29 19:25:31,320 clients rid=b572fcf706de47668c595618a79f4c33 caller=gateway GET /admin/solicitudes -> 200 24ms
+2026-11-29 19:25:31,358 clients rid=07a8f36c642e4ccf919dc7879743f7af Vault secret/clients v1: credencial de graphql verificada -> permitido
+2026-11-29 19:25:31,363 clients rid=07a8f36c642e4ccf919dc7879743f7af BD postgres clients: SELECT clientes (6 filas)
+2026-11-29 19:25:31,364 clients rid=07a8f36c642e4ccf919dc7879743f7af caller=graphql GET /internal/clients -> 200 6ms
+2026-11-29 19:25:31,579 clients rid=51672a177a794f3bb26efc1365a5b6a4 Vault secret/clients v1: credencial de graphql verificada -> permitido
+2026-11-29 19:25:31,581 clients rid=51672a177a794f3bb26efc1365a5b6a4 BD postgres clients: SELECT clientes (6 filas)
+2026-11-29 19:25:31,582 clients rid=51672a177a794f3bb26efc1365a5b6a4 caller=graphql GET /internal/clients -> 200 5ms
+2026-11-29 19:25:31,726 clients rid=ad92b0700245408689a5dbe07e4e5fc1 Vault secret/clients v1: credencial de graphql verificada -> permitido
+2026-11-29 19:25:31,727 clients rid=ad92b0700245408689a5dbe07e4e5fc1 BD postgres clients: SELECT clientes (6 filas)
+2026-11-29 19:25:31,728 clients rid=ad92b0700245408689a5dbe07e4e5fc1 caller=graphql GET /internal/clients -> 200 2ms
+2026-11-29 19:25:34,168 clients rid=9a4ef9cde5ee41b69f6dc06b3791a141 Vault secret/clients v1: credencial de gateway verificada -> permitido
+2026-11-29 19:25:34,169 clients rid=9a4ef9cde5ee41b69f6dc06b3791a141 BD postgres clients: SELECT solicitudes (4 filas)
+2026-11-29 19:25:34,169 clients rid=9a4ef9cde5ee41b69f6dc06b3791a141 caller=gateway GET /admin/solicitudes -> 200 2ms
+2026-11-29 19:25:34,178 clients rid=341e4dd6afae4b61bcd5feac68f13f17 Vault secret/clients v1: credencial de gateway verificada -> permitido
+2026-11-29 19:25:34,183 clients rid=341e4dd6afae4b61bcd5feac68f13f17 BD postgres clients: SELECT clientes (1 filas)
+2026-11-29 19:25:34,184 clients rid=341e4dd6afae4b61bcd5feac68f13f17 caller=gateway GET /clients/me -> 200 7ms
+2026-11-29 19:25:34,294 clients rid=ee2cc4e407eb4c62bd721d6ab33ed82c Vault secret/clients v1: credencial de graphql verificada -> permitido
+2026-11-29 19:25:34,302 clients rid=ee2cc4e407eb4c62bd721d6ab33ed82c BD postgres clients: SELECT clientes (6 filas)
+2026-11-29 19:25:34,303 clients rid=ee2cc4e407eb4c62bd721d6ab33ed82c caller=graphql GET /internal/clients -> 200 11ms
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16363]

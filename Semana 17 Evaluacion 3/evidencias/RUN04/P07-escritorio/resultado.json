@@ -1,0 +1,72 @@
+{
+  "prueba": "P07",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA07",
+  "inicio": "2026-11-29T19:20:40-03:00",
+  "fin": "2026-11-29T19:20:42-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: cada fila con el estado, total y pago de la base. Contrato: POST /api/graphql 200 sin errores.",
+  "observado": "Se cumplieron las 5 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como ana",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "Mis pedidos cargado",
+      "esperado": "filas visibles",
+      "observado": "filas visibles",
+      "ok": true
+    },
+    {
+      "criterio": "POST /api/graphql 200 sin errores",
+      "esperado": "200 sin errors",
+      "observado": "(200, None)",
+      "ok": true
+    },
+    {
+      "criterio": "mismos pedidos en pantalla, GraphQL y base",
+      "esperado": "[1001, 1003]",
+      "observado": "[1001, 1003]",
+      "ok": true
+    },
+    {
+      "criterio": "estado, total y pago iguales en pantalla, contrato y base",
+      "esperado": "sin diferencias",
+      "observado": "sin diferencias",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN04-E039",
+    "RUN04-E040",
+    "RUN04-E041",
+    "RUN04-E042",
+    "RUN04-E043"
+  ],
+  "x_request_ids": [
+    "59e223d3fd774f8aa260f90ee778f122",
+    "5fa378d7ffc5483e9624ffae27af8844",
+    "90f09fb11ea04c8b80fd0178c1449184",
+    "b529bace15a849f58e760c3d68338a8b",
+    "e770c6ac66cb43c496de3b8f51d32894"
+  ],
+  "referencias": [
+    "59e223d3fd774f8aa260f90ee778f122",
+    "pedido=1001",
+    "pedido=1003"
+  ],
+  "motivo": ""
+}

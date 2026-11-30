@@ -1,0 +1,9 @@
+[gateway] 2026-11-29 19:20:33,673 gateway rid=87d1e296f6784f299acd1f892481e32c enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+[gateway] 2026-11-29 19:20:35,203 gateway rid=6f9066f9e71d4b6e860c83c037be2758 enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+[inventory] 2026-11-29 19:20:35,206 inventory rid=6f9066f9e71d4b6e860c83c037be2758 Vault secret/inventory v1: credencial de gateway verificada -> permitido
+[inventory] 2026-11-29 19:20:35,209 inventory rid=6f9066f9e71d4b6e860c83c037be2758 BD postgres inventory: SELECT productos (1 filas)
+[inventory] 2026-11-29 19:20:35,210 inventory rid=6f9066f9e71d4b6e860c83c037be2758 BD postgres inventory: SELECT productos (15 filas)
+[inventory] 2026-11-29 19:20:35,211 inventory rid=6f9066f9e71d4b6e860c83c037be2758 BD postgres inventory: SELECT producto_tags (33 filas)
+[inventory] 2026-11-29 19:20:35,220 inventory rid=6f9066f9e71d4b6e860c83c037be2758 BD postgres inventory: SELECT imagenes (15 filas)
+[inventory] 2026-11-29 19:20:35,227 inventory rid=6f9066f9e71d4b6e860c83c037be2758 caller=gateway GET /products -> 200 17ms
+[gateway] 2026-11-29 19:20:35,230 gateway rid=6f9066f9e71d4b6e860c83c037be2758 user=- ruta=S01 GET /api/products -> 200 28ms

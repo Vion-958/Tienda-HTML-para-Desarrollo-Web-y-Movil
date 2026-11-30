@@ -1,0 +1,15 @@
+[gateway] 2026-11-29 19:21:29,262 gateway rid=ef9eb128d39b4c65a5ee42cf9e4cf338 enruta a inventory GET /products/choco-3 con la credencial token_inventory de Vault secret/gateway v1
+[inventory] 2026-11-29 19:21:29,267 inventory rid=ef9eb128d39b4c65a5ee42cf9e4cf338 Vault secret/inventory v1: credencial de gateway verificada -> permitido
+[inventory] 2026-11-29 19:21:29,269 inventory rid=ef9eb128d39b4c65a5ee42cf9e4cf338 BD postgres inventory: SELECT productos (1 filas)
+[inventory] 2026-11-29 19:21:29,269 inventory rid=ef9eb128d39b4c65a5ee42cf9e4cf338 BD postgres inventory: SELECT producto_tags (3 filas)
+[inventory] 2026-11-29 19:21:29,269 inventory rid=ef9eb128d39b4c65a5ee42cf9e4cf338 BD postgres inventory: SELECT imagenes (1 filas)
+[inventory] 2026-11-29 19:21:29,270 inventory rid=ef9eb128d39b4c65a5ee42cf9e4cf338 caller=gateway GET /products/choco-3 -> 200 5ms
+[gateway] 2026-11-29 19:21:29,271 gateway rid=ef9eb128d39b4c65a5ee42cf9e4cf338 user=- ruta=S02 GET /api/products/choco-3 -> 200 10ms
+[gateway] 2026-11-29 19:21:29,276 gateway rid=ad9d525df8d5407a9a0cc125437a84be enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+[inventory] 2026-11-29 19:21:29,278 inventory rid=ad9d525df8d5407a9a0cc125437a84be Vault secret/inventory v1: credencial de gateway verificada -> permitido
+[inventory] 2026-11-29 19:21:29,279 inventory rid=ad9d525df8d5407a9a0cc125437a84be BD postgres inventory: SELECT productos (1 filas)
+[inventory] 2026-11-29 19:21:29,279 inventory rid=ad9d525df8d5407a9a0cc125437a84be BD postgres inventory: SELECT productos (15 filas)
+[inventory] 2026-11-29 19:21:29,280 inventory rid=ad9d525df8d5407a9a0cc125437a84be BD postgres inventory: SELECT producto_tags (33 filas)
+[inventory] 2026-11-29 19:21:29,280 inventory rid=ad9d525df8d5407a9a0cc125437a84be BD postgres inventory: SELECT imagenes (15 filas)
+[inventory] 2026-11-29 19:21:29,281 inventory rid=ad9d525df8d5407a9a0cc125437a84be caller=gateway GET /products -> 200 4ms
+[gateway] 2026-11-29 19:21:29,285 gateway rid=ad9d525df8d5407a9a0cc125437a84be user=- ruta=S01 GET /api/products -> 200 8ms

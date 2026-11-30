@@ -1,0 +1,78 @@
+{
+  "prueba": "P13",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA13",
+  "inicio": "2026-11-29T18:56:14-03:00",
+  "fin": "2026-11-29T18:56:16-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: mensaje de correo en uso. Contrato: 409. Datos: fila del usuario de prueba sin cambios.",
+  "observado": "Se cumplieron las 6 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r01eper",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "Mis datos cargado",
+      "esperado": "correo precargado",
+      "observado": "correo precargado",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje de error",
+      "esperado": "mensaje distinto de «Datos guardados.»",
+      "observado": "mensaje distinto de «Datos guardados.»",
+      "ok": true
+    },
+    {
+      "criterio": "PUT /api/clients/me responde 409",
+      "esperado": "409",
+      "observado": "409",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje comprensible",
+      "esperado": "menciona el correo",
+      "observado": "Ese correo ya está registrado",
+      "ok": true
+    },
+    {
+      "criterio": "perfil sin cambios",
+      "esperado": "{'nombre': 'Cliente r01eper', 'email': 'r01eper@example.com', 'telefono': '+56977776666', 'direccion': 'Los Aromos 45, depto 12', 'comuna': 'Ñuñoa'}",
+      "observado": "{'nombre': 'Cliente r01eper', 'email': 'r01eper@example.com', 'telefono': '+56977776666', 'direccion': 'Los Aromos 45, depto 12', 'comuna': 'Ñuñoa'}",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN01-E069",
+    "RUN01-E070",
+    "RUN01-E071",
+    "RUN01-E072",
+    "RUN01-E073"
+  ],
+  "x_request_ids": [
+    "0125ff0985dc46e6b8db42d349e5676c",
+    "709593e1c52f435ca0a41953d1bfada5",
+    "79d77637717e461fa7fac15207fefb89",
+    "9a6a63dbd954458d9a2d233d04a4687b",
+    "a2b6b17807f0409686bda6ee8de2dc25",
+    "eed2eb0310b74e1a9f6e2a5d3bec5ff1"
+  ],
+  "referencias": [
+    "709593e1c52f435ca0a41953d1bfada5",
+    "79d77637717e461fa7fac15207fefb89"
+  ],
+  "motivo": ""
+}

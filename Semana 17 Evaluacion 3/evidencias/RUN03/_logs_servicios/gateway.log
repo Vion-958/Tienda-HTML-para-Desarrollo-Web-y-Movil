@@ -1,0 +1,305 @@
+INFO:     Started server process [13888]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-11-29 19:18:16,059 gateway rid=ed5364698792426b852dd3c43eb312ec Vault: leido secret/gateway v1 (cache de 30 s)
+2026-11-29 19:18:16,104 gateway rid=630262b70f6d4698b51c7b265d21cf2f enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:18:16,122 gateway rid=630262b70f6d4698b51c7b265d21cf2f user=- ruta=S01 GET /api/products -> 200 19ms
+2026-11-29 19:18:16,679 gateway rid=3a5d61894d974867ae2347b7490fbdbc pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:16,684 gateway rid=3a5d61894d974867ae2347b7490fbdbc Auth Service: sesion valida user=USR-3D77BC roles=user
+2026-11-29 19:18:16,684 gateway rid=3a5d61894d974867ae2347b7490fbdbc enruta a clients PUT /clients/me con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:18:16,700 gateway rid=3a5d61894d974867ae2347b7490fbdbc user=USR-3D77BC ruta=S14 PUT /api/clients/me -> 200 16ms
+2026-11-29 19:18:16,828 gateway rid=2f2063379e2247e789f6f48abfb1d13e pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:16,838 gateway rid=2f2063379e2247e789f6f48abfb1d13e Auth Service: sesion valida user=USR-664EBB roles=user
+2026-11-29 19:18:16,838 gateway rid=2f2063379e2247e789f6f48abfb1d13e enruta a clients PUT /clients/me con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:18:16,848 gateway rid=2f2063379e2247e789f6f48abfb1d13e user=USR-664EBB ruta=S14 PUT /api/clients/me -> 200 10ms
+2026-11-29 19:18:16,938 gateway rid=72d615232573458b97484f93693c2a2b pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:16,942 gateway rid=72d615232573458b97484f93693c2a2b Auth Service: sesion valida user=USR-2E3698 roles=user
+2026-11-29 19:18:16,942 gateway rid=72d615232573458b97484f93693c2a2b enruta a clients PUT /clients/me con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:18:16,951 gateway rid=72d615232573458b97484f93693c2a2b user=USR-2E3698 ruta=S14 PUT /api/clients/me -> 200 9ms
+2026-11-29 19:18:19,134 gateway rid=3f8a224794be4946aee21fe691d93885 enruta a clients POST /solicitudes con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:18:19,151 gateway rid=3f8a224794be4946aee21fe691d93885 user=- ruta=S20 POST /api/solicitudes -> 201 18ms
+2026-11-29 19:18:20,120 gateway rid=b41e26c0338f49688bd734bdbc1c0b45 enruta a clients POST /solicitudes con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:18:20,128 gateway rid=b41e26c0338f49688bd734bdbc1c0b45 user=- ruta=S20 POST /api/solicitudes -> 201 10ms
+2026-11-29 19:18:20,772 gateway rid=5a5003482c3845c6981c9a7844c74796 login ok user=USR-003
+2026-11-29 19:18:20,784 gateway rid=5b57646a81754f9f9475b6d59311d4f6 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:20,789 gateway rid=58c93dbae95f45f29214e627f94d4c4c pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:20,789 gateway rid=9c1893e2e95b4aca8f8f4282af071924 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:20,790 gateway rid=33ba84c3ec9f4282b5d7b30a9b0a435d pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:20,793 gateway rid=09b9fcdb55604654b88d388615c6ad04 enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:18:20,800 gateway rid=5b57646a81754f9f9475b6d59311d4f6 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:20,802 gateway rid=5b57646a81754f9f9475b6d59311d4f6 enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:18:20,806 gateway rid=09b9fcdb55604654b88d388615c6ad04 user=- ruta=S01 GET /api/products -> 200 17ms
+2026-11-29 19:18:20,826 gateway rid=58c93dbae95f45f29214e627f94d4c4c Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:20,827 gateway rid=33ba84c3ec9f4282b5d7b30a9b0a435d Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:20,827 gateway rid=58c93dbae95f45f29214e627f94d4c4c enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:18:20,829 gateway rid=33ba84c3ec9f4282b5d7b30a9b0a435d enruta a clients GET /admin/solicitudes con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:18:20,841 gateway rid=9c1893e2e95b4aca8f8f4282af071924 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:20,842 gateway rid=9c1893e2e95b4aca8f8f4282af071924 enruta a clients GET /clients/me con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:18:20,885 gateway rid=9c1893e2e95b4aca8f8f4282af071924 user=USR-003 ruta=S13 GET /api/clients/me -> 200 44ms
+2026-11-29 19:18:20,885 gateway rid=33ba84c3ec9f4282b5d7b30a9b0a435d user=USR-003 ruta=S21 GET /api/admin/solicitudes -> 200 59ms
+2026-11-29 19:18:20,927 gateway rid=5b57646a81754f9f9475b6d59311d4f6 user=USR-003 ruta=S19 POST /api/graphql -> 200 127ms
+2026-11-29 19:18:20,928 gateway rid=58c93dbae95f45f29214e627f94d4c4c user=USR-003 ruta=S19 POST /api/graphql -> 200 102ms
+2026-11-29 19:18:21,806 gateway rid=206b7795d97d41b0bef02b4503dfa13c pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:21,814 gateway rid=206b7795d97d41b0bef02b4503dfa13c Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:21,815 gateway rid=206b7795d97d41b0bef02b4503dfa13c enruta a clients PATCH /admin/solicitudes/2 con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:18:21,829 gateway rid=206b7795d97d41b0bef02b4503dfa13c user=USR-003 ruta=S22 PATCH /api/admin/solicitudes/2 -> 200 14ms
+2026-11-29 19:18:21,833 gateway rid=929632f0da0747c0a5652bdd75a9ad49 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:21,851 gateway rid=929632f0da0747c0a5652bdd75a9ad49 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:21,851 gateway rid=929632f0da0747c0a5652bdd75a9ad49 enruta a clients GET /admin/solicitudes con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:18:21,856 gateway rid=929632f0da0747c0a5652bdd75a9ad49 user=USR-003 ruta=S21 GET /api/admin/solicitudes -> 200 5ms
+2026-11-29 19:18:23,883 gateway rid=78e62db972b94f6d8d2d50585a780087 login ok user=USR-3D77BC
+2026-11-29 19:18:23,891 gateway rid=1e7602c1c0744447837ec4bc944009b9 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:23,891 gateway rid=e78b5fbda63e45679ec25f8a7fc6784d pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:23,899 gateway rid=1e7602c1c0744447837ec4bc944009b9 Auth Service: sesion valida user=USR-3D77BC roles=user
+2026-11-29 19:18:23,899 gateway rid=1e7602c1c0744447837ec4bc944009b9 enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:18:23,904 gateway rid=e78b5fbda63e45679ec25f8a7fc6784d Auth Service: sesion valida user=USR-3D77BC roles=user
+2026-11-29 19:18:23,905 gateway rid=e78b5fbda63e45679ec25f8a7fc6784d enruta a clients GET /clients/me con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:18:23,916 gateway rid=1e7602c1c0744447837ec4bc944009b9 user=USR-3D77BC ruta=S19 POST /api/graphql -> 200 17ms
+2026-11-29 19:18:23,919 gateway rid=e78b5fbda63e45679ec25f8a7fc6784d user=USR-3D77BC ruta=S13 GET /api/clients/me -> 200 15ms
+2026-11-29 19:18:23,947 gateway rid=85fa62bec07a4607b98bb2c5cbd19f72 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:23,954 gateway rid=85fa62bec07a4607b98bb2c5cbd19f72 Auth Service: sesion valida user=USR-3D77BC roles=user
+2026-11-29 19:18:23,954 gateway rid=85fa62bec07a4607b98bb2c5cbd19f72 enruta a orders POST /orders con la credencial token_orders de Vault secret/gateway v1
+2026-11-29 19:18:23,983 gateway rid=85fa62bec07a4607b98bb2c5cbd19f72 user=USR-3D77BC ruta=S07 POST /api/orders -> 201 29ms
+2026-11-29 19:18:23,995 gateway rid=3f15514cf4b9400d908188944f931de8 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:24,001 gateway rid=3f15514cf4b9400d908188944f931de8 Auth Service: sesion valida user=USR-3D77BC roles=user
+2026-11-29 19:18:24,002 gateway rid=3f15514cf4b9400d908188944f931de8 enruta a payments POST /payments con la credencial token_payments de Vault secret/gateway v1
+2026-11-29 19:18:24,017 gateway rid=3f15514cf4b9400d908188944f931de8 user=USR-3D77BC ruta=S16 POST /api/payments -> 201 15ms
+2026-11-29 19:18:24,569 gateway rid=83c1af8d291c4399a14c22108c5cc12c login ok user=USR-003
+2026-11-29 19:18:24,580 gateway rid=4fde4d01b34148e38988b2ced3651d4b pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:24,583 gateway rid=06e4eb0b653b4c02b004f0b5b304ba23 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:24,584 gateway rid=243550e434704b4abc1dab6a741f2a79 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:24,585 gateway rid=62d08dda2e1d4c4b94f39d4319081bb2 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:24,597 gateway rid=f7df416e4155468cbdfb76e278276f54 enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:18:24,605 gateway rid=4fde4d01b34148e38988b2ced3651d4b Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:24,605 gateway rid=4fde4d01b34148e38988b2ced3651d4b enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:18:24,611 gateway rid=06e4eb0b653b4c02b004f0b5b304ba23 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:24,612 gateway rid=243550e434704b4abc1dab6a741f2a79 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:24,612 gateway rid=62d08dda2e1d4c4b94f39d4319081bb2 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:24,612 gateway rid=06e4eb0b653b4c02b004f0b5b304ba23 enruta a clients GET /clients/me con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:18:24,612 gateway rid=243550e434704b4abc1dab6a741f2a79 enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:18:24,613 gateway rid=62d08dda2e1d4c4b94f39d4319081bb2 enruta a clients GET /admin/solicitudes con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:18:24,622 gateway rid=f7df416e4155468cbdfb76e278276f54 user=- ruta=S01 GET /api/products -> 200 39ms
+2026-11-29 19:18:24,630 gateway rid=06e4eb0b653b4c02b004f0b5b304ba23 user=USR-003 ruta=S13 GET /api/clients/me -> 200 19ms
+2026-11-29 19:18:24,663 gateway rid=62d08dda2e1d4c4b94f39d4319081bb2 user=USR-003 ruta=S21 GET /api/admin/solicitudes -> 200 51ms
+2026-11-29 19:18:24,677 gateway rid=4fde4d01b34148e38988b2ced3651d4b user=USR-003 ruta=S19 POST /api/graphql -> 200 72ms
+2026-11-29 19:18:24,706 gateway rid=243550e434704b4abc1dab6a741f2a79 user=USR-003 ruta=S19 POST /api/graphql -> 200 95ms
+2026-11-29 19:18:24,857 gateway rid=324a13f4ca454d41ad5a2d1cee0a5fbc pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:24,863 gateway rid=324a13f4ca454d41ad5a2d1cee0a5fbc Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:24,864 gateway rid=324a13f4ca454d41ad5a2d1cee0a5fbc enruta a payments POST /admin/payments/PAY-D5B352DD7FDF/confirmar con la credencial token_payments de Vault secret/gateway v1
+2026-11-29 19:18:24,984 gateway rid=324a13f4ca454d41ad5a2d1cee0a5fbc user=USR-003 ruta=S18 POST /api/admin/payments/PAY-D5B352DD7FDF/confirmar -> 200 120ms
+2026-11-29 19:18:24,993 gateway rid=b235446cc0de4e01beaf2b5eddff24ae pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:24,994 gateway rid=372b96d1420544ecbfa8ecc0b7463956 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:25,003 gateway rid=372b96d1420544ecbfa8ecc0b7463956 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:25,003 gateway rid=b235446cc0de4e01beaf2b5eddff24ae Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:25,005 gateway rid=372b96d1420544ecbfa8ecc0b7463956 enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:18:25,005 gateway rid=b235446cc0de4e01beaf2b5eddff24ae enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:18:25,042 gateway rid=372b96d1420544ecbfa8ecc0b7463956 user=USR-003 ruta=S19 POST /api/graphql -> 200 39ms
+2026-11-29 19:18:25,060 gateway rid=b235446cc0de4e01beaf2b5eddff24ae user=USR-003 ruta=S19 POST /api/graphql -> 200 56ms
+2026-11-29 19:18:25,141 gateway rid=6112783beecf4497babe69df2e5f5b44 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:25,150 gateway rid=6112783beecf4497babe69df2e5f5b44 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:25,151 gateway rid=6112783beecf4497babe69df2e5f5b44 enruta a orders PATCH /admin/orders/1004/estado con la credencial token_orders de Vault secret/gateway v1
+2026-11-29 19:18:25,165 gateway rid=6112783beecf4497babe69df2e5f5b44 user=USR-003 ruta=S12 PATCH /api/admin/orders/1004/estado -> 200 15ms
+2026-11-29 19:18:25,172 gateway rid=4fb6efb186b04cc39ccb45a320157027 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:25,179 gateway rid=4fb6efb186b04cc39ccb45a320157027 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:25,179 gateway rid=4fb6efb186b04cc39ccb45a320157027 enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:18:25,209 gateway rid=4fb6efb186b04cc39ccb45a320157027 user=USR-003 ruta=S19 POST /api/graphql -> 200 29ms
+2026-11-29 19:18:25,354 gateway rid=12cd0ed01b0b4b67885e554233dbb7b8 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:25,359 gateway rid=12cd0ed01b0b4b67885e554233dbb7b8 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:25,360 gateway rid=12cd0ed01b0b4b67885e554233dbb7b8 enruta a orders PATCH /admin/orders/1004/estado con la credencial token_orders de Vault secret/gateway v1
+2026-11-29 19:18:25,366 gateway rid=12cd0ed01b0b4b67885e554233dbb7b8 user=USR-003 ruta=S12 PATCH /api/admin/orders/1004/estado -> 409 6ms
+2026-11-29 19:18:27,172 gateway rid=71ddae1133e04dcb99617025a3226e03 login ok user=USR-003
+2026-11-29 19:18:27,180 gateway rid=0fc43ed2a0ca40499709bd1904881190 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:27,184 gateway rid=4f1983ef11cb4ee691f27b4bc9019307 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:27,184 gateway rid=845c30e60ffe4e92a139c9eb97d88c1e pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:27,185 gateway rid=7b785740dd2d4adda0c41be5228f36d3 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:27,187 gateway rid=6a2adb7941064fbd8617f378f48102f5 enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:18:27,202 gateway rid=0fc43ed2a0ca40499709bd1904881190 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:27,203 gateway rid=7b785740dd2d4adda0c41be5228f36d3 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:27,203 gateway rid=4f1983ef11cb4ee691f27b4bc9019307 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:27,203 gateway rid=845c30e60ffe4e92a139c9eb97d88c1e Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:27,203 gateway rid=0fc43ed2a0ca40499709bd1904881190 enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:18:27,204 gateway rid=7b785740dd2d4adda0c41be5228f36d3 enruta a clients GET /admin/solicitudes con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:18:27,205 gateway rid=4f1983ef11cb4ee691f27b4bc9019307 enruta a clients GET /clients/me con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:18:27,205 gateway rid=845c30e60ffe4e92a139c9eb97d88c1e enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:18:27,208 gateway rid=6a2adb7941064fbd8617f378f48102f5 user=- ruta=S01 GET /api/products -> 200 22ms
+2026-11-29 19:18:27,221 gateway rid=7b785740dd2d4adda0c41be5228f36d3 user=USR-003 ruta=S21 GET /api/admin/solicitudes -> 200 18ms
+2026-11-29 19:18:27,226 gateway rid=4f1983ef11cb4ee691f27b4bc9019307 user=USR-003 ruta=S13 GET /api/clients/me -> 200 23ms
+2026-11-29 19:18:27,285 gateway rid=0fc43ed2a0ca40499709bd1904881190 user=USR-003 ruta=S19 POST /api/graphql -> 200 83ms
+2026-11-29 19:18:27,285 gateway rid=845c30e60ffe4e92a139c9eb97d88c1e user=USR-003 ruta=S19 POST /api/graphql -> 200 82ms
+2026-11-29 19:18:28,677 gateway rid=6656abdb3d074814ba7c043fe246dbdf pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:28,703 gateway rid=6656abdb3d074814ba7c043fe246dbdf Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:28,705 gateway rid=6656abdb3d074814ba7c043fe246dbdf enruta a inventory POST /products con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:18:28,749 gateway rid=6656abdb3d074814ba7c043fe246dbdf user=USR-003 ruta=S04 POST /api/products -> 201 46ms
+2026-11-29 19:18:28,774 gateway rid=9bc6eb1cfa2f4c23acfcc18787518b5c enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:18:28,787 gateway rid=9bc6eb1cfa2f4c23acfcc18787518b5c user=- ruta=S01 GET /api/products -> 200 12ms
+2026-11-29 19:18:28,813 gateway rid=c94a65b07bc74f4690f278182fd54075 enruta a inventory GET /images/a496e56a95ea1fe1 con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:18:28,840 gateway rid=c94a65b07bc74f4690f278182fd54075 user=- ruta=S03 GET /api/images/a496e56a95ea1fe1 -> 200 27ms
+2026-11-29 19:18:29,150 gateway rid=87ecd0dd1de9493294c4c2d4a5d861ee enruta a inventory GET /products/choco-16 con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:18:29,173 gateway rid=87ecd0dd1de9493294c4c2d4a5d861ee user=- ruta=S02 GET /api/products/choco-16 -> 200 23ms
+2026-11-29 19:18:29,188 gateway rid=69d3df2390924c9a901ab2027f35fb54 enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:18:29,195 gateway rid=69d3df2390924c9a901ab2027f35fb54 user=- ruta=S01 GET /api/products -> 200 7ms
+2026-11-29 19:18:29,215 gateway rid=c84fabb42ec24f6dbeadba2ed6353c58 enruta a inventory GET /images/a496e56a95ea1fe1 con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:18:29,235 gateway rid=c84fabb42ec24f6dbeadba2ed6353c58 user=- ruta=S03 GET /api/images/a496e56a95ea1fe1 -> 200 22ms
+2026-11-29 19:18:29,244 gateway rid=135b126afedc44baad92c7fe5a279f65 ruta S04 requiere sesion -> 401 sin llamar al backend
+2026-11-29 19:18:29,309 gateway rid=4007a891b1b3483aad953eda26de5da4 enruta a inventory GET /products/choco-16 con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:18:29,318 gateway rid=4007a891b1b3483aad953eda26de5da4 user=- ruta=S02 GET /api/products/choco-16 -> 200 9ms
+2026-11-29 19:18:30,241 gateway rid=baebb524891247c3b2b9a962e582dcee pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:30,249 gateway rid=baebb524891247c3b2b9a962e582dcee Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:30,250 gateway rid=baebb524891247c3b2b9a962e582dcee enruta a inventory PUT /products/choco-16 con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:18:30,263 gateway rid=baebb524891247c3b2b9a962e582dcee user=USR-003 ruta=S05 PUT /api/products/choco-16 -> 200 13ms
+2026-11-29 19:18:30,269 gateway rid=fc4da00e6fd2471590525c411238dba7 enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:18:30,277 gateway rid=fc4da00e6fd2471590525c411238dba7 user=- ruta=S01 GET /api/products -> 200 9ms
+2026-11-29 19:18:30,676 gateway rid=391f6b86d425479ab6fd264b1ed36c86 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:30,683 gateway rid=391f6b86d425479ab6fd264b1ed36c86 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:18:30,684 gateway rid=391f6b86d425479ab6fd264b1ed36c86 enruta a inventory DELETE /products/choco-16 con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:18:30,692 gateway rid=391f6b86d425479ab6fd264b1ed36c86 user=USR-003 ruta=S06 DELETE /api/products/choco-16 -> 200 8ms
+2026-11-29 19:18:32,474 gateway rid=5d698371a57d4f66bc476a37c9742138 enruta a inventory GET /products/choco-3 con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:18:32,491 gateway rid=5d698371a57d4f66bc476a37c9742138 user=- ruta=S02 GET /api/products/choco-3 -> 200 18ms
+2026-11-29 19:18:32,515 gateway rid=f63d80623c6841a3a9df916227e2b179 enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:18:32,528 gateway rid=f63d80623c6841a3a9df916227e2b179 user=- ruta=S01 GET /api/products -> 200 13ms
+2026-11-29 19:18:34,123 gateway rid=c63867a19e624641b80024cf22462bb9 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:34,128 gateway rid=c63867a19e624641b80024cf22462bb9 Auth Service: sesion valida user=USR-A4E340 roles=user
+2026-11-29 19:18:34,128 gateway rid=c63867a19e624641b80024cf22462bb9 enruta a clients PUT /clients/me con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:18:34,137 gateway rid=c63867a19e624641b80024cf22462bb9 user=USR-A4E340 ruta=S14 PUT /api/clients/me -> 200 9ms
+2026-11-29 19:18:34,244 gateway rid=08981ccdc5164365a638251dcdf85195 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:18:34,250 gateway rid=08981ccdc5164365a638251dcdf85195 Auth Service: sesion valida user=USR-36B853 roles=user
+2026-11-29 19:18:34,250 gateway rid=08981ccdc5164365a638251dcdf85195 enruta a clients PUT /clients/me con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:18:34,260 gateway rid=08981ccdc5164365a638251dcdf85195 user=USR-36B853 ruta=S14 PUT /api/clients/me -> 200 10ms
+2026-11-29 19:19:18,405 gateway rid=e8283c4017f84b1ca8803f7f27c34479 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:18,410 gateway rid=e8283c4017f84b1ca8803f7f27c34479 Auth Service: sesion valida user=USR-3A0AA0 roles=user
+2026-11-29 19:19:18,410 gateway rid=e8283c4017f84b1ca8803f7f27c34479 enruta a clients PUT /clients/me con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:19:18,437 gateway rid=e8283c4017f84b1ca8803f7f27c34479 user=USR-3A0AA0 ruta=S14 PUT /api/clients/me -> 200 28ms
+2026-11-29 19:19:18,958 gateway rid=9fe4ed2eb9a644389e61ed0e5b061282 enruta a clients POST /solicitudes con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:19:18,971 gateway rid=9fe4ed2eb9a644389e61ed0e5b061282 user=- ruta=S20 POST /api/solicitudes -> 201 13ms
+2026-11-29 19:19:19,522 gateway rid=59137b261181444c912f4dead382dccd enruta a clients POST /solicitudes con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:19:19,529 gateway rid=59137b261181444c912f4dead382dccd user=- ruta=S20 POST /api/solicitudes -> 201 7ms
+2026-11-29 19:19:20,032 gateway rid=0567998208554978bc4757a46bd4298c login ok user=USR-003
+2026-11-29 19:19:20,040 gateway rid=84eb99f6974246169b77495a161a2d2b pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:20,046 gateway rid=0ecd6f05f7754922aec5663769b8fd8c pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:20,049 gateway rid=495d7ba5428145afb5aa159776b85ccf pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:20,051 gateway rid=9c4fb3cf9ee640059d8284553b1c07d8 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:20,052 gateway rid=08672a685c594e689a9c6c63cb1403a6 enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:19:20,054 gateway rid=84eb99f6974246169b77495a161a2d2b Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:20,055 gateway rid=84eb99f6974246169b77495a161a2d2b enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:19:20,060 gateway rid=0ecd6f05f7754922aec5663769b8fd8c Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:20,061 gateway rid=0ecd6f05f7754922aec5663769b8fd8c enruta a clients GET /clients/me con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:19:20,073 gateway rid=495d7ba5428145afb5aa159776b85ccf Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:20,073 gateway rid=9c4fb3cf9ee640059d8284553b1c07d8 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:20,073 gateway rid=0ecd6f05f7754922aec5663769b8fd8c user=USR-003 ruta=S13 GET /api/clients/me -> 200 13ms
+2026-11-29 19:19:20,078 gateway rid=495d7ba5428145afb5aa159776b85ccf enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:19:20,079 gateway rid=9c4fb3cf9ee640059d8284553b1c07d8 enruta a clients GET /admin/solicitudes con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:19:20,083 gateway rid=9c4fb3cf9ee640059d8284553b1c07d8 user=USR-003 ruta=S21 GET /api/admin/solicitudes -> 200 10ms
+2026-11-29 19:19:20,099 gateway rid=08672a685c594e689a9c6c63cb1403a6 user=- ruta=S01 GET /api/products -> 200 52ms
+2026-11-29 19:19:20,244 gateway rid=495d7ba5428145afb5aa159776b85ccf user=USR-003 ruta=S19 POST /api/graphql -> 200 172ms
+2026-11-29 19:19:20,245 gateway rid=84eb99f6974246169b77495a161a2d2b user=USR-003 ruta=S19 POST /api/graphql -> 200 190ms
+2026-11-29 19:19:21,572 gateway rid=625c9b3633fa490fbdf87f63d9f25abe pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:21,579 gateway rid=625c9b3633fa490fbdf87f63d9f25abe Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:21,579 gateway rid=625c9b3633fa490fbdf87f63d9f25abe enruta a clients PATCH /admin/solicitudes/4 con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:19:21,589 gateway rid=625c9b3633fa490fbdf87f63d9f25abe user=USR-003 ruta=S22 PATCH /api/admin/solicitudes/4 -> 200 10ms
+2026-11-29 19:19:21,594 gateway rid=08915f223325403bbcd8102dcf031472 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:21,605 gateway rid=08915f223325403bbcd8102dcf031472 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:21,605 gateway rid=08915f223325403bbcd8102dcf031472 enruta a clients GET /admin/solicitudes con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:19:21,610 gateway rid=08915f223325403bbcd8102dcf031472 user=USR-003 ruta=S21 GET /api/admin/solicitudes -> 200 6ms
+2026-11-29 19:19:23,838 gateway rid=c4fab1a241a44224abb17e9f8c2b4164 login ok user=USR-A4E340
+2026-11-29 19:19:23,844 gateway rid=51ddaaa9c0744de6b2194d5cc16d4e09 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:23,848 gateway rid=b486e6da6332458b840e01f3a6a4e885 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:23,860 gateway rid=b486e6da6332458b840e01f3a6a4e885 Auth Service: sesion valida user=USR-A4E340 roles=user
+2026-11-29 19:19:23,861 gateway rid=51ddaaa9c0744de6b2194d5cc16d4e09 Auth Service: sesion valida user=USR-A4E340 roles=user
+2026-11-29 19:19:23,861 gateway rid=b486e6da6332458b840e01f3a6a4e885 enruta a clients GET /clients/me con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:19:23,861 gateway rid=51ddaaa9c0744de6b2194d5cc16d4e09 enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:19:23,868 gateway rid=b486e6da6332458b840e01f3a6a4e885 user=USR-A4E340 ruta=S13 GET /api/clients/me -> 200 7ms
+2026-11-29 19:19:23,884 gateway rid=51ddaaa9c0744de6b2194d5cc16d4e09 user=USR-A4E340 ruta=S19 POST /api/graphql -> 200 23ms
+2026-11-29 19:19:23,896 gateway rid=0073a65b08dc4e279763d93205f8a580 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:23,901 gateway rid=0073a65b08dc4e279763d93205f8a580 Auth Service: sesion valida user=USR-A4E340 roles=user
+2026-11-29 19:19:23,902 gateway rid=0073a65b08dc4e279763d93205f8a580 enruta a orders POST /orders con la credencial token_orders de Vault secret/gateway v1
+2026-11-29 19:19:23,921 gateway rid=0073a65b08dc4e279763d93205f8a580 user=USR-A4E340 ruta=S07 POST /api/orders -> 201 20ms
+2026-11-29 19:19:23,928 gateway rid=4d3c30455e9643cca41ec4a6fe6cb52f pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:23,933 gateway rid=4d3c30455e9643cca41ec4a6fe6cb52f Auth Service: sesion valida user=USR-A4E340 roles=user
+2026-11-29 19:19:23,933 gateway rid=4d3c30455e9643cca41ec4a6fe6cb52f enruta a payments POST /payments con la credencial token_payments de Vault secret/gateway v1
+2026-11-29 19:19:23,945 gateway rid=4d3c30455e9643cca41ec4a6fe6cb52f user=USR-A4E340 ruta=S16 POST /api/payments -> 201 12ms
+2026-11-29 19:19:24,205 gateway rid=1db91f8326f74d97b239fbdd62399573 login ok user=USR-003
+2026-11-29 19:19:24,213 gateway rid=1bc44596cd224432970e336be84f5992 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:24,215 gateway rid=26cae7722b524fd1b9065f07c571579e pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:24,218 gateway rid=85b4888c119e4ed99670965af29ab1a0 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:24,219 gateway rid=9bd1fa4a2ed54656872f49a4fdfd48d1 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:24,221 gateway rid=7e5d20905a824b3e8fe190859b3a0ad8 enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:19:24,234 gateway rid=7e5d20905a824b3e8fe190859b3a0ad8 user=- ruta=S01 GET /api/products -> 200 16ms
+2026-11-29 19:19:24,242 gateway rid=9bd1fa4a2ed54656872f49a4fdfd48d1 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:24,242 gateway rid=85b4888c119e4ed99670965af29ab1a0 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:24,243 gateway rid=1bc44596cd224432970e336be84f5992 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:24,243 gateway rid=26cae7722b524fd1b9065f07c571579e Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:24,244 gateway rid=9bd1fa4a2ed54656872f49a4fdfd48d1 enruta a clients GET /admin/solicitudes con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:19:24,245 gateway rid=85b4888c119e4ed99670965af29ab1a0 enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:19:24,245 gateway rid=1bc44596cd224432970e336be84f5992 enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:19:24,245 gateway rid=26cae7722b524fd1b9065f07c571579e enruta a clients GET /clients/me con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:19:24,282 gateway rid=9bd1fa4a2ed54656872f49a4fdfd48d1 user=USR-003 ruta=S21 GET /api/admin/solicitudes -> 200 39ms
+2026-11-29 19:19:24,282 gateway rid=26cae7722b524fd1b9065f07c571579e user=USR-003 ruta=S13 GET /api/clients/me -> 200 39ms
+2026-11-29 19:19:24,328 gateway rid=1bc44596cd224432970e336be84f5992 user=USR-003 ruta=S19 POST /api/graphql -> 200 85ms
+2026-11-29 19:19:24,330 gateway rid=85b4888c119e4ed99670965af29ab1a0 user=USR-003 ruta=S19 POST /api/graphql -> 200 87ms
+2026-11-29 19:19:25,772 gateway rid=a19a21f54e464cb594eca288d2ba5f2f pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:25,778 gateway rid=a19a21f54e464cb594eca288d2ba5f2f Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:25,778 gateway rid=a19a21f54e464cb594eca288d2ba5f2f enruta a payments POST /admin/payments/PAY-664F51160F3A/confirmar con la credencial token_payments de Vault secret/gateway v1
+2026-11-29 19:19:25,812 gateway rid=a19a21f54e464cb594eca288d2ba5f2f user=USR-003 ruta=S18 POST /api/admin/payments/PAY-664F51160F3A/confirmar -> 200 33ms
+2026-11-29 19:19:25,835 gateway rid=c54af37b8cb74526b7046384e8cdb7ce pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:25,837 gateway rid=0c75c9e72d954e07968a62b40bbcac5c pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:25,843 gateway rid=0c75c9e72d954e07968a62b40bbcac5c Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:25,844 gateway rid=c54af37b8cb74526b7046384e8cdb7ce Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:25,844 gateway rid=0c75c9e72d954e07968a62b40bbcac5c enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:19:25,844 gateway rid=c54af37b8cb74526b7046384e8cdb7ce enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:19:25,883 gateway rid=0c75c9e72d954e07968a62b40bbcac5c user=USR-003 ruta=S19 POST /api/graphql -> 200 40ms
+2026-11-29 19:19:25,885 gateway rid=c54af37b8cb74526b7046384e8cdb7ce user=USR-003 ruta=S19 POST /api/graphql -> 200 41ms
+2026-11-29 19:19:27,355 gateway rid=2833e2b9384b4d8f93240654d5841449 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:27,364 gateway rid=2833e2b9384b4d8f93240654d5841449 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:27,365 gateway rid=2833e2b9384b4d8f93240654d5841449 enruta a orders PATCH /admin/orders/1005/estado con la credencial token_orders de Vault secret/gateway v1
+2026-11-29 19:19:27,379 gateway rid=2833e2b9384b4d8f93240654d5841449 user=USR-003 ruta=S12 PATCH /api/admin/orders/1005/estado -> 200 15ms
+2026-11-29 19:19:27,388 gateway rid=8702e20fd1dc40e8b7e35008a15c27c6 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:27,395 gateway rid=8702e20fd1dc40e8b7e35008a15c27c6 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:27,396 gateway rid=8702e20fd1dc40e8b7e35008a15c27c6 enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:19:27,432 gateway rid=8702e20fd1dc40e8b7e35008a15c27c6 user=USR-003 ruta=S19 POST /api/graphql -> 200 36ms
+2026-11-29 19:19:27,969 gateway rid=bf96fff965dc4c02bc37c7a4aefec612 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:27,975 gateway rid=bf96fff965dc4c02bc37c7a4aefec612 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:27,975 gateway rid=bf96fff965dc4c02bc37c7a4aefec612 enruta a orders PATCH /admin/orders/1005/estado con la credencial token_orders de Vault secret/gateway v1
+2026-11-29 19:19:27,981 gateway rid=bf96fff965dc4c02bc37c7a4aefec612 user=USR-003 ruta=S12 PATCH /api/admin/orders/1005/estado -> 409 6ms
+2026-11-29 19:19:29,585 gateway rid=c3dd651f4ed2471fa3a0d4e81e9e719b login ok user=USR-003
+2026-11-29 19:19:29,592 gateway rid=66c57be7ae364778b9eeef9728948fd8 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:29,599 gateway rid=00e69dd678a840a1a9a64666faf556a7 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:29,603 gateway rid=0ccbc6cbf9c246c098a1dcb5cd4bddf1 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:29,603 gateway rid=e0ba99f25d8040659212574437febba9 pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:29,606 gateway rid=47c647d99bcb474bbbf65dd7aba74f43 enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:19:29,609 gateway rid=66c57be7ae364778b9eeef9728948fd8 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:29,610 gateway rid=66c57be7ae364778b9eeef9728948fd8 enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:19:29,620 gateway rid=47c647d99bcb474bbbf65dd7aba74f43 user=- ruta=S01 GET /api/products -> 200 19ms
+2026-11-29 19:19:29,627 gateway rid=00e69dd678a840a1a9a64666faf556a7 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:29,628 gateway rid=00e69dd678a840a1a9a64666faf556a7 enruta a clients GET /clients/me con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:19:29,632 gateway rid=0ccbc6cbf9c246c098a1dcb5cd4bddf1 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:29,635 gateway rid=e0ba99f25d8040659212574437febba9 Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:29,635 gateway rid=0ccbc6cbf9c246c098a1dcb5cd4bddf1 enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+2026-11-29 19:19:29,635 gateway rid=e0ba99f25d8040659212574437febba9 enruta a clients GET /admin/solicitudes con la credencial token_clients de Vault secret/gateway v1
+2026-11-29 19:19:29,648 gateway rid=00e69dd678a840a1a9a64666faf556a7 user=USR-003 ruta=S13 GET /api/clients/me -> 200 21ms
+2026-11-29 19:19:29,658 gateway rid=e0ba99f25d8040659212574437febba9 user=USR-003 ruta=S21 GET /api/admin/solicitudes -> 200 24ms
+2026-11-29 19:19:29,711 gateway rid=66c57be7ae364778b9eeef9728948fd8 user=USR-003 ruta=S19 POST /api/graphql -> 200 102ms
+2026-11-29 19:19:29,714 gateway rid=0ccbc6cbf9c246c098a1dcb5cd4bddf1 user=USR-003 ruta=S19 POST /api/graphql -> 200 81ms
+2026-11-29 19:19:34,709 gateway rid=d430c8ecbe2b4269ab62fa1cd9c7e97a pide validacion de la sesion a Auth Service (POST /introspect)
+2026-11-29 19:19:34,719 gateway rid=d430c8ecbe2b4269ab62fa1cd9c7e97a Auth Service: sesion valida user=USR-003 roles=user,admin
+2026-11-29 19:19:34,721 gateway rid=d430c8ecbe2b4269ab62fa1cd9c7e97a enruta a inventory POST /products con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:19:34,775 gateway rid=d430c8ecbe2b4269ab62fa1cd9c7e97a user=USR-003 ruta=S04 POST /api/products -> 201 56ms
+2026-11-29 19:19:34,781 gateway rid=ad960eb2cd164a978ed3102839ca33c1 enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:19:34,792 gateway rid=ad960eb2cd164a978ed3102839ca33c1 user=- ruta=S01 GET /api/products -> 200 11ms
+2026-11-29 19:19:34,821 gateway rid=61e1a293849043d89f96886ffc28dd0d enruta a inventory GET /images/33a7fa270d9b8182 con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:19:34,837 gateway rid=61e1a293849043d89f96886ffc28dd0d user=- ruta=S03 GET /api/images/33a7fa270d9b8182 -> 200 16ms
+2026-11-29 19:19:35,841 gateway rid=7d037b64344b4ac899acee73e57cdb66 enruta a inventory GET /products/choco-17 con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:19:35,847 gateway rid=7d037b64344b4ac899acee73e57cdb66 user=- ruta=S02 GET /api/products/choco-17 -> 200 7ms
+2026-11-29 19:19:35,857 gateway rid=0259c2bd538b493fa9eb23ac285da162 enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:19:35,863 gateway rid=0259c2bd538b493fa9eb23ac285da162 user=- ruta=S01 GET /api/products -> 200 7ms
+2026-11-29 19:19:35,880 gateway rid=926a5642428243148756c15dc36df8c9 enruta a inventory GET /images/33a7fa270d9b8182 con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:19:35,891 gateway rid=926a5642428243148756c15dc36df8c9 user=- ruta=S03 GET /api/images/33a7fa270d9b8182 -> 200 12ms
+2026-11-29 19:19:35,917 gateway rid=63c369291d9a47ae9ab774a42cee8bd9 ruta S04 requiere sesion -> 401 sin llamar al backend
+2026-11-29 19:20:08,178 gateway rid=232755e37b6144f89a75d170e47ed5c9 enruta a inventory GET /products/choco-3 con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:20:08,210 gateway rid=232755e37b6144f89a75d170e47ed5c9 user=- ruta=S02 GET /api/products/choco-3 -> 200 39ms
+2026-11-29 19:20:08,217 gateway rid=4441067965fb4419873615cc042c17e3 enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+2026-11-29 19:20:08,227 gateway rid=4441067965fb4419873615cc042c17e3 user=- ruta=S01 GET /api/products -> 200 10ms
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [13888]

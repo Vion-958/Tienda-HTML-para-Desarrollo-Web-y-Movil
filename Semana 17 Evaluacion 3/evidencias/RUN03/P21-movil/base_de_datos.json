@@ -1,0 +1,32 @@
+[
+  {
+    "hora": "2026-11-29T19:19:35-03:00",
+    "descripcion": "Producto creado",
+    "consulta": "SELECT id, nombre, precio, stock, activo FROM inventory.productos WHERE id = %s",
+    "parametros": [
+      "choco-17"
+    ],
+    "filas": [
+      {
+        "id": "choco-17",
+        "nombre": "Bombones prueba RUN03 movil",
+        "precio": 7900,
+        "stock": 12,
+        "activo": 1
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T19:19:35-03:00",
+    "descripcion": "Imágenes del producto",
+    "consulta": "SELECT count(*) AS n FROM inventory.imagenes WHERE producto_id = %s",
+    "parametros": [
+      "choco-17"
+    ],
+    "filas": [
+      {
+        "n": 1
+      }
+    ]
+  }
+]

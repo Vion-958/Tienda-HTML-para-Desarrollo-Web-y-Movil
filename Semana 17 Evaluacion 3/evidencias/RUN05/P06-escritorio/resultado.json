@@ -1,0 +1,143 @@
+{
+  "prueba": "P06",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA06",
+  "inicio": "2026-11-29T19:23:23-03:00",
+  "fin": "2026-11-29T19:23:27-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: mensaje comprensible y carrito intacto; luego «pendiente de pago». Contrato: 503 y luego 201. Datos: sin pedido visible ni reserva durante el fallo; un pedido tras recuperarse.",
+  "observado": "Se cumplieron las 12 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r05ecli",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "detalle de choco-7 cargado",
+      "esperado": "botón de cantidad visible",
+      "observado": "botón de cantidad visible",
+      "ok": true
+    },
+    {
+      "criterio": "formulario de contacto visible",
+      "esperado": "#contactPanel visible",
+      "observado": "#contactPanel visible",
+      "ok": true
+    },
+    {
+      "criterio": "perfil precargado",
+      "esperado": "correo precargado desde clients",
+      "observado": "correo precargado desde clients",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje comprensible",
+      "esperado": "mensaje sobre la verificación de stock",
+      "observado": "mensaje sobre la verificación de stock",
+      "ok": true
+    },
+    {
+      "criterio": "POST /api/orders responde 503",
+      "esperado": "503",
+      "observado": "503",
+      "ok": true
+    },
+    {
+      "criterio": "el carrito se conserva",
+      "esperado": "1",
+      "observado": "1",
+      "ok": true
+    },
+    {
+      "criterio": "sin pedido visible durante el fallo",
+      "esperado": "3",
+      "observado": "3",
+      "ok": true
+    },
+    {
+      "criterio": "sin stock apartado por el intento fallido",
+      "esperado": "0",
+      "observado": "0",
+      "ok": true
+    },
+    {
+      "criterio": "la compra se completa tras recuperar inventory",
+      "esperado": "«pendiente de pago»",
+      "observado": "«pendiente de pago»",
+      "ok": true
+    },
+    {
+      "criterio": "un pedido nuevo tras recuperarse",
+      "esperado": "4",
+      "observado": "4",
+      "ok": true
+    },
+    {
+      "criterio": "stock de choco-7 baja en 1",
+      "esperado": "19",
+      "observado": "19",
+      "ok": true
+    }
+  ],
+  "notas": [
+    "2026-11-29T19:23:25-03:00 preparación del fallo: inventory detenido",
+    "mensaje con inventory detenido: No pudimos verificar el stock. Intenta de nuevo en unos minutos.",
+    "2026-11-29T19:23:26-03:00 inventory levantado de nuevo"
+  ],
+  "evidencias": [
+    "RUN05-E033",
+    "RUN05-E034",
+    "RUN05-E035",
+    "RUN05-E036",
+    "RUN05-E037",
+    "RUN05-E038"
+  ],
+  "x_request_ids": [
+    "06757dfe1290402c85036bdf8b5afd7d",
+    "1f1f1a41fbc146a49e707bf4660c07b2",
+    "2aca685d5151476b8c9b8679d7f1c25f",
+    "311d69941f404728984f8c70049f005a",
+    "3d3cccf440fe4d42a07e1ff22793c541",
+    "53e84d68840549f9920993f6a86d9e93",
+    "59b2a454f3b3420a9bad32887bf1da3d",
+    "8bea877acd764e3a92e7c1c0c2e994c9",
+    "9309a5791c7b448a9c820455cdef8188",
+    "967da974cdf44ea68a621b5a58131483",
+    "982f03ea317f4440b31b5bf0c31c79fe",
+    "a1489af87d79445cb514589d279fd3c2",
+    "a88306f435624cbf969c6cbd60894083",
+    "ad45fff3fe594039a44a71958537494f",
+    "b5b58fa5ad5a4e0a94715352a63bd4b0",
+    "bc77bda9fb1b40e3b073089d36d61105",
+    "dadbd660abd54e08aecb97a6d897a290",
+    "ed97f100623a4a988c85cd917be75225",
+    "f80c3b532d304b31b099ea8756906fa8",
+    "fd60628e8a3f458798c254bf328250a3",
+    "ffccc2babd4e4456a8f65e2461104949"
+  ],
+  "referencias": [
+    "59b2a454f3b3420a9bad32887bf1da3d",
+    "PAY-33A1DEB36F56",
+    "PAY-46C3E890F72C",
+    "PAY-BE5F5586B1FA",
+    "PAY-C989A0B8C0BC",
+    "a1489af87d79445cb514589d279fd3c2",
+    "dadbd660abd54e08aecb97a6d897a290",
+    "f80c3b532d304b31b099ea8756906fa8",
+    "fd60628e8a3f458798c254bf328250a3",
+    "ffccc2babd4e4456a8f65e2461104949",
+    "pedido=1010"
+  ],
+  "motivo": ""
+}

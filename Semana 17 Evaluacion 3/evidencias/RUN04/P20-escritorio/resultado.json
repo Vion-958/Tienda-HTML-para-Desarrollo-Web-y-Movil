@@ -1,0 +1,133 @@
+{
+  "prueba": "P20",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA22",
+  "inicio": "2026-11-29T19:21:19-03:00",
+  "fin": "2026-11-29T19:21:22-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: «Transferencia confirmada» y «En preparación». Contrato: 409 en el salto. Datos: pago aprobado y eventos en orden.",
+  "observado": "Se cumplieron las 10 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r04ecli",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "sesión iniciada como ernesto",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "pedido en Gestión de pedidos",
+      "esperado": "botón «Confirmar transferencia»",
+      "observado": "botón «Confirmar transferencia»",
+      "ok": true
+    },
+    {
+      "criterio": "transferencia confirmada",
+      "esperado": "«Transferencia confirmada…»",
+      "observado": "«Transferencia confirmada…»",
+      "ok": true
+    },
+    {
+      "criterio": "botón Preparar",
+      "esperado": "«Preparar»",
+      "observado": "«Preparar»",
+      "ok": true
+    },
+    {
+      "criterio": "pedido en preparación",
+      "esperado": "En preparación",
+      "observado": "En preparación",
+      "ok": true
+    },
+    {
+      "criterio": "transición inválida rechazada",
+      "esperado": "409",
+      "observado": "409",
+      "ok": true
+    },
+    {
+      "criterio": "pedido en_preparacion en orders",
+      "esperado": "en_preparacion",
+      "observado": "en_preparacion",
+      "ok": true
+    },
+    {
+      "criterio": "pago aprobado en payments",
+      "esperado": "aprobado",
+      "observado": "['aprobado']",
+      "ok": true
+    },
+    {
+      "criterio": "eventos registrados con el actor",
+      "esperado": "pendiente_pago → pagado → en_preparacion",
+      "observado": "['pendiente_pago', 'pagado', 'en_preparacion']",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN04-E106",
+    "RUN04-E107",
+    "RUN04-E108",
+    "RUN04-E109",
+    "RUN04-E110"
+  ],
+  "x_request_ids": [
+    "2679a0e2ab384724ad383edb141d8ac5",
+    "289e2372fc4640c98e35adad94fce9ef",
+    "2a9f11f5c1384c6fb034cdbaff14dd4f",
+    "48850872ed924d1ea5fb996b715558b8",
+    "50b686aa86ea4c508cc45291ef3d93db",
+    "84f8222c951b428e85922da90fa078d1",
+    "85848b3e1d654bd983204f51c0359186",
+    "8f09ddb3bf0940d1aba586467d1145c7",
+    "a39946cf1c544f599ce482e1cd9c8d8c",
+    "a821c6976f6d4077a2f083d46397aed3",
+    "a89b15aa68dc45ceab627779bea8e326",
+    "aa683a8143b8479a859f0a038f56eb17",
+    "b26a3851152c42daa98c464475fca242",
+    "b52953cbe8da4e58881412036a67e019",
+    "c28f8fc7ebea46ea869bdf2be13afea6",
+    "c74be84f3abf4e6eab4bda59834c38ec",
+    "ced661c60e2f41a4949c7b034e78fa58",
+    "f1ad48699a6b4af6b450e2ea9cad2172",
+    "f432df7b700e4bd1b6e390d44a82f3e5",
+    "f504ba3f174446d0a38295ebae6c97db",
+    "febbeddc16494bc2a1477686e3150b31"
+  ],
+  "referencias": [
+    "84f8222c951b428e85922da90fa078d1",
+    "8f09ddb3bf0940d1aba586467d1145c7",
+    "PAY-466C2D1EDC18",
+    "PAY-677B820B87DD",
+    "PAY-6BCAF69A0658",
+    "PAY-6D537AC68D0C",
+    "PAY-93CF5DF6518D",
+    "PAY-AD0066A7F928",
+    "a39946cf1c544f599ce482e1cd9c8d8c",
+    "aa683a8143b8479a859f0a038f56eb17",
+    "b26a3851152c42daa98c464475fca242",
+    "c28f8fc7ebea46ea869bdf2be13afea6",
+    "c74be84f3abf4e6eab4bda59834c38ec",
+    "ced661c60e2f41a4949c7b034e78fa58",
+    "f1ad48699a6b4af6b450e2ea9cad2172",
+    "f504ba3f174446d0a38295ebae6c97db",
+    "febbeddc16494bc2a1477686e3150b31",
+    "pedido=1012"
+  ],
+  "motivo": ""
+}

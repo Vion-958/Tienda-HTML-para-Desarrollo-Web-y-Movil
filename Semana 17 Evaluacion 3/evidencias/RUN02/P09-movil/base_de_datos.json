@@ -1,0 +1,42 @@
+[
+  {
+    "hora": "2026-11-29T18:59:30-03:00",
+    "descripcion": "Pedidos 1001 y 1002 antes",
+    "consulta": "SELECT id, user_id, estado, actualizado FROM orders.pedidos WHERE id IN (1001, 1002) ORDER BY id",
+    "parametros": [],
+    "filas": [
+      {
+        "id": 1001,
+        "user_id": "USR-001",
+        "estado": "pagado",
+        "actualizado": "2026-11-29 21:57:54"
+      },
+      {
+        "id": 1002,
+        "user_id": "USR-003",
+        "estado": "pendiente_pago",
+        "actualizado": "2026-11-29 21:57:54"
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T18:59:30-03:00",
+    "descripcion": "Pedidos 1001 y 1002 después",
+    "consulta": "SELECT id, user_id, estado, actualizado FROM orders.pedidos WHERE id IN (1001, 1002) ORDER BY id",
+    "parametros": [],
+    "filas": [
+      {
+        "id": 1001,
+        "user_id": "USR-001",
+        "estado": "pagado",
+        "actualizado": "2026-11-29 21:57:54"
+      },
+      {
+        "id": 1002,
+        "user_id": "USR-003",
+        "estado": "pendiente_pago",
+        "actualizado": "2026-11-29 21:57:54"
+      }
+    ]
+  }
+]

@@ -1,0 +1,190 @@
+[
+  {
+    "hora": "2026-11-29T18:58:41-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "0760d8edc18445eaa93289b59dbc7537",
+    "cabeceras_respuesta": {
+      "x-request-id": "0760d8edc18445eaa93289b59dbc7537",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "0760d8edc18445eaa93289b59dbc7537"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:41-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "6b9c08d5fbc54db19dcb8672f3faaa02",
+    "cabeceras_respuesta": {
+      "x-request-id": "6b9c08d5fbc54db19dcb8672f3faaa02",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "6b9c08d5fbc54db19dcb8672f3faaa02"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:41-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 200,
+    "x_request_id": "f969b1242aab4e71acaffc8771bd68e7",
+    "cabeceras_respuesta": {
+      "x-request-id": "f969b1242aab4e71acaffc8771bd68e7",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "username": "r02eper",
+      "password": "[oculto]"
+    },
+    "respuesta": {
+      "user_id": "USR-D833CD",
+      "username": "r02eper",
+      "roles": [
+        "user"
+      ],
+      "expires_in": 1799
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:41-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "794ffe671c544d119ec3301b5eda1f19",
+    "cabeceras_respuesta": {
+      "x-request-id": "794ffe671c544d119ec3301b5eda1f19",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-D833CD",
+        "nombre": "Cliente r02eper",
+        "email": "r02eper@example.com",
+        "telefono": "+56977776666",
+        "direccion": "Los Aromos 45, depto 12",
+        "comuna": "Ñuñoa"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:41-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/graphql",
+    "estado": 200,
+    "x_request_id": "99975079d13b4ef2be29910b0759c303",
+    "cabeceras_respuesta": {
+      "x-request-id": "99975079d13b4ef2be29910b0759c303",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "query": "query { misPedidos(tamano: 20) { total pedidos { id estado entrega comuna total creado metodoPago\n    items { nombre cantidad productoId producto { imagen } }\n    pago { id estado metodo } } } }",
+      "variables": {}
+    },
+    "respuesta": {
+      "data": {
+        "misPedidos": {
+          "total": 0,
+          "pedidos": []
+        }
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:41-03:00",
+    "origen": "navegador",
+    "metodo": "PUT",
+    "ruta": "/api/clients/me",
+    "estado": 401,
+    "x_request_id": "b03fabbdcaaa4cc18713655040a48734",
+    "cabeceras_respuesta": {
+      "x-request-id": "b03fabbdcaaa4cc18713655040a48734",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "nombre": "Cliente r02eper",
+      "email": "r02eper@example.com",
+      "telefono": "+56900001111",
+      "comuna": "Ñuñoa",
+      "direccion": "Los Aromos 45, depto 12"
+    },
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "b03fabbdcaaa4cc18713655040a48734"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:43-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "30bf56347a69405cb6b5f1d559dca4b6",
+    "cabeceras_respuesta": {
+      "x-request-id": "30bf56347a69405cb6b5f1d559dca4b6",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "30bf56347a69405cb6b5f1d559dca4b6"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:43-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "ded646995fab4a3f85c8c0b536afa1c6",
+    "cabeceras_respuesta": {
+      "x-request-id": "ded646995fab4a3f85c8c0b536afa1c6",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "ded646995fab4a3f85c8c0b536afa1c6"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:44-03:00",
+    "origen": "api",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 401,
+    "x_request_id": "cc5b82bcc92e4e42bfc9066856a12f9b",
+    "cabeceras_respuesta": {
+      "content-type": "application/json",
+      "x-request-id": "cc5b82bcc92e4e42bfc9066856a12f9b"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "cc5b82bcc92e4e42bfc9066856a12f9b"
+    },
+    "error": null
+  }
+]

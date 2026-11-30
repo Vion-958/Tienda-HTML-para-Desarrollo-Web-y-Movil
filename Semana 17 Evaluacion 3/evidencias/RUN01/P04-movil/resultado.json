@@ -1,0 +1,120 @@
+{
+  "prueba": "P04",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA04",
+  "inicio": "2026-11-29T18:56:58-03:00",
+  "fin": "2026-11-29T18:57:02-03:00",
+  "estado": "fallida",
+  "esperado": "Interfaz: tras el reintento, el pedido queda registrado. Datos: un solo pedido visible y una sola reserva para ese carrito.",
+  "observado": "un solo pedido para el carrito: esperado 1, observado 2 pedido(s): [1017, 1018]; una sola reserva de stock: esperado 1, observado 2",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r01mcli",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "detalle de choco-5 cargado",
+      "esperado": "botón de cantidad visible",
+      "observado": "botón de cantidad visible",
+      "ok": true
+    },
+    {
+      "criterio": "formulario de contacto visible",
+      "esperado": "#contactPanel visible",
+      "observado": "#contactPanel visible",
+      "ok": true
+    },
+    {
+      "criterio": "perfil precargado",
+      "esperado": "correo precargado desde clients",
+      "observado": "correo precargado desde clients",
+      "ok": true
+    },
+    {
+      "criterio": "el navegador informa un error tras el corte",
+      "esperado": "mensaje de error en el carrito",
+      "observado": "mensaje de error en el carrito",
+      "ok": true
+    },
+    {
+      "criterio": "el reintento termina",
+      "esperado": "«pendiente de pago»",
+      "observado": "«pendiente de pago»",
+      "ok": true
+    },
+    {
+      "criterio": "un solo pedido para el carrito",
+      "esperado": "1",
+      "observado": "2 pedido(s): [1017, 1018]",
+      "ok": false
+    },
+    {
+      "criterio": "una sola reserva de stock",
+      "esperado": "1",
+      "observado": "2",
+      "ok": false
+    }
+  ],
+  "notas": [
+    "mensaje tras el corte: No pudimos crear el pedido. Intenta de nuevo."
+  ],
+  "evidencias": [
+    "RUN01-E120",
+    "RUN01-E121",
+    "RUN01-E122",
+    "RUN01-E123",
+    "RUN01-E124",
+    "RUN01-E125"
+  ],
+  "x_request_ids": [
+    "003b546f67fa417795a123c5ca8dbc59",
+    "21768533f65648f49c263dba9e509108",
+    "25564d5295314375acd4f2c8f69b21fc",
+    "268cc580b805440aadab81edaf513438",
+    "2d71e4a7eedc4fe785de3b6cbca603df",
+    "3ca1591040f54197b4b2bc0afb2f65d0",
+    "3e30ac48c48b4aa1b87af1fd392530be",
+    "4beeb23c60d84c82b921452faf99c735",
+    "5038828054ab49a6b030edef1b806eea",
+    "781a15ed711c489fa75898d2e25d42b9",
+    "89159e8fbc81431c8b9fedf53c0cd7e5",
+    "a6a0c985f06f45c090d20a4ede851080",
+    "c55281bbbf3e4013960274ce881d23f2",
+    "d3bbb13ee7ef43f8a5d3753b1dcbc53a",
+    "dc1cd5b007754ed7b33904df1d77e68b",
+    "de2d325007684e0dbf012a9476785c5c",
+    "e39f7dc2b67e47b8aba5449cd87e79ac",
+    "ec0dbee2e25b4b1ca2f17c1a251f0e52",
+    "fcab0690f257426abe9c3ce9235efc7c",
+    "fdbdad7f18214d34962286190ce1e5f7"
+  ],
+  "referencias": [
+    "21768533f65648f49c263dba9e509108",
+    "4beeb23c60d84c82b921452faf99c735",
+    "781a15ed711c489fa75898d2e25d42b9",
+    "PAY-00886C907368",
+    "PAY-3D70784E7D73",
+    "PAY-E383B8E9E9ED",
+    "d3bbb13ee7ef43f8a5d3753b1dcbc53a",
+    "dc1cd5b007754ed7b33904df1d77e68b",
+    "e39f7dc2b67e47b8aba5449cd87e79ac",
+    "pedido=1017",
+    "pedido=1018"
+  ],
+  "motivo": ""
+}

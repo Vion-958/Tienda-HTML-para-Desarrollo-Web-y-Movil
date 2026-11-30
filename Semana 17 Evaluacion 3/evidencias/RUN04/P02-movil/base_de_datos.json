@@ -1,0 +1,80 @@
+[
+  {
+    "hora": "2026-11-29T19:21:36-03:00",
+    "descripcion": "Stock de choco-4 (antes)",
+    "consulta": "SELECT stock FROM inventory.productos WHERE id = %s",
+    "parametros": [
+      "choco-4"
+    ],
+    "filas": [
+      {
+        "stock": 20
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T19:21:38-03:00",
+    "descripcion": "Stock de choco-4 (tras la compra del otro cliente)",
+    "consulta": "SELECT stock FROM inventory.productos WHERE id = %s",
+    "parametros": [
+      "choco-4"
+    ],
+    "filas": [
+      {
+        "stock": 19
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T19:21:38-03:00",
+    "descripcion": "Pedidos visibles de USR-4C3BC4",
+    "consulta": "SELECT count(*) AS n FROM orders.pedidos WHERE user_id = %s AND estado NOT IN ('creando', 'fallido')",
+    "parametros": [
+      "USR-4C3BC4"
+    ],
+    "filas": [
+      {
+        "n": 1
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T19:21:39-03:00",
+    "descripcion": "Pedidos visibles de USR-4C3BC4",
+    "consulta": "SELECT count(*) AS n FROM orders.pedidos WHERE user_id = %s AND estado NOT IN ('creando', 'fallido')",
+    "parametros": [
+      "USR-4C3BC4"
+    ],
+    "filas": [
+      {
+        "n": 1
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T19:21:39-03:00",
+    "descripcion": "Pedidos visibles de USR-4C3BC4",
+    "consulta": "SELECT count(*) AS n FROM orders.pedidos WHERE user_id = %s AND estado NOT IN ('creando', 'fallido')",
+    "parametros": [
+      "USR-4C3BC4"
+    ],
+    "filas": [
+      {
+        "n": 1
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T19:21:39-03:00",
+    "descripcion": "Stock de choco-4 (después)",
+    "consulta": "SELECT stock FROM inventory.productos WHERE id = %s",
+    "parametros": [
+      "choco-4"
+    ],
+    "filas": [
+      {
+        "stock": 19
+      }
+    ]
+  }
+]

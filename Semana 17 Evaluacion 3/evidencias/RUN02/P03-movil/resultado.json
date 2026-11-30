@@ -1,0 +1,169 @@
+{
+  "prueba": "P03",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA03",
+  "inicio": "2026-11-29T18:59:07-03:00",
+  "fin": "2026-11-29T18:59:12-03:00",
+  "estado": "aprobada",
+  "esperado": "Tras el rechazo: «Pendiente de pago», pago «Rechazado» y botón «Pagar». Tras el reintento: «Pagado». Datos: dos pagos del pedido, uno rechazado y uno aprobado.",
+  "observado": "Se cumplieron las 15 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r02mcli",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "detalle de choco-6 cargado",
+      "esperado": "botón de cantidad visible",
+      "observado": "botón de cantidad visible",
+      "ok": true
+    },
+    {
+      "criterio": "formulario de contacto visible",
+      "esperado": "#contactPanel visible",
+      "observado": "#contactPanel visible",
+      "ok": true
+    },
+    {
+      "criterio": "perfil precargado",
+      "esperado": "correo precargado desde clients",
+      "observado": "correo precargado desde clients",
+      "ok": true
+    },
+    {
+      "criterio": "el navegador llega a SandboxPay",
+      "esperado": "URL /checkout/… de la pasarela sandbox",
+      "observado": "URL /checkout/… de la pasarela sandbox",
+      "ok": true
+    },
+    {
+      "criterio": "vuelve a Mi cuenta",
+      "esperado": "URL cuenta.php",
+      "observado": "URL cuenta.php",
+      "ok": true
+    },
+    {
+      "criterio": "pedido creado",
+      "esperado": "order.id",
+      "observado": "1016",
+      "ok": true
+    },
+    {
+      "criterio": "pedido sigue pendiente",
+      "esperado": "Pendiente de pago",
+      "observado": "Pendiente de pago",
+      "ok": true
+    },
+    {
+      "criterio": "pago rechazado visible",
+      "esperado": "Rechazado",
+      "observado": "Rechazado",
+      "ok": true
+    },
+    {
+      "criterio": "botón Pagar disponible",
+      "esperado": "botón «Pagar»",
+      "observado": "botón «Pagar»",
+      "ok": true
+    },
+    {
+      "criterio": "el navegador llega a SandboxPay",
+      "esperado": "URL /checkout/… de la pasarela sandbox",
+      "observado": "URL /checkout/… de la pasarela sandbox",
+      "ok": true
+    },
+    {
+      "criterio": "vuelve a Mi cuenta",
+      "esperado": "URL cuenta.php",
+      "observado": "URL cuenta.php",
+      "ok": true
+    },
+    {
+      "criterio": "pedido pagado tras el reintento",
+      "esperado": "Pagado",
+      "observado": "Pagado",
+      "ok": true
+    },
+    {
+      "criterio": "un pago rechazado y uno aprobado",
+      "esperado": "['aprobado', 'rechazado']",
+      "observado": "['aprobado', 'rechazado']",
+      "ok": true
+    },
+    {
+      "criterio": "pedido pagado en orders",
+      "esperado": "pagado",
+      "observado": "pagado",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN02-E112",
+    "RUN02-E113",
+    "RUN02-E114",
+    "RUN02-E115",
+    "RUN02-E116",
+    "RUN02-E117",
+    "RUN02-E118",
+    "RUN02-E119"
+  ],
+  "x_request_ids": [
+    "0571bf8dfc164a8889475db9c0810476",
+    "2c460ad54a324448a91bea7ee14775a7",
+    "2dd2688d32a943b99c05ed1b70d6d03d",
+    "36114c7c94f241baa218f436f35b119c",
+    "430a1b0d9c704843bc9622272d10048e",
+    "43c78535f66e4de8b1759c7fc48f504e",
+    "51fa7df2ebf540ed9d1fab356f8a8b9c",
+    "5520bc51a6954f7d87de40401004b3bd",
+    "5fe8069e2c8d4553808d4bd8c7fbd640",
+    "6d1bd1d0357c41eab735f8eae9bfde4b",
+    "7b12b50f063847ff8af9f85c66a71f33",
+    "7db4e206abf440fc8a9a2b404cdee98b",
+    "7dd275bd28034da9a121e62eb569b726",
+    "80c60185eafb410bae81effbeec3177b",
+    "82888cfc3c784687a19e970374bfe106",
+    "8a7648303d52473bb04f8474d3ff9611",
+    "8b6655cf0c8f49c587e656c8c99dbfe7",
+    "8c857e1006fd41a985944eaf0cca190d",
+    "93951c80106a41ccbb269797f4be8687",
+    "9bb2bd31312f4d4785c697353d8ac5d6",
+    "a7eb846c374b48ec8da92fffc9eabce9",
+    "aac624fb7251441ab50a0dbe6a09adda",
+    "b47ac17ef63e44efa6a4126979c63452",
+    "bba3dcf208de4b0eac449645544bb0f9",
+    "d01e918009974511a12bd2d5605b89e3",
+    "d73412ad33ed4736a13088f80ef6a2bd",
+    "d77642754d584cd0b612bf2cae12edf0"
+  ],
+  "referencias": [
+    "0571bf8dfc164a8889475db9c0810476",
+    "36114c7c94f241baa218f436f35b119c",
+    "430a1b0d9c704843bc9622272d10048e",
+    "43c78535f66e4de8b1759c7fc48f504e",
+    "80c60185eafb410bae81effbeec3177b",
+    "8b6655cf0c8f49c587e656c8c99dbfe7",
+    "PAY-67D99AB0ED4A",
+    "PAY-95ACB1034A1E",
+    "PAY-CFC280F06AF4",
+    "d77642754d584cd0b612bf2cae12edf0",
+    "pedido=1016"
+  ],
+  "motivo": ""
+}

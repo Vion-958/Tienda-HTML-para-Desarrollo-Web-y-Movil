@@ -1,0 +1,99 @@
+{
+  "prueba": "P10",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA10",
+  "inicio": "2026-11-29T19:22:04-03:00",
+  "fin": "2026-11-29T19:22:08-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: pedidos visibles y aviso de datos incompletos; luego, pagos visibles sin aviso. Contrato: GraphQL 200 con errors y luego sin errors.",
+  "observado": "Se cumplieron las 7 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como ana",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "Mis pedidos cargado",
+      "esperado": "filas visibles",
+      "observado": "filas visibles",
+      "ok": true
+    },
+    {
+      "criterio": "GraphQL entrega datos parciales con errors",
+      "esperado": "200 con errors",
+      "observado": "(200, 2)",
+      "ok": true
+    },
+    {
+      "criterio": "la interfaz advierte datos incompletos",
+      "esperado": "aviso visible",
+      "observado": "Algunos datos no se pudieron cargar (pago o imágenes). Se muestran los disponibles.",
+      "ok": true
+    },
+    {
+      "criterio": "los pedidos se siguen mostrando",
+      "esperado": ">= 1 fila",
+      "observado": "2",
+      "ok": true
+    },
+    {
+      "criterio": "pagos visibles otra vez",
+      "esperado": "«Aprobado» en #1001",
+      "observado": "«Aprobado» en #1001",
+      "ok": true
+    },
+    {
+      "criterio": "sin aviso tras recuperarse",
+      "esperado": "sin aviso",
+      "observado": "sin aviso",
+      "ok": true
+    }
+  ],
+  "notas": [
+    "2026-11-29T19:22:05-03:00 preparación del fallo: payments detenido",
+    "2026-11-29T19:22:06-03:00 payments levantado de nuevo"
+  ],
+  "evidencias": [
+    "RUN04-E175",
+    "RUN04-E176",
+    "RUN04-E177",
+    "RUN04-E178",
+    "RUN04-E179"
+  ],
+  "x_request_ids": [
+    "3ae35dfacc9248c684e50d9ddabbaf77",
+    "57712df6eaec43fd80eb99a99ddfadbd",
+    "7058cc2629fc45c6a11a9d0d0ebbbf85",
+    "7dce1c0172314112b46f5c046bba0f32",
+    "88ceb1e16dee4b2baf07b5ba16a91584",
+    "8a8e260fbecd4a209354d14ed4c4ae80",
+    "a11e8b8e4369448b99db28f8effe87ff",
+    "aa6136cd961847fe8cf82eec435d63a1",
+    "b0bb253c1e0a4c509e1a565f56dae06c",
+    "c7704b07749e4de19b4bea4ddf4ecb07",
+    "d36dc4cdf3ff455b866211b02f74bb12",
+    "edbef52f46c94c5881b5a98fa98454e3",
+    "facd50d512e1444c82e9858805f6f60e"
+  ],
+  "referencias": [
+    "88ceb1e16dee4b2baf07b5ba16a91584",
+    "c7704b07749e4de19b4bea4ddf4ecb07",
+    "edbef52f46c94c5881b5a98fa98454e3"
+  ],
+  "motivo": ""
+}

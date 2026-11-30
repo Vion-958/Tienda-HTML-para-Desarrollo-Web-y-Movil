@@ -1,0 +1,19 @@
+flowchart TB
+    N[Navegador - escritorio y movil] -->|HTTP, cookie HttpOnly| G[API Gateway :8000]
+    G --> S[Sitio PHP]
+    G --> A[Auth Service]
+    G --> QL[GraphQL Gateway]
+    G --> INV[inventory]
+    G --> ORD[orders]
+    G --> CLI[clients]
+    G --> PAY[payments]
+    QL --> ORD
+    ORD --> INV
+    ORD -->|v3.1: anular pago| PAY
+    PAY -->|webpay: API REST v1.2| WP[(Webpay Plus - integracion Transbank)]
+    PAY -->|sandbox: pruebas automaticas| SB[SandboxPay - doble de prueba]
+    WP -.->|retorno del navegador S23/S24| G
+    SB -.->|aviso firmado S17| G
+    A & INV & ORD & CLI & PAY --> PG[(PostgreSQL - un esquema y un rol por servicio)]
+    G -.->|cada servicio: token de solo lectura| V[(Vault - secret/servicio)]
+    A & QL & INV & ORD & CLI & PAY -.-> V

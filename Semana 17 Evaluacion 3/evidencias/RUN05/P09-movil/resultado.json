@@ -1,0 +1,88 @@
+{
+  "prueba": "P09",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA09",
+  "inicio": "2026-11-29T19:24:48-03:00",
+  "fin": "2026-11-29T19:24:50-03:00",
+  "estado": "aprobada",
+  "esperado": "Contrato: 404 sin datos para 1002 y pedido null en GraphQL; 409 para 1001. Datos: 1001 y 1002 sin cambios.",
+  "observado": "Se cumplieron las 6 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como ana",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "leer pedido ajeno: 404 sin datos",
+      "esperado": "404 sin order",
+      "observado": "(404, {'detail': 'Pedido no encontrado'})",
+      "ok": true
+    },
+    {
+      "criterio": "cancelar pedido ajeno: 404",
+      "esperado": "404",
+      "observado": "404",
+      "ok": true
+    },
+    {
+      "criterio": "GraphQL pedido ajeno: null",
+      "esperado": "data.pedido = null",
+      "observado": "{'data': {'pedido': None}}",
+      "ok": true
+    },
+    {
+      "criterio": "cancelar pedido pagado: 409",
+      "esperado": "409",
+      "observado": "(409, 'Este pedido ya fue pagado: no se puede cancelar desde la web. Escríbenos para gestionarlo.')",
+      "ok": true
+    },
+    {
+      "criterio": "sin cambios en la base",
+      "esperado": "[{'id': 1001, 'user_id': 'USR-001', 'estado': 'pagado', 'actualizado': '2026-11-29 22:23:00'}, {'id': 1002, 'user_id': 'USR-003', 'estado': 'pendiente_pago', 'actualizado': '2026-11-29 22:23:00'}]",
+      "observado": "[{'id': 1001, 'user_id': 'USR-001', 'estado': 'pagado', 'actualizado': '2026-11-29 22:23:00'}, {'id': 1002, 'user_id': 'USR-003', 'estado': 'pendiente_pago', 'actualizado': '2026-11-29 22:23:00'}]",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN05-E170",
+    "RUN05-E171",
+    "RUN05-E172",
+    "RUN05-E173",
+    "RUN05-E174"
+  ],
+  "x_request_ids": [
+    "00fcc82a69f4457f9b01df1d8b7307fa",
+    "03d5309e65f943f3a56d87576a64151e",
+    "0e8bdf81e9a341f38d4104ea18709d79",
+    "211c924877e248f7a581821269e44420",
+    "3784842dacbe401ea47bb67db95b6cd3",
+    "805aeefabf9740ed98c89f27c39e81bb",
+    "964118d8c19745d6975f35f3edfab7ce",
+    "c3b43b9c46354d2e967d5061218c6701",
+    "fcb1ff33abc2468d857b08dc6d34065b"
+  ],
+  "referencias": [
+    "00fcc82a69f4457f9b01df1d8b7307fa",
+    "0e8bdf81e9a341f38d4104ea18709d79",
+    "805aeefabf9740ed98c89f27c39e81bb",
+    "964118d8c19745d6975f35f3edfab7ce",
+    "c3b43b9c46354d2e967d5061218c6701"
+  ],
+  "motivo": ""
+}

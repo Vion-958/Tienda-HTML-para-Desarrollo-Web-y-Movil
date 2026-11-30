@@ -1,0 +1,197 @@
+id;prueba;viewport;tipo;archivo;descripcion;referencias
+RUN02-E001;P01;escritorio;captura;P01-escritorio/captura_01.png;Carrito listo para confirmar con tarjeta;
+RUN02-E002;P01;escritorio;captura;P01-escritorio/captura_02.png;SandboxPay con el monto del pedido;
+RUN02-E003;P01;escritorio;captura;P01-escritorio/captura_03.png;Mis pedidos con el pedido #1004 pagado;
+RUN02-E004;P01;escritorio;captura;P01-escritorio/captura_04.png;Sesión nueva: el pedido sigue pagado;
+RUN02-E005;P01;escritorio;captura;P01-escritorio/captura_05.png;Estado final de la pantalla;
+RUN02-E006;P01;escritorio;red;P01-escritorio/red.json;27 solicitudes al API Gateway (saneadas);5125cae1d09b435d83c1f969100aed38, 6985083ae6614f9090d990421f659d04, 74e16643a9df41009a37586bc2ca604f, 750dcb60d7e142c1971f0f6fc70df67f, PAY-DBD9E78BD2D5, c33034ce01fe414da97f9c13c8a3b5ed, d2d0d261582c452a960b9d5b63b2c564, feb2e0a9b5794bcc97cb52cd277da0f2, pedido=1004
+RUN02-E007;P01;escritorio;logs;P01-escritorio/logs.txt;289 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;5125cae1d09b435d83c1f969100aed38, 6985083ae6614f9090d990421f659d04, 74e16643a9df41009a37586bc2ca604f, 750dcb60d7e142c1971f0f6fc70df67f, PAY-DBD9E78BD2D5, c33034ce01fe414da97f9c13c8a3b5ed, d2d0d261582c452a960b9d5b63b2c564, feb2e0a9b5794bcc97cb52cd277da0f2, pedido=1004
+RUN02-E008;P01;escritorio;persistencia;P01-escritorio/base_de_datos.json;5 consultas a PostgreSQL;
+RUN02-E009;P02;escritorio;captura;P02-escritorio/captura_01.png;Mensaje de stock insuficiente;
+RUN02-E010;P02;escritorio;captura;P02-escritorio/captura_02.png;Estado final de la pantalla;
+RUN02-E011;P02;escritorio;red;P02-escritorio/red.json;20 solicitudes al API Gateway (saneadas);2f782eb8ad944cec9c4575be9169cc20, 8506841cb1d6494783d6db8dd4f8f28d, a3e4da17952a4eda8ef30e21781166be, cd5a1dcbb55f4021a75696b51a6f55be, e221289641b84fa8a2f1bcf1cfaaf6ea, f9be87694364484f8165064b721e84d4
+RUN02-E012;P02;escritorio;logs;P02-escritorio/logs.txt;194 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;2f782eb8ad944cec9c4575be9169cc20, 8506841cb1d6494783d6db8dd4f8f28d, a3e4da17952a4eda8ef30e21781166be, cd5a1dcbb55f4021a75696b51a6f55be, e221289641b84fa8a2f1bcf1cfaaf6ea, f9be87694364484f8165064b721e84d4
+RUN02-E013;P02;escritorio;persistencia;P02-escritorio/base_de_datos.json;6 consultas a PostgreSQL;
+RUN02-E014;P03;escritorio;captura;P03-escritorio/captura_01.png;SandboxPay con el monto del pedido;
+RUN02-E015;P03;escritorio;captura;P03-escritorio/captura_02.png;Pedido pendiente con pago rechazado y opción de pagar;
+RUN02-E016;P03;escritorio;captura;P03-escritorio/captura_03.png;SandboxPay con el monto del pedido;
+RUN02-E017;P03;escritorio;captura;P03-escritorio/captura_04.png;Pedido pagado después del reintento;
+RUN02-E018;P03;escritorio;captura;P03-escritorio/captura_05.png;Estado final de la pantalla;
+RUN02-E019;P03;escritorio;red;P03-escritorio/red.json;23 solicitudes al API Gateway (saneadas);115538e1a1b74158a4f69184601a690d, 3832da244a8d40d5bb49a920ee69b819, 7521c83cbb574f1cbcf4d20fa0142d45, 84e238ea19dc41a3822b7e41e6d12391, PAY-66DF01108069, PAY-DA6BD532E766, PAY-DBD9E78BD2D5, a721fd0e0ec5493eb296072351831e91, ccb07300aa5a4a11879618630ff96e66, f919603e2f22425697631020e113d9d2, pedido=1007
+RUN02-E020;P03;escritorio;logs;P03-escritorio/logs.txt;329 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;115538e1a1b74158a4f69184601a690d, 3832da244a8d40d5bb49a920ee69b819, 7521c83cbb574f1cbcf4d20fa0142d45, 84e238ea19dc41a3822b7e41e6d12391, PAY-66DF01108069, PAY-DA6BD532E766, PAY-DBD9E78BD2D5, a721fd0e0ec5493eb296072351831e91, ccb07300aa5a4a11879618630ff96e66, f919603e2f22425697631020e113d9d2, pedido=1007
+RUN02-E021;P03;escritorio;persistencia;P03-escritorio/base_de_datos.json;2 consultas a PostgreSQL;
+RUN02-E022;P04;escritorio;captura;P04-escritorio/captura_01.png;Mensaje que ve el cliente cuando se pierde la respuesta;
+RUN02-E023;P04;escritorio;captura;P04-escritorio/captura_02.png;Resultado del reintento;
+RUN02-E024;P04;escritorio;captura;P04-escritorio/captura_03.png;Estado final de la pantalla;
+RUN02-E025;P04;escritorio;red;P04-escritorio/red.json;17 solicitudes al API Gateway (saneadas);3c1ed42a98cd4cfe97f4c52054148cb3, 71c321e5b67940a08fc48a14cb16641f, 71d5b17261564949a605bc78921f67eb, 811b31ed7bb947b4bf775c0aeb37cd7d, PAY-7975B1AEFD7D, b6a98a51094545a39b9ac97f9313f75d, ce8c6b1d872b460b8e7eb28766d15d71, pedido=1008, pedido=1009
+RUN02-E026;P04;escritorio;logs;P04-escritorio/logs.txt;179 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;3c1ed42a98cd4cfe97f4c52054148cb3, 71c321e5b67940a08fc48a14cb16641f, 71d5b17261564949a605bc78921f67eb, 811b31ed7bb947b4bf775c0aeb37cd7d, PAY-7975B1AEFD7D, b6a98a51094545a39b9ac97f9313f75d, ce8c6b1d872b460b8e7eb28766d15d71, pedido=1008, pedido=1009
+RUN02-E027;P04;escritorio;persistencia;P04-escritorio/base_de_datos.json;4 consultas a PostgreSQL;
+RUN02-E028;P05;escritorio;captura;P05-escritorio/captura_01.png;Catálogo con inventory detenido;
+RUN02-E029;P05;escritorio;captura;P05-escritorio/captura_02.png;Catálogo después de levantar inventory;
+RUN02-E030;P05;escritorio;captura;P05-escritorio/captura_03.png;Estado final de la pantalla;
+RUN02-E031;P05;escritorio;red;P05-escritorio/red.json;4 solicitudes al API Gateway (saneadas);9259c6e4c4fd412baea24c08a90412e8
+RUN02-E032;P05;escritorio;logs;P05-escritorio/logs.txt;9 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;9259c6e4c4fd412baea24c08a90412e8
+RUN02-E033;P06;escritorio;captura;P06-escritorio/captura_01.png;Confirmar con inventory detenido;
+RUN02-E034;P06;escritorio;captura;P06-escritorio/captura_02.png;Compra completada después de levantar inventory;
+RUN02-E035;P06;escritorio;captura;P06-escritorio/captura_03.png;Estado final de la pantalla;
+RUN02-E036;P06;escritorio;red;P06-escritorio/red.json;15 solicitudes al API Gateway (saneadas);36575cc7b152428fa8a9460fb53a1815, 48c9baab79eb44a99bf3eb6c0b30d939, 7083a8a234ca4c37b71fc8b99ad52605, PAY-5CD9CDF4C6EF, ad28321ac261423aba5e322a1bc197bb, da727b53cd594b37a73703a3a5a070e4, pedido=1011
+RUN02-E037;P06;escritorio;logs;P06-escritorio/logs.txt;135 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;36575cc7b152428fa8a9460fb53a1815, 48c9baab79eb44a99bf3eb6c0b30d939, 7083a8a234ca4c37b71fc8b99ad52605, PAY-5CD9CDF4C6EF, ad28321ac261423aba5e322a1bc197bb, da727b53cd594b37a73703a3a5a070e4, pedido=1011
+RUN02-E038;P06;escritorio;persistencia;P06-escritorio/base_de_datos.json;9 consultas a PostgreSQL;
+RUN02-E039;P07;escritorio;captura;P07-escritorio/captura_01.png;Mis pedidos de ana;
+RUN02-E040;P07;escritorio;captura;P07-escritorio/captura_02.png;Estado final de la pantalla;
+RUN02-E041;P07;escritorio;red;P07-escritorio/red.json;5 solicitudes al API Gateway (saneadas);31cd4cdc5d884cf1a7a54fc436072daf, pedido=1001, pedido=1003
+RUN02-E042;P07;escritorio;logs;P07-escritorio/logs.txt;42 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;31cd4cdc5d884cf1a7a54fc436072daf, pedido=1001, pedido=1003
+RUN02-E043;P07;escritorio;persistencia;P07-escritorio/base_de_datos.json;2 consultas a PostgreSQL;
+RUN02-E044;P08;escritorio;captura;P08-escritorio/captura_01.png;Pedido #1012 pendiente antes de cancelar;
+RUN02-E045;P08;escritorio;captura;P08-escritorio/captura_02.png;Pedido #1012 cancelado tras recargar;
+RUN02-E046;P08;escritorio;captura;P08-escritorio/captura_03.png;Estado final de la pantalla;
+RUN02-E047;P08;escritorio;red;P08-escritorio/red.json;17 solicitudes al API Gateway (saneadas);3ea98e3f84a3419a884332f4c2bd4ea5, 5ea04dee75db48bdb72268d7393ae659, 73cc2e10db08419a84dacb7d5a49c964, PAY-5CD9CDF4C6EF, PAY-7975B1AEFD7D, PAY-DA6BD532E766, PAY-DBD9E78BD2D5, PAY-FA3778BE3324, c9963286bfa249e3a53f405008ddb821, d0c709e210494f2d9b41754b716f4642, e930622b501541a0a82558b099360532, fe341663993843928f7edba0cf1e1223, pedido=1012
+RUN02-E048;P08;escritorio;logs;P08-escritorio/logs.txt;351 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;3ea98e3f84a3419a884332f4c2bd4ea5, 5ea04dee75db48bdb72268d7393ae659, 73cc2e10db08419a84dacb7d5a49c964, PAY-5CD9CDF4C6EF, PAY-7975B1AEFD7D, PAY-DA6BD532E766, PAY-DBD9E78BD2D5, PAY-FA3778BE3324, c9963286bfa249e3a53f405008ddb821, d0c709e210494f2d9b41754b716f4642, e930622b501541a0a82558b099360532, fe341663993843928f7edba0cf1e1223, pedido=1012
+RUN02-E049;P08;escritorio;persistencia;P08-escritorio/base_de_datos.json;6 consultas a PostgreSQL;
+RUN02-E050;P09;escritorio;captura;P09-escritorio/captura_01.png;Sesión de ana durante los intentos (la pantalla no ofrece esas acciones);
+RUN02-E051;P09;escritorio;captura;P09-escritorio/captura_02.png;Estado final de la pantalla;
+RUN02-E052;P09;escritorio;red;P09-escritorio/red.json;9 solicitudes al API Gateway (saneadas);120f983bce794c6dbfc37b1d1327d9d4, 1660b673c9ad49dbb1ba9d3886289ec1, 5817284b91d149499526ad3f308a086c, a7fa56c34589441c96bb97822de1cf76, b0b3950609f5424daff5953344662577
+RUN02-E053;P09;escritorio;logs;P09-escritorio/logs.txt;88 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;120f983bce794c6dbfc37b1d1327d9d4, 1660b673c9ad49dbb1ba9d3886289ec1, 5817284b91d149499526ad3f308a086c, a7fa56c34589441c96bb97822de1cf76, b0b3950609f5424daff5953344662577
+RUN02-E054;P09;escritorio;persistencia;P09-escritorio/base_de_datos.json;2 consultas a PostgreSQL;
+RUN02-E055;P10;escritorio;captura;P10-escritorio/captura_01.png;Mis pedidos con payments detenido;
+RUN02-E056;P10;escritorio;captura;P10-escritorio/captura_02.png;Mis pedidos después de levantar payments;
+RUN02-E057;P10;escritorio;captura;P10-escritorio/captura_03.png;Estado final de la pantalla;
+RUN02-E058;P10;escritorio;red;P10-escritorio/red.json;13 solicitudes al API Gateway (saneadas);2b81fc2f014840f5a7eb84e658693041, 98f74d0ef932499b98d80d7dbd10605e, bb64cbfdb76b457ab2e7ff6ffe5d0e8d
+RUN02-E059;P10;escritorio;logs;P10-escritorio/logs.txt;130 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;2b81fc2f014840f5a7eb84e658693041, 98f74d0ef932499b98d80d7dbd10605e, bb64cbfdb76b457ab2e7ff6ffe5d0e8d
+RUN02-E060;P11;escritorio;captura;P11-escritorio/captura_01.png;Estado final de la pantalla;
+RUN02-E061;P11;escritorio;red;P11-escritorio/red.json;7 solicitudes al API Gateway (saneadas);8dbf36e64dc44585826244798b2dbaf6, cf1a18d830f64d6c82756762762c3050, f09a7ddc7e934e71916c0522ac0d8b5e
+RUN02-E062;P11;escritorio;logs;P11-escritorio/logs.txt;62 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;8dbf36e64dc44585826244798b2dbaf6, cf1a18d830f64d6c82756762762c3050, f09a7ddc7e934e71916c0522ac0d8b5e
+RUN02-E063;P12;escritorio;captura;P12-escritorio/captura_01.png;Mis datos guardados;
+RUN02-E064;P12;escritorio;captura;P12-escritorio/captura_02.png;Sesión nueva con los datos guardados;
+RUN02-E065;P12;escritorio;captura;P12-escritorio/captura_03.png;Estado final de la pantalla;
+RUN02-E066;P12;escritorio;red;P12-escritorio/red.json;15 solicitudes al API Gateway (saneadas);08f26716705f4eec9a3026f6c74a21cc, 1d1663d50dc4491d80a43b34e8e3e033, aef492d077904240a3c3906caadef400, fd0ca69dd71342b69daf7f9f2a0796c0
+RUN02-E067;P12;escritorio;logs;P12-escritorio/logs.txt;114 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;08f26716705f4eec9a3026f6c74a21cc, 1d1663d50dc4491d80a43b34e8e3e033, aef492d077904240a3c3906caadef400, fd0ca69dd71342b69daf7f9f2a0796c0
+RUN02-E068;P12;escritorio;persistencia;P12-escritorio/base_de_datos.json;1 consultas a PostgreSQL;
+RUN02-E069;P13;escritorio;captura;P13-escritorio/captura_01.png;Correo de otro cliente rechazado;
+RUN02-E070;P13;escritorio;captura;P13-escritorio/captura_02.png;Estado final de la pantalla;
+RUN02-E071;P13;escritorio;red;P13-escritorio/red.json;6 solicitudes al API Gateway (saneadas);aff67c5fffca451b87e359c3d3658811, e41c02b3642b40f39a8c5b80b6417182
+RUN02-E072;P13;escritorio;logs;P13-escritorio/logs.txt;43 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;aff67c5fffca451b87e359c3d3658811, e41c02b3642b40f39a8c5b80b6417182
+RUN02-E073;P13;escritorio;persistencia;P13-escritorio/base_de_datos.json;3 consultas a PostgreSQL;
+RUN02-E074;P14;escritorio;captura;P14-escritorio/captura_01.png;Guardar con la sesión vencida;
+RUN02-E075;P14;escritorio;captura;P14-escritorio/captura_02.png;Cuenta sin sesión;
+RUN02-E076;P14;escritorio;captura;P14-escritorio/captura_03.png;Estado final de la pantalla;
+RUN02-E077;P14;escritorio;red;P14-escritorio/red.json;9 solicitudes al API Gateway (saneadas);99975079d13b4ef2be29910b0759c303, b03fabbdcaaa4cc18713655040a48734, cc5b82bcc92e4e42bfc9066856a12f9b
+RUN02-E078;P14;escritorio;logs;P14-escritorio/logs.txt;40 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;99975079d13b4ef2be29910b0759c303, b03fabbdcaaa4cc18713655040a48734, cc5b82bcc92e4e42bfc9066856a12f9b
+RUN02-E079;P14;escritorio;persistencia;P14-escritorio/base_de_datos.json;4 consultas a PostgreSQL;
+RUN02-E080;P15;escritorio;captura;P15-escritorio/captura_01.png;Mi cuenta de un cliente sin administración;
+RUN02-E081;P15;escritorio;captura;P15-escritorio/captura_02.png;Estado final de la pantalla;
+RUN02-E082;P15;escritorio;red;P15-escritorio/red.json;7 solicitudes al API Gateway (saneadas);229e1ef16e30444eb7613344832bc7ed, 78ee342075f242c2aca278a41a2da505, fc36aaedfb9c48e2bd4508e4122f6b7b
+RUN02-E083;P15;escritorio;logs;P15-escritorio/logs.txt;56 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;229e1ef16e30444eb7613344832bc7ed, 78ee342075f242c2aca278a41a2da505, fc36aaedfb9c48e2bd4508e4122f6b7b
+RUN02-E084;P15;escritorio;persistencia;P15-escritorio/base_de_datos.json;2 consultas a PostgreSQL;
+RUN02-E085;P16;escritorio;captura;P16-escritorio/captura_01.png;Guardar con clients detenido;
+RUN02-E086;P16;escritorio;captura;P16-escritorio/captura_02.png;Guardado después de levantar clients;
+RUN02-E087;P16;escritorio;captura;P16-escritorio/captura_03.png;Estado final de la pantalla;
+RUN02-E088;P16;escritorio;red;P16-escritorio/red.json;7 solicitudes al API Gateway (saneadas);0975c3a5a56b46c2865d04a0b493fe79, 63385f86b5154c3d82db3f18d8058f31, 993bdaa87b7941288161eaf27cc91326
+RUN02-E089;P16;escritorio;logs;P16-escritorio/logs.txt;49 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;0975c3a5a56b46c2865d04a0b493fe79, 63385f86b5154c3d82db3f18d8058f31, 993bdaa87b7941288161eaf27cc91326
+RUN02-E090;P16;escritorio;persistencia;P16-escritorio/base_de_datos.json;1 consultas a PostgreSQL;
+RUN02-E091;P17;escritorio;captura;P17-escritorio/captura_01.png;Inicio en Escritorio 1366×768;
+RUN02-E092;P17;escritorio;captura;P17-escritorio/captura_02.png;Catálogo en Escritorio 1366×768;
+RUN02-E093;P17;escritorio;captura;P17-escritorio/captura_03.png;Detalle de producto en Escritorio 1366×768;
+RUN02-E094;P17;escritorio;captura;P17-escritorio/captura_04.png;Carrito con sesión en Escritorio 1366×768;
+RUN02-E095;P17;escritorio;captura;P17-escritorio/captura_05.png;Mi cuenta: pedidos y datos en Escritorio 1366×768;
+RUN02-E096;P17;escritorio;captura;P17-escritorio/captura_06.png;Estado final de la pantalla;
+RUN02-E097;P17;escritorio;red;P17-escritorio/red.json;20 solicitudes al API Gateway (saneadas);71e5a4d96c40400f9be9dc6e72bd9bfd
+RUN02-E098;P17;escritorio;logs;P17-escritorio/logs.txt;150 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;71e5a4d96c40400f9be9dc6e72bd9bfd
+RUN02-E099;P01;movil;captura;P01-movil/captura_01.png;Carrito listo para confirmar con tarjeta;
+RUN02-E100;P01;movil;captura;P01-movil/captura_02.png;SandboxPay con el monto del pedido;
+RUN02-E101;P01;movil;captura;P01-movil/captura_03.png;Mis pedidos con el pedido #1013 pagado;
+RUN02-E102;P01;movil;captura;P01-movil/captura_04.png;Sesión nueva: el pedido sigue pagado;
+RUN02-E103;P01;movil;captura;P01-movil/captura_05.png;Estado final de la pantalla;
+RUN02-E104;P01;movil;red;P01-movil/red.json;27 solicitudes al API Gateway (saneadas);22f1af84ae244180a9197bef5f6b41d5, 8a7648303d52473bb04f8474d3ff9611, 8ef54127135944529d7ae0acc99c0fd4, PAY-67D99AB0ED4A, d908d5176b264825949ff267dc1595e0, e14793c967b74a76a42f94bf110046b9, eeb1a941811c4e67a037a81594561940, fde003b3b6bd47daa7a4bce09df7691d, pedido=1013
+RUN02-E105;P01;movil;logs;P01-movil/logs.txt;289 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;22f1af84ae244180a9197bef5f6b41d5, 8a7648303d52473bb04f8474d3ff9611, 8ef54127135944529d7ae0acc99c0fd4, PAY-67D99AB0ED4A, d908d5176b264825949ff267dc1595e0, e14793c967b74a76a42f94bf110046b9, eeb1a941811c4e67a037a81594561940, fde003b3b6bd47daa7a4bce09df7691d, pedido=1013
+RUN02-E106;P01;movil;persistencia;P01-movil/base_de_datos.json;5 consultas a PostgreSQL;
+RUN02-E107;P02;movil;captura;P02-movil/captura_01.png;Mensaje de stock insuficiente;
+RUN02-E108;P02;movil;captura;P02-movil/captura_02.png;Estado final de la pantalla;
+RUN02-E109;P02;movil;red;P02-movil/red.json;20 solicitudes al API Gateway (saneadas);038263957a0e44d4a4fd8d2a7e7233a0, 510fbb861cb247d1a7b147bee2f95e1d, 5a8e4f26eb93452ba112e6339c37e1e3, 622398e93ef94e57a169536f33be106c, PAY-67D99AB0ED4A, adedf1bf7e084abba9c1736b33e12eca, ce0eb246255f4993b18f2ab8adab211d
+RUN02-E110;P02;movil;logs;P02-movil/logs.txt;236 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;038263957a0e44d4a4fd8d2a7e7233a0, 510fbb861cb247d1a7b147bee2f95e1d, 5a8e4f26eb93452ba112e6339c37e1e3, 622398e93ef94e57a169536f33be106c, PAY-67D99AB0ED4A, adedf1bf7e084abba9c1736b33e12eca, ce0eb246255f4993b18f2ab8adab211d
+RUN02-E111;P02;movil;persistencia;P02-movil/base_de_datos.json;6 consultas a PostgreSQL;
+RUN02-E112;P03;movil;captura;P03-movil/captura_01.png;SandboxPay con el monto del pedido;
+RUN02-E113;P03;movil;captura;P03-movil/captura_02.png;Pedido pendiente con pago rechazado y opción de pagar;
+RUN02-E114;P03;movil;captura;P03-movil/captura_03.png;SandboxPay con el monto del pedido;
+RUN02-E115;P03;movil;captura;P03-movil/captura_04.png;Pedido pagado después del reintento;
+RUN02-E116;P03;movil;captura;P03-movil/captura_05.png;Estado final de la pantalla;
+RUN02-E117;P03;movil;red;P03-movil/red.json;23 solicitudes al API Gateway (saneadas);0571bf8dfc164a8889475db9c0810476, 36114c7c94f241baa218f436f35b119c, 430a1b0d9c704843bc9622272d10048e, 43c78535f66e4de8b1759c7fc48f504e, 80c60185eafb410bae81effbeec3177b, 8b6655cf0c8f49c587e656c8c99dbfe7, PAY-67D99AB0ED4A, PAY-95ACB1034A1E, PAY-CFC280F06AF4, d77642754d584cd0b612bf2cae12edf0, pedido=1016
+RUN02-E118;P03;movil;logs;P03-movil/logs.txt;329 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;0571bf8dfc164a8889475db9c0810476, 36114c7c94f241baa218f436f35b119c, 430a1b0d9c704843bc9622272d10048e, 43c78535f66e4de8b1759c7fc48f504e, 80c60185eafb410bae81effbeec3177b, 8b6655cf0c8f49c587e656c8c99dbfe7, PAY-67D99AB0ED4A, PAY-95ACB1034A1E, PAY-CFC280F06AF4, d77642754d584cd0b612bf2cae12edf0, pedido=1016
+RUN02-E119;P03;movil;persistencia;P03-movil/base_de_datos.json;2 consultas a PostgreSQL;
+RUN02-E120;P04;movil;captura;P04-movil/captura_01.png;Mensaje que ve el cliente cuando se pierde la respuesta;
+RUN02-E121;P04;movil;captura;P04-movil/captura_02.png;Resultado del reintento;
+RUN02-E122;P04;movil;captura;P04-movil/captura_03.png;Estado final de la pantalla;
+RUN02-E123;P04;movil;red;P04-movil/red.json;17 solicitudes al API Gateway (saneadas);318f4168974d4a43a4c7da494635a7f0, 3a1dbb46a7df4f5b9a411c6db5919217, 3e0fa3ed1c924acf936aeb74d16cb5f5, 4637df6cb5fc42d39b47963cdc8d6195, PAY-4E003F003E43, a0b144bc1edf4cd8bc52b226c40df024, c2b54abe84c44b8cb27a6bba86779638, pedido=1017, pedido=1018
+RUN02-E124;P04;movil;logs;P04-movil/logs.txt;179 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;318f4168974d4a43a4c7da494635a7f0, 3a1dbb46a7df4f5b9a411c6db5919217, 3e0fa3ed1c924acf936aeb74d16cb5f5, 4637df6cb5fc42d39b47963cdc8d6195, PAY-4E003F003E43, a0b144bc1edf4cd8bc52b226c40df024, c2b54abe84c44b8cb27a6bba86779638, pedido=1017, pedido=1018
+RUN02-E125;P04;movil;persistencia;P04-movil/base_de_datos.json;4 consultas a PostgreSQL;
+RUN02-E126;P05;movil;captura;P05-movil/captura_01.png;Catálogo con inventory detenido;
+RUN02-E127;P05;movil;captura;P05-movil/captura_02.png;Catálogo después de levantar inventory;
+RUN02-E128;P05;movil;captura;P05-movil/captura_03.png;Estado final de la pantalla;
+RUN02-E129;P05;movil;red;P05-movil/red.json;4 solicitudes al API Gateway (saneadas);55d49212228e49d38bfd9cdaca4e5b51
+RUN02-E130;P05;movil;logs;P05-movil/logs.txt;9 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;55d49212228e49d38bfd9cdaca4e5b51
+RUN02-E131;P06;movil;captura;P06-movil/captura_01.png;Confirmar con inventory detenido;
+RUN02-E132;P06;movil;captura;P06-movil/captura_02.png;Compra completada después de levantar inventory;
+RUN02-E133;P06;movil;captura;P06-movil/captura_03.png;Estado final de la pantalla;
+RUN02-E134;P06;movil;red;P06-movil/red.json;15 solicitudes al API Gateway (saneadas);PAY-C8B90072D157, c18dedfa42ea4e72846bf984f639307b, e71a867446d344dc830014fe8547eeff, f6e9eafa4b4c4e0080585a585bbd0517, fbff1b85c4fe4a9da403c3c04ce6a954, fcb19f625e694ca29c9ecb07b7a7ea59, pedido=1020
+RUN02-E135;P06;movil;logs;P06-movil/logs.txt;135 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;PAY-C8B90072D157, c18dedfa42ea4e72846bf984f639307b, e71a867446d344dc830014fe8547eeff, f6e9eafa4b4c4e0080585a585bbd0517, fbff1b85c4fe4a9da403c3c04ce6a954, fcb19f625e694ca29c9ecb07b7a7ea59, pedido=1020
+RUN02-E136;P06;movil;persistencia;P06-movil/base_de_datos.json;9 consultas a PostgreSQL;
+RUN02-E137;P07;movil;captura;P07-movil/captura_01.png;Mis pedidos de ana;
+RUN02-E138;P07;movil;captura;P07-movil/captura_02.png;Estado final de la pantalla;
+RUN02-E139;P07;movil;red;P07-movil/red.json;5 solicitudes al API Gateway (saneadas);66731a2a4d8a48f4a4747375a12fb27b, pedido=1001, pedido=1003
+RUN02-E140;P07;movil;logs;P07-movil/logs.txt;53 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;66731a2a4d8a48f4a4747375a12fb27b, pedido=1001, pedido=1003
+RUN02-E141;P07;movil;persistencia;P07-movil/base_de_datos.json;2 consultas a PostgreSQL;
+RUN02-E142;P08;movil;captura;P08-movil/captura_01.png;Pedido #1021 pendiente antes de cancelar;
+RUN02-E143;P08;movil;captura;P08-movil/captura_02.png;Pedido #1021 cancelado tras recargar;
+RUN02-E144;P08;movil;captura;P08-movil/captura_03.png;Estado final de la pantalla;
+RUN02-E145;P08;movil;red;P08-movil/red.json;17 solicitudes al API Gateway (saneadas);267aa2fdb6e5427593c53ac7e48ba0f0, 73ae551e048b42029d1f9bedf84deca6, 90dabe4b491244c7a78e7d0f577ddf36, 92245e4fc9c6468aaf630b23eb3c2f64, 9499ef41845f46e48b024723f397e5e7, PAY-4E003F003E43, PAY-5991FF451796, PAY-67D99AB0ED4A, PAY-C8B90072D157, PAY-CFC280F06AF4, b635b56658314fa7a29da135332f0d2b, d0483536cf5948218bde514e1caeed67, pedido=1021
+RUN02-E146;P08;movil;logs;P08-movil/logs.txt;351 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;267aa2fdb6e5427593c53ac7e48ba0f0, 73ae551e048b42029d1f9bedf84deca6, 90dabe4b491244c7a78e7d0f577ddf36, 92245e4fc9c6468aaf630b23eb3c2f64, 9499ef41845f46e48b024723f397e5e7, PAY-4E003F003E43, PAY-5991FF451796, PAY-67D99AB0ED4A, PAY-C8B90072D157, PAY-CFC280F06AF4, b635b56658314fa7a29da135332f0d2b, d0483536cf5948218bde514e1caeed67, pedido=1021
+RUN02-E147;P08;movil;persistencia;P08-movil/base_de_datos.json;6 consultas a PostgreSQL;
+RUN02-E148;P09;movil;captura;P09-movil/captura_01.png;Sesión de ana durante los intentos (la pantalla no ofrece esas acciones);
+RUN02-E149;P09;movil;captura;P09-movil/captura_02.png;Estado final de la pantalla;
+RUN02-E150;P09;movil;red;P09-movil/red.json;9 solicitudes al API Gateway (saneadas);25fc9d12b8f64fa29134f53b6ee0367b, 4f32b85c32504086a2435ae383296dcd, c6595539623d4e0dae3dbd4b10784a05, d621e054e63c41198b51a93161ce266c, fbc0beea633c4ec5a85bc73aac381f06
+RUN02-E151;P09;movil;logs;P09-movil/logs.txt;88 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;25fc9d12b8f64fa29134f53b6ee0367b, 4f32b85c32504086a2435ae383296dcd, c6595539623d4e0dae3dbd4b10784a05, d621e054e63c41198b51a93161ce266c, fbc0beea633c4ec5a85bc73aac381f06
+RUN02-E152;P09;movil;persistencia;P09-movil/base_de_datos.json;2 consultas a PostgreSQL;
+RUN02-E153;P10;movil;captura;P10-movil/captura_01.png;Mis pedidos con payments detenido;
+RUN02-E154;P10;movil;captura;P10-movil/captura_02.png;Mis pedidos después de levantar payments;
+RUN02-E155;P10;movil;captura;P10-movil/captura_03.png;Estado final de la pantalla;
+RUN02-E156;P10;movil;red;P10-movil/red.json;13 solicitudes al API Gateway (saneadas);650f1e9d2c904beebd88374ebf295f03, 89ad9c099d1246e3b5252d542532254d, ccb5251173dc4f8ba6c01c7b6f3281d4
+RUN02-E157;P10;movil;logs;P10-movil/logs.txt;130 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;650f1e9d2c904beebd88374ebf295f03, 89ad9c099d1246e3b5252d542532254d, ccb5251173dc4f8ba6c01c7b6f3281d4
+RUN02-E158;P11;movil;captura;P11-movil/captura_01.png;Estado final de la pantalla;
+RUN02-E159;P11;movil;red;P11-movil/red.json;7 solicitudes al API Gateway (saneadas);6b7f7491d8054debbf6f1f20548ef6b9, 8122a4669dc847e3bde08db63e1a868b, c9c4cca4334749a487d6e832be91258f
+RUN02-E160;P11;movil;logs;P11-movil/logs.txt;62 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;6b7f7491d8054debbf6f1f20548ef6b9, 8122a4669dc847e3bde08db63e1a868b, c9c4cca4334749a487d6e832be91258f
+RUN02-E161;P12;movil;captura;P12-movil/captura_01.png;Mis datos guardados;
+RUN02-E162;P12;movil;captura;P12-movil/captura_02.png;Sesión nueva con los datos guardados;
+RUN02-E163;P12;movil;captura;P12-movil/captura_03.png;Estado final de la pantalla;
+RUN02-E164;P12;movil;red;P12-movil/red.json;15 solicitudes al API Gateway (saneadas);79f9345719c04feaa262a8b36b49e85e, 995112d9ea654aea9c9f970f83ab3d0f, 9ea5cb51a5c24283ae62324d3b20a963, e44bd286241749fc9c1216d806ebff6e
+RUN02-E165;P12;movil;logs;P12-movil/logs.txt;114 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;79f9345719c04feaa262a8b36b49e85e, 995112d9ea654aea9c9f970f83ab3d0f, 9ea5cb51a5c24283ae62324d3b20a963, e44bd286241749fc9c1216d806ebff6e
+RUN02-E166;P12;movil;persistencia;P12-movil/base_de_datos.json;1 consultas a PostgreSQL;
+RUN02-E167;P13;movil;captura;P13-movil/captura_01.png;Correo de otro cliente rechazado;
+RUN02-E168;P13;movil;captura;P13-movil/captura_02.png;Estado final de la pantalla;
+RUN02-E169;P13;movil;red;P13-movil/red.json;6 solicitudes al API Gateway (saneadas);2f1aa15ffdb14c749974183a18daf053, c497c2918a4e4f7bbe90777fa9a047e4
+RUN02-E170;P13;movil;logs;P13-movil/logs.txt;43 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;2f1aa15ffdb14c749974183a18daf053, c497c2918a4e4f7bbe90777fa9a047e4
+RUN02-E171;P13;movil;persistencia;P13-movil/base_de_datos.json;3 consultas a PostgreSQL;
+RUN02-E172;P14;movil;captura;P14-movil/captura_01.png;Guardar con la sesión vencida;
+RUN02-E173;P14;movil;captura;P14-movil/captura_02.png;Cuenta sin sesión;
+RUN02-E174;P14;movil;captura;P14-movil/captura_03.png;Estado final de la pantalla;
+RUN02-E175;P14;movil;red;P14-movil/red.json;9 solicitudes al API Gateway (saneadas);28dc55703aac44838cff572fa3d860bb, 42be41a57cea470bbf6ec71e3e5f116e, f0b31a31457f4f85817e48a5c72bd076
+RUN02-E176;P14;movil;logs;P14-movil/logs.txt;40 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;28dc55703aac44838cff572fa3d860bb, 42be41a57cea470bbf6ec71e3e5f116e, f0b31a31457f4f85817e48a5c72bd076
+RUN02-E177;P14;movil;persistencia;P14-movil/base_de_datos.json;4 consultas a PostgreSQL;
+RUN02-E178;P15;movil;captura;P15-movil/captura_01.png;Mi cuenta de un cliente sin administración;
+RUN02-E179;P15;movil;captura;P15-movil/captura_02.png;Estado final de la pantalla;
+RUN02-E180;P15;movil;red;P15-movil/red.json;7 solicitudes al API Gateway (saneadas);18edd6e719fe416685364d8473749ec4, 7fd074096c03479487e6c2fbf9c2d88c, 8fd136de196d47c9a713935c6f3391b4
+RUN02-E181;P15;movil;logs;P15-movil/logs.txt;56 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;18edd6e719fe416685364d8473749ec4, 7fd074096c03479487e6c2fbf9c2d88c, 8fd136de196d47c9a713935c6f3391b4
+RUN02-E182;P15;movil;persistencia;P15-movil/base_de_datos.json;2 consultas a PostgreSQL;
+RUN02-E183;P16;movil;captura;P16-movil/captura_01.png;Guardar con clients detenido;
+RUN02-E184;P16;movil;captura;P16-movil/captura_02.png;Guardado después de levantar clients;
+RUN02-E185;P16;movil;captura;P16-movil/captura_03.png;Estado final de la pantalla;
+RUN02-E186;P16;movil;red;P16-movil/red.json;7 solicitudes al API Gateway (saneadas);26f51117756040709b238df4bfd4351f, 56f8198a75ff4ffcb3090e497af05f95, e6ee8353a497444a940edfd90323de13
+RUN02-E187;P16;movil;logs;P16-movil/logs.txt;49 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;26f51117756040709b238df4bfd4351f, 56f8198a75ff4ffcb3090e497af05f95, e6ee8353a497444a940edfd90323de13
+RUN02-E188;P16;movil;persistencia;P16-movil/base_de_datos.json;1 consultas a PostgreSQL;
+RUN02-E189;P17;movil;captura;P17-movil/captura_01.png;Inicio en Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil);
+RUN02-E190;P17;movil;captura;P17-movil/captura_02.png;Catálogo en Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil);
+RUN02-E191;P17;movil;captura;P17-movil/captura_03.png;Detalle de producto en Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil);
+RUN02-E192;P17;movil;captura;P17-movil/captura_04.png;Carrito con sesión en Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil);
+RUN02-E193;P17;movil;captura;P17-movil/captura_05.png;Mi cuenta: pedidos y datos en Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil);
+RUN02-E194;P17;movil;captura;P17-movil/captura_06.png;Estado final de la pantalla;
+RUN02-E195;P17;movil;red;P17-movil/red.json;20 solicitudes al API Gateway (saneadas);94ac02f776814b2983ab631172c981bf
+RUN02-E196;P17;movil;logs;P17-movil/logs.txt;150 líneas de log de los servicios con los X-Request-ID, pedidos y pagos de la prueba;94ac02f776814b2983ab631172c981bf

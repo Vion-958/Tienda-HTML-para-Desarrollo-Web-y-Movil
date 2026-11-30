@@ -1,0 +1,664 @@
+2026-11-29 18:57:54,012 orders rid=- Vault: leido secret/orders v1 (cache de 30 s)
+2026-11-29 18:57:54,087 orders rid=- BD postgres orders: lista (postgresql://127.0.0.1:5433/postgres, esquema orders)
+INFO:     Started server process [2768]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9102 (Press CTRL+C to quit)
+2026-11-29 18:57:58,109 orders rid=74e16643a9df41009a37586bc2ca604f Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:57:58,112 orders rid=74e16643a9df41009a37586bc2ca604f BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:57:58,113 orders rid=74e16643a9df41009a37586bc2ca604f BD postgres orders: SELECT pedidos (0 filas)
+2026-11-29 18:57:58,116 orders rid=74e16643a9df41009a37586bc2ca604f caller=graphql GET /orders -> 200 9ms
+2026-11-29 18:57:59,140 orders rid=feb2e0a9b5794bcc97cb52cd277da0f2 Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:57:59,141 orders rid=feb2e0a9b5794bcc97cb52cd277da0f2 BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:57:59,142 orders rid=feb2e0a9b5794bcc97cb52cd277da0f2 llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:57:59,152 orders rid=feb2e0a9b5794bcc97cb52cd277da0f2 BD postgres orders: INSERT pedido_items (1 filas)
+2026-11-29 18:57:59,152 orders rid=feb2e0a9b5794bcc97cb52cd277da0f2 BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:57:59,153 orders rid=feb2e0a9b5794bcc97cb52cd277da0f2 BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:57:59,153 orders rid=feb2e0a9b5794bcc97cb52cd277da0f2 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:57:59,153 orders rid=feb2e0a9b5794bcc97cb52cd277da0f2 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:57:59,154 orders rid=feb2e0a9b5794bcc97cb52cd277da0f2 pedido creado id=1004 user=USR-CCBC4D total=18500
+2026-11-29 18:57:59,154 orders rid=feb2e0a9b5794bcc97cb52cd277da0f2 caller=gateway POST /orders -> 201 16ms
+2026-11-29 18:57:59,178 orders rid=750dcb60d7e142c1971f0f6fc70df67f Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:57:59,181 orders rid=750dcb60d7e142c1971f0f6fc70df67f BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:57:59,182 orders rid=750dcb60d7e142c1971f0f6fc70df67f caller=payments GET /internal/orders/1004 -> 200 6ms
+2026-11-29 18:57:59,427 orders rid=78e0564ca28c405fabec3925202fb32a Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:57:59,428 orders rid=78e0564ca28c405fabec3925202fb32a BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:57:59,429 orders rid=78e0564ca28c405fabec3925202fb32a caller=payments GET /internal/orders/1004 -> 200 3ms
+2026-11-29 18:57:59,432 orders rid=78e0564ca28c405fabec3925202fb32a Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:57:59,434 orders rid=78e0564ca28c405fabec3925202fb32a BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:57:59,435 orders rid=78e0564ca28c405fabec3925202fb32a BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:57:59,435 orders rid=78e0564ca28c405fabec3925202fb32a BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:57:59,436 orders rid=78e0564ca28c405fabec3925202fb32a BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:57:59,437 orders rid=78e0564ca28c405fabec3925202fb32a llama a inventory POST /internal/reservations/1004/confirm con token_inventory de Vault secret/orders v1
+2026-11-29 18:57:59,448 orders rid=78e0564ca28c405fabec3925202fb32a caller=payments POST /internal/orders/1004/paid -> 200 17ms
+2026-11-29 18:57:59,849 orders rid=c33034ce01fe414da97f9c13c8a3b5ed Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:57:59,854 orders rid=c33034ce01fe414da97f9c13c8a3b5ed BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:57:59,855 orders rid=c33034ce01fe414da97f9c13c8a3b5ed BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:57:59,855 orders rid=c33034ce01fe414da97f9c13c8a3b5ed BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:57:59,856 orders rid=c33034ce01fe414da97f9c13c8a3b5ed caller=graphql GET /orders -> 200 10ms
+2026-11-29 18:58:00,383 orders rid=5125cae1d09b435d83c1f969100aed38 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:00,384 orders rid=5125cae1d09b435d83c1f969100aed38 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:00,385 orders rid=5125cae1d09b435d83c1f969100aed38 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:00,385 orders rid=5125cae1d09b435d83c1f969100aed38 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:00,386 orders rid=5125cae1d09b435d83c1f969100aed38 caller=graphql GET /orders -> 200 6ms
+2026-11-29 18:58:01,009 orders rid=6985083ae6614f9090d990421f659d04 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:01,010 orders rid=6985083ae6614f9090d990421f659d04 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:01,010 orders rid=6985083ae6614f9090d990421f659d04 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:01,011 orders rid=6985083ae6614f9090d990421f659d04 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:01,011 orders rid=6985083ae6614f9090d990421f659d04 caller=graphql GET /orders -> 200 3ms
+2026-11-29 18:58:02,955 orders rid=e221289641b84fa8a2f1bcf1cfaaf6ea Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:02,956 orders rid=e221289641b84fa8a2f1bcf1cfaaf6ea BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:02,957 orders rid=e221289641b84fa8a2f1bcf1cfaaf6ea BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:02,957 orders rid=e221289641b84fa8a2f1bcf1cfaaf6ea BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:02,958 orders rid=e221289641b84fa8a2f1bcf1cfaaf6ea caller=graphql GET /orders -> 200 3ms
+2026-11-29 18:58:04,765 orders rid=a3e4da17952a4eda8ef30e21781166be Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:04,768 orders rid=a3e4da17952a4eda8ef30e21781166be BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:04,771 orders rid=a3e4da17952a4eda8ef30e21781166be BD postgres orders: SELECT pedidos (0 filas)
+2026-11-29 18:58:04,773 orders rid=a3e4da17952a4eda8ef30e21781166be caller=graphql GET /orders -> 200 11ms
+2026-11-29 18:58:04,797 orders rid=f9be87694364484f8165064b721e84d4 Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:58:04,798 orders rid=f9be87694364484f8165064b721e84d4 BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:58:04,800 orders rid=f9be87694364484f8165064b721e84d4 llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:58:04,810 orders rid=f9be87694364484f8165064b721e84d4 BD postgres orders: INSERT pedido_items (1 filas)
+2026-11-29 18:58:04,811 orders rid=f9be87694364484f8165064b721e84d4 BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:58:04,811 orders rid=f9be87694364484f8165064b721e84d4 BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:58:04,812 orders rid=f9be87694364484f8165064b721e84d4 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:04,812 orders rid=f9be87694364484f8165064b721e84d4 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:04,813 orders rid=f9be87694364484f8165064b721e84d4 pedido creado id=1005 user=USR-65293E total=6500
+2026-11-29 18:58:04,814 orders rid=f9be87694364484f8165064b721e84d4 caller=gateway POST /orders -> 201 18ms
+2026-11-29 18:58:05,427 orders rid=cd5a1dcbb55f4021a75696b51a6f55be Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:58:05,429 orders rid=cd5a1dcbb55f4021a75696b51a6f55be BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:58:05,430 orders rid=cd5a1dcbb55f4021a75696b51a6f55be llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:58:05,438 orders rid=cd5a1dcbb55f4021a75696b51a6f55be BD postgres orders: DELETE pedidos (1 filas)
+2026-11-29 18:58:05,440 orders rid=cd5a1dcbb55f4021a75696b51a6f55be caller=gateway POST /orders -> 409 14ms
+2026-11-29 18:58:05,580 orders rid=8506841cb1d6494783d6db8dd4f8f28d Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:58:05,581 orders rid=8506841cb1d6494783d6db8dd4f8f28d BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:05,582 orders rid=8506841cb1d6494783d6db8dd4f8f28d BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:58:05,582 orders rid=8506841cb1d6494783d6db8dd4f8f28d BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:58:05,583 orders rid=8506841cb1d6494783d6db8dd4f8f28d llama a inventory POST /internal/reservations/1005/release con token_inventory de Vault secret/orders v1
+2026-11-29 18:58:05,590 orders rid=8506841cb1d6494783d6db8dd4f8f28d BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:05,590 orders rid=8506841cb1d6494783d6db8dd4f8f28d BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:05,591 orders rid=8506841cb1d6494783d6db8dd4f8f28d BD postgres orders: SELECT pedido_eventos (2 filas)
+2026-11-29 18:58:05,591 orders rid=8506841cb1d6494783d6db8dd4f8f28d caller=gateway POST /orders/1005/cancel -> 200 13ms
+2026-11-29 18:58:07,455 orders rid=115538e1a1b74158a4f69184601a690d Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:07,461 orders rid=115538e1a1b74158a4f69184601a690d BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:07,462 orders rid=115538e1a1b74158a4f69184601a690d BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:07,462 orders rid=115538e1a1b74158a4f69184601a690d BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:07,463 orders rid=115538e1a1b74158a4f69184601a690d caller=graphql GET /orders -> 200 8ms
+2026-11-29 18:58:08,234 orders rid=ccb07300aa5a4a11879618630ff96e66 Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:58:08,236 orders rid=ccb07300aa5a4a11879618630ff96e66 BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:58:08,237 orders rid=ccb07300aa5a4a11879618630ff96e66 llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:58:08,248 orders rid=ccb07300aa5a4a11879618630ff96e66 BD postgres orders: INSERT pedido_items (1 filas)
+2026-11-29 18:58:08,248 orders rid=ccb07300aa5a4a11879618630ff96e66 BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:58:08,248 orders rid=ccb07300aa5a4a11879618630ff96e66 BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:58:08,249 orders rid=ccb07300aa5a4a11879618630ff96e66 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:08,249 orders rid=ccb07300aa5a4a11879618630ff96e66 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:08,250 orders rid=ccb07300aa5a4a11879618630ff96e66 pedido creado id=1007 user=USR-CCBC4D total=18500
+2026-11-29 18:58:08,251 orders rid=ccb07300aa5a4a11879618630ff96e66 caller=gateway POST /orders -> 201 18ms
+2026-11-29 18:58:08,275 orders rid=7521c83cbb574f1cbcf4d20fa0142d45 Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:58:08,277 orders rid=7521c83cbb574f1cbcf4d20fa0142d45 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:08,277 orders rid=7521c83cbb574f1cbcf4d20fa0142d45 caller=payments GET /internal/orders/1007 -> 200 3ms
+2026-11-29 18:58:08,875 orders rid=f919603e2f22425697631020e113d9d2 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:08,878 orders rid=f919603e2f22425697631020e113d9d2 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:08,879 orders rid=f919603e2f22425697631020e113d9d2 BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:58:08,882 orders rid=f919603e2f22425697631020e113d9d2 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:08,884 orders rid=f919603e2f22425697631020e113d9d2 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:08,884 orders rid=f919603e2f22425697631020e113d9d2 caller=graphql GET /orders -> 200 10ms
+2026-11-29 18:58:09,105 orders rid=a721fd0e0ec5493eb296072351831e91 Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:58:09,107 orders rid=a721fd0e0ec5493eb296072351831e91 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:09,107 orders rid=a721fd0e0ec5493eb296072351831e91 caller=payments GET /internal/orders/1007 -> 200 3ms
+2026-11-29 18:58:09,277 orders rid=b7651029cdb14ad5aed981ab273b8af5 Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:58:09,279 orders rid=b7651029cdb14ad5aed981ab273b8af5 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:09,279 orders rid=b7651029cdb14ad5aed981ab273b8af5 caller=payments GET /internal/orders/1007 -> 200 3ms
+2026-11-29 18:58:09,282 orders rid=b7651029cdb14ad5aed981ab273b8af5 Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:58:09,283 orders rid=b7651029cdb14ad5aed981ab273b8af5 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:09,283 orders rid=b7651029cdb14ad5aed981ab273b8af5 BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:58:09,284 orders rid=b7651029cdb14ad5aed981ab273b8af5 BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:58:09,284 orders rid=b7651029cdb14ad5aed981ab273b8af5 BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:58:09,285 orders rid=b7651029cdb14ad5aed981ab273b8af5 llama a inventory POST /internal/reservations/1007/confirm con token_inventory de Vault secret/orders v1
+2026-11-29 18:58:09,293 orders rid=b7651029cdb14ad5aed981ab273b8af5 caller=payments POST /internal/orders/1007/paid -> 200 12ms
+2026-11-29 18:58:09,694 orders rid=3832da244a8d40d5bb49a920ee69b819 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:09,697 orders rid=3832da244a8d40d5bb49a920ee69b819 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:09,698 orders rid=3832da244a8d40d5bb49a920ee69b819 BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:58:09,699 orders rid=3832da244a8d40d5bb49a920ee69b819 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:09,699 orders rid=3832da244a8d40d5bb49a920ee69b819 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:09,700 orders rid=3832da244a8d40d5bb49a920ee69b819 caller=graphql GET /orders -> 200 7ms
+2026-11-29 18:58:11,680 orders rid=71c321e5b67940a08fc48a14cb16641f Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:11,681 orders rid=71c321e5b67940a08fc48a14cb16641f BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:11,682 orders rid=71c321e5b67940a08fc48a14cb16641f BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:58:11,682 orders rid=71c321e5b67940a08fc48a14cb16641f BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:11,683 orders rid=71c321e5b67940a08fc48a14cb16641f BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:11,683 orders rid=71c321e5b67940a08fc48a14cb16641f caller=graphql GET /orders -> 200 5ms
+2026-11-29 18:58:12,764 orders rid=3c1ed42a98cd4cfe97f4c52054148cb3 Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:58:12,766 orders rid=3c1ed42a98cd4cfe97f4c52054148cb3 BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:58:12,767 orders rid=3c1ed42a98cd4cfe97f4c52054148cb3 llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:58:12,774 orders rid=3c1ed42a98cd4cfe97f4c52054148cb3 BD postgres orders: INSERT pedido_items (1 filas)
+2026-11-29 18:58:12,774 orders rid=3c1ed42a98cd4cfe97f4c52054148cb3 BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:58:12,775 orders rid=3c1ed42a98cd4cfe97f4c52054148cb3 BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:58:12,775 orders rid=3c1ed42a98cd4cfe97f4c52054148cb3 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:12,775 orders rid=3c1ed42a98cd4cfe97f4c52054148cb3 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:12,776 orders rid=3c1ed42a98cd4cfe97f4c52054148cb3 pedido creado id=1008 user=USR-CCBC4D total=4200
+2026-11-29 18:58:12,776 orders rid=3c1ed42a98cd4cfe97f4c52054148cb3 caller=gateway POST /orders -> 201 13ms
+2026-11-29 18:58:13,005 orders rid=b6a98a51094545a39b9ac97f9313f75d Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:58:13,008 orders rid=b6a98a51094545a39b9ac97f9313f75d BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:58:13,010 orders rid=b6a98a51094545a39b9ac97f9313f75d llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:58:13,019 orders rid=b6a98a51094545a39b9ac97f9313f75d BD postgres orders: INSERT pedido_items (1 filas)
+2026-11-29 18:58:13,019 orders rid=b6a98a51094545a39b9ac97f9313f75d BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:58:13,019 orders rid=b6a98a51094545a39b9ac97f9313f75d BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:58:13,019 orders rid=b6a98a51094545a39b9ac97f9313f75d BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:13,020 orders rid=b6a98a51094545a39b9ac97f9313f75d BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:13,020 orders rid=b6a98a51094545a39b9ac97f9313f75d pedido creado id=1009 user=USR-CCBC4D total=4200
+2026-11-29 18:58:13,021 orders rid=b6a98a51094545a39b9ac97f9313f75d caller=gateway POST /orders -> 201 17ms
+2026-11-29 18:58:13,041 orders rid=ce8c6b1d872b460b8e7eb28766d15d71 Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:58:13,043 orders rid=ce8c6b1d872b460b8e7eb28766d15d71 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:13,043 orders rid=ce8c6b1d872b460b8e7eb28766d15d71 caller=payments GET /internal/orders/1009 -> 200 2ms
+2026-11-29 18:58:18,663 orders rid=f26aa8439927410383ec9fac13a8e51f Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:18,665 orders rid=f26aa8439927410383ec9fac13a8e51f BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:18,666 orders rid=f26aa8439927410383ec9fac13a8e51f BD postgres orders: SELECT pedidos (4 filas)
+2026-11-29 18:58:18,667 orders rid=f26aa8439927410383ec9fac13a8e51f BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:18,668 orders rid=f26aa8439927410383ec9fac13a8e51f BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:18,669 orders rid=f26aa8439927410383ec9fac13a8e51f BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:18,669 orders rid=f26aa8439927410383ec9fac13a8e51f BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:18,670 orders rid=f26aa8439927410383ec9fac13a8e51f caller=graphql GET /orders -> 200 8ms
+2026-11-29 18:58:19,906 orders rid=48c9baab79eb44a99bf3eb6c0b30d939 Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:58:19,908 orders rid=48c9baab79eb44a99bf3eb6c0b30d939 BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:58:19,909 orders rid=48c9baab79eb44a99bf3eb6c0b30d939 llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:58:19,910 orders rid=48c9baab79eb44a99bf3eb6c0b30d939 llama a inventory POST /internal/reservations/1010/release con token_inventory de Vault secret/orders v1
+2026-11-29 18:58:19,910 orders rid=48c9baab79eb44a99bf3eb6c0b30d939 no se pudo liberar stock pedido=1010
+2026-11-29 18:58:19,911 orders rid=48c9baab79eb44a99bf3eb6c0b30d939 BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:58:19,911 orders rid=48c9baab79eb44a99bf3eb6c0b30d939 inventory no responde, pedido=1010 fallido
+2026-11-29 18:58:19,912 orders rid=48c9baab79eb44a99bf3eb6c0b30d939 caller=gateway POST /orders -> 503 6ms
+2026-11-29 18:58:20,804 orders rid=ad28321ac261423aba5e322a1bc197bb Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:58:20,805 orders rid=ad28321ac261423aba5e322a1bc197bb BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:58:20,806 orders rid=ad28321ac261423aba5e322a1bc197bb llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:58:20,828 orders rid=ad28321ac261423aba5e322a1bc197bb BD postgres orders: INSERT pedido_items (1 filas)
+2026-11-29 18:58:20,828 orders rid=ad28321ac261423aba5e322a1bc197bb BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:58:20,829 orders rid=ad28321ac261423aba5e322a1bc197bb BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:58:20,829 orders rid=ad28321ac261423aba5e322a1bc197bb BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:20,830 orders rid=ad28321ac261423aba5e322a1bc197bb BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:20,831 orders rid=ad28321ac261423aba5e322a1bc197bb pedido creado id=1011 user=USR-CCBC4D total=5200
+2026-11-29 18:58:20,831 orders rid=ad28321ac261423aba5e322a1bc197bb caller=gateway POST /orders -> 201 29ms
+2026-11-29 18:58:20,859 orders rid=36575cc7b152428fa8a9460fb53a1815 Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:58:20,860 orders rid=36575cc7b152428fa8a9460fb53a1815 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:20,861 orders rid=36575cc7b152428fa8a9460fb53a1815 caller=payments GET /internal/orders/1011 -> 200 2ms
+2026-11-29 18:58:22,909 orders rid=31cd4cdc5d884cf1a7a54fc436072daf Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:22,909 orders rid=31cd4cdc5d884cf1a7a54fc436072daf BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:22,910 orders rid=31cd4cdc5d884cf1a7a54fc436072daf BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:58:22,910 orders rid=31cd4cdc5d884cf1a7a54fc436072daf BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:22,910 orders rid=31cd4cdc5d884cf1a7a54fc436072daf BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:22,911 orders rid=31cd4cdc5d884cf1a7a54fc436072daf caller=graphql GET /orders -> 200 2ms
+2026-11-29 18:58:24,960 orders rid=5ea04dee75db48bdb72268d7393ae659 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:24,962 orders rid=5ea04dee75db48bdb72268d7393ae659 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:24,962 orders rid=5ea04dee75db48bdb72268d7393ae659 BD postgres orders: SELECT pedidos (5 filas)
+2026-11-29 18:58:24,962 orders rid=5ea04dee75db48bdb72268d7393ae659 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:24,963 orders rid=5ea04dee75db48bdb72268d7393ae659 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:24,963 orders rid=5ea04dee75db48bdb72268d7393ae659 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:24,963 orders rid=5ea04dee75db48bdb72268d7393ae659 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:24,963 orders rid=5ea04dee75db48bdb72268d7393ae659 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:24,964 orders rid=5ea04dee75db48bdb72268d7393ae659 caller=graphql GET /orders -> 200 30ms
+2026-11-29 18:58:24,972 orders rid=c9963286bfa249e3a53f405008ddb821 Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:58:24,974 orders rid=c9963286bfa249e3a53f405008ddb821 BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:58:24,975 orders rid=c9963286bfa249e3a53f405008ddb821 llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:58:24,989 orders rid=c9963286bfa249e3a53f405008ddb821 BD postgres orders: INSERT pedido_items (1 filas)
+2026-11-29 18:58:24,990 orders rid=c9963286bfa249e3a53f405008ddb821 BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:58:24,990 orders rid=c9963286bfa249e3a53f405008ddb821 BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:58:24,990 orders rid=c9963286bfa249e3a53f405008ddb821 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:24,990 orders rid=c9963286bfa249e3a53f405008ddb821 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:24,991 orders rid=c9963286bfa249e3a53f405008ddb821 pedido creado id=1012 user=USR-CCBC4D total=33200
+2026-11-29 18:58:24,992 orders rid=c9963286bfa249e3a53f405008ddb821 caller=gateway POST /orders -> 201 23ms
+2026-11-29 18:58:25,013 orders rid=73cc2e10db08419a84dacb7d5a49c964 Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:58:25,014 orders rid=73cc2e10db08419a84dacb7d5a49c964 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:25,015 orders rid=73cc2e10db08419a84dacb7d5a49c964 caller=payments GET /internal/orders/1012 -> 200 2ms
+2026-11-29 18:58:25,402 orders rid=fe341663993843928f7edba0cf1e1223 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:25,403 orders rid=fe341663993843928f7edba0cf1e1223 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:25,403 orders rid=fe341663993843928f7edba0cf1e1223 BD postgres orders: SELECT pedidos (6 filas)
+2026-11-29 18:58:25,403 orders rid=fe341663993843928f7edba0cf1e1223 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:25,403 orders rid=fe341663993843928f7edba0cf1e1223 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:25,404 orders rid=fe341663993843928f7edba0cf1e1223 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:25,404 orders rid=fe341663993843928f7edba0cf1e1223 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:25,404 orders rid=fe341663993843928f7edba0cf1e1223 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:25,404 orders rid=fe341663993843928f7edba0cf1e1223 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:25,408 orders rid=fe341663993843928f7edba0cf1e1223 caller=graphql GET /orders -> 200 7ms
+2026-11-29 18:58:25,615 orders rid=d0c709e210494f2d9b41754b716f4642 Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:58:25,617 orders rid=d0c709e210494f2d9b41754b716f4642 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:25,618 orders rid=d0c709e210494f2d9b41754b716f4642 BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:58:25,619 orders rid=d0c709e210494f2d9b41754b716f4642 BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:58:25,620 orders rid=d0c709e210494f2d9b41754b716f4642 llama a inventory POST /internal/reservations/1012/release con token_inventory de Vault secret/orders v1
+2026-11-29 18:58:25,632 orders rid=d0c709e210494f2d9b41754b716f4642 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:25,632 orders rid=d0c709e210494f2d9b41754b716f4642 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:25,633 orders rid=d0c709e210494f2d9b41754b716f4642 BD postgres orders: SELECT pedido_eventos (2 filas)
+2026-11-29 18:58:25,633 orders rid=d0c709e210494f2d9b41754b716f4642 caller=gateway POST /orders/1012/cancel -> 200 18ms
+2026-11-29 18:58:25,666 orders rid=e930622b501541a0a82558b099360532 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:25,667 orders rid=e930622b501541a0a82558b099360532 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:25,668 orders rid=e930622b501541a0a82558b099360532 BD postgres orders: SELECT pedidos (6 filas)
+2026-11-29 18:58:25,668 orders rid=e930622b501541a0a82558b099360532 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:25,669 orders rid=e930622b501541a0a82558b099360532 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:25,669 orders rid=e930622b501541a0a82558b099360532 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:25,670 orders rid=e930622b501541a0a82558b099360532 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:25,670 orders rid=e930622b501541a0a82558b099360532 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:25,670 orders rid=e930622b501541a0a82558b099360532 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:25,671 orders rid=e930622b501541a0a82558b099360532 caller=graphql GET /orders -> 200 5ms
+2026-11-29 18:58:26,121 orders rid=3ea98e3f84a3419a884332f4c2bd4ea5 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:26,123 orders rid=3ea98e3f84a3419a884332f4c2bd4ea5 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:26,124 orders rid=3ea98e3f84a3419a884332f4c2bd4ea5 BD postgres orders: SELECT pedidos (6 filas)
+2026-11-29 18:58:26,125 orders rid=3ea98e3f84a3419a884332f4c2bd4ea5 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:26,126 orders rid=3ea98e3f84a3419a884332f4c2bd4ea5 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:26,126 orders rid=3ea98e3f84a3419a884332f4c2bd4ea5 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:26,126 orders rid=3ea98e3f84a3419a884332f4c2bd4ea5 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:26,126 orders rid=3ea98e3f84a3419a884332f4c2bd4ea5 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:26,126 orders rid=3ea98e3f84a3419a884332f4c2bd4ea5 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:26,127 orders rid=3ea98e3f84a3419a884332f4c2bd4ea5 caller=graphql GET /orders -> 200 7ms
+2026-11-29 18:58:28,132 orders rid=1660b673c9ad49dbb1ba9d3886289ec1 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:28,134 orders rid=1660b673c9ad49dbb1ba9d3886289ec1 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:28,135 orders rid=1660b673c9ad49dbb1ba9d3886289ec1 BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:58:28,135 orders rid=1660b673c9ad49dbb1ba9d3886289ec1 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:28,135 orders rid=1660b673c9ad49dbb1ba9d3886289ec1 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:28,136 orders rid=1660b673c9ad49dbb1ba9d3886289ec1 caller=graphql GET /orders -> 200 4ms
+2026-11-29 18:58:28,171 orders rid=5817284b91d149499526ad3f308a086c Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:58:28,172 orders rid=5817284b91d149499526ad3f308a086c BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:28,173 orders rid=5817284b91d149499526ad3f308a086c caller=gateway GET /orders/1002 -> 404 3ms
+2026-11-29 18:58:28,185 orders rid=120f983bce794c6dbfc37b1d1327d9d4 Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:58:28,186 orders rid=120f983bce794c6dbfc37b1d1327d9d4 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:28,186 orders rid=120f983bce794c6dbfc37b1d1327d9d4 caller=gateway POST /orders/1002/cancel -> 404 2ms
+2026-11-29 18:58:28,208 orders rid=a7fa56c34589441c96bb97822de1cf76 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:28,209 orders rid=a7fa56c34589441c96bb97822de1cf76 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:28,210 orders rid=a7fa56c34589441c96bb97822de1cf76 caller=graphql GET /orders/1002 -> 404 2ms
+2026-11-29 18:58:28,236 orders rid=b0b3950609f5424daff5953344662577 Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:58:28,245 orders rid=b0b3950609f5424daff5953344662577 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:28,245 orders rid=b0b3950609f5424daff5953344662577 caller=gateway POST /orders/1001/cancel -> 409 13ms
+2026-11-29 18:58:30,231 orders rid=2b81fc2f014840f5a7eb84e658693041 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:30,234 orders rid=2b81fc2f014840f5a7eb84e658693041 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:30,235 orders rid=2b81fc2f014840f5a7eb84e658693041 BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:58:30,235 orders rid=2b81fc2f014840f5a7eb84e658693041 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:30,236 orders rid=2b81fc2f014840f5a7eb84e658693041 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:30,236 orders rid=2b81fc2f014840f5a7eb84e658693041 caller=graphql GET /orders -> 200 6ms
+2026-11-29 18:58:30,795 orders rid=bb64cbfdb76b457ab2e7ff6ffe5d0e8d Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:30,796 orders rid=bb64cbfdb76b457ab2e7ff6ffe5d0e8d BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:30,796 orders rid=bb64cbfdb76b457ab2e7ff6ffe5d0e8d BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:58:30,797 orders rid=bb64cbfdb76b457ab2e7ff6ffe5d0e8d BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:30,797 orders rid=bb64cbfdb76b457ab2e7ff6ffe5d0e8d BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:30,797 orders rid=bb64cbfdb76b457ab2e7ff6ffe5d0e8d caller=graphql GET /orders -> 200 3ms
+2026-11-29 18:58:32,072 orders rid=98f74d0ef932499b98d80d7dbd10605e Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:32,075 orders rid=98f74d0ef932499b98d80d7dbd10605e BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:32,075 orders rid=98f74d0ef932499b98d80d7dbd10605e BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:58:32,076 orders rid=98f74d0ef932499b98d80d7dbd10605e BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:32,076 orders rid=98f74d0ef932499b98d80d7dbd10605e BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:32,077 orders rid=98f74d0ef932499b98d80d7dbd10605e caller=graphql GET /orders -> 200 7ms
+2026-11-29 18:58:34,078 orders rid=f09a7ddc7e934e71916c0522ac0d8b5e Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:34,080 orders rid=f09a7ddc7e934e71916c0522ac0d8b5e BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:34,080 orders rid=f09a7ddc7e934e71916c0522ac0d8b5e BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:58:34,081 orders rid=f09a7ddc7e934e71916c0522ac0d8b5e BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:34,081 orders rid=f09a7ddc7e934e71916c0522ac0d8b5e BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:34,082 orders rid=f09a7ddc7e934e71916c0522ac0d8b5e caller=graphql GET /orders -> 200 6ms
+2026-11-29 18:58:36,093 orders rid=fd0ca69dd71342b69daf7f9f2a0796c0 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:36,097 orders rid=fd0ca69dd71342b69daf7f9f2a0796c0 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:36,098 orders rid=fd0ca69dd71342b69daf7f9f2a0796c0 BD postgres orders: SELECT pedidos (0 filas)
+2026-11-29 18:58:36,098 orders rid=fd0ca69dd71342b69daf7f9f2a0796c0 caller=graphql GET /orders -> 200 7ms
+2026-11-29 18:58:37,090 orders rid=aef492d077904240a3c3906caadef400 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:37,092 orders rid=aef492d077904240a3c3906caadef400 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:37,092 orders rid=aef492d077904240a3c3906caadef400 BD postgres orders: SELECT pedidos (0 filas)
+2026-11-29 18:58:37,093 orders rid=aef492d077904240a3c3906caadef400 caller=graphql GET /orders -> 200 3ms
+2026-11-29 18:58:37,721 orders rid=1d1663d50dc4491d80a43b34e8e3e033 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:37,730 orders rid=1d1663d50dc4491d80a43b34e8e3e033 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:37,730 orders rid=1d1663d50dc4491d80a43b34e8e3e033 BD postgres orders: SELECT pedidos (0 filas)
+2026-11-29 18:58:37,731 orders rid=1d1663d50dc4491d80a43b34e8e3e033 caller=graphql GET /orders -> 200 11ms
+2026-11-29 18:58:39,769 orders rid=aff67c5fffca451b87e359c3d3658811 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:39,774 orders rid=aff67c5fffca451b87e359c3d3658811 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:39,774 orders rid=aff67c5fffca451b87e359c3d3658811 BD postgres orders: SELECT pedidos (0 filas)
+2026-11-29 18:58:39,775 orders rid=aff67c5fffca451b87e359c3d3658811 caller=graphql GET /orders -> 200 7ms
+2026-11-29 18:58:41,820 orders rid=99975079d13b4ef2be29910b0759c303 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:41,822 orders rid=99975079d13b4ef2be29910b0759c303 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:41,823 orders rid=99975079d13b4ef2be29910b0759c303 BD postgres orders: SELECT pedidos (0 filas)
+2026-11-29 18:58:41,823 orders rid=99975079d13b4ef2be29910b0759c303 caller=graphql GET /orders -> 200 5ms
+2026-11-29 18:58:46,125 orders rid=229e1ef16e30444eb7613344832bc7ed Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:46,130 orders rid=229e1ef16e30444eb7613344832bc7ed BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:46,130 orders rid=229e1ef16e30444eb7613344832bc7ed BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:58:46,131 orders rid=229e1ef16e30444eb7613344832bc7ed BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:46,131 orders rid=229e1ef16e30444eb7613344832bc7ed BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:46,131 orders rid=229e1ef16e30444eb7613344832bc7ed caller=graphql GET /orders -> 200 7ms
+2026-11-29 18:58:48,126 orders rid=993bdaa87b7941288161eaf27cc91326 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:48,127 orders rid=993bdaa87b7941288161eaf27cc91326 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:48,128 orders rid=993bdaa87b7941288161eaf27cc91326 BD postgres orders: SELECT pedidos (0 filas)
+2026-11-29 18:58:48,129 orders rid=993bdaa87b7941288161eaf27cc91326 caller=graphql GET /orders -> 200 4ms
+2026-11-29 18:58:51,105 orders rid=82b40f6796c74566bb04fd12229ffbca Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:51,109 orders rid=82b40f6796c74566bb04fd12229ffbca BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:51,109 orders rid=82b40f6796c74566bb04fd12229ffbca BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:58:51,110 orders rid=82b40f6796c74566bb04fd12229ffbca BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:51,110 orders rid=82b40f6796c74566bb04fd12229ffbca BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:51,111 orders rid=82b40f6796c74566bb04fd12229ffbca caller=graphql GET /orders -> 200 7ms
+2026-11-29 18:58:56,112 orders rid=71e5a4d96c40400f9be9dc6e72bd9bfd Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:56,113 orders rid=71e5a4d96c40400f9be9dc6e72bd9bfd BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:56,114 orders rid=71e5a4d96c40400f9be9dc6e72bd9bfd BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:58:56,114 orders rid=71e5a4d96c40400f9be9dc6e72bd9bfd BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:56,114 orders rid=71e5a4d96c40400f9be9dc6e72bd9bfd BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:56,115 orders rid=71e5a4d96c40400f9be9dc6e72bd9bfd caller=graphql GET /orders -> 200 19ms
+2026-11-29 18:58:58,949 orders rid=e14793c967b74a76a42f94bf110046b9 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:58:58,950 orders rid=e14793c967b74a76a42f94bf110046b9 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:58,951 orders rid=e14793c967b74a76a42f94bf110046b9 BD postgres orders: SELECT pedidos (0 filas)
+2026-11-29 18:58:58,951 orders rid=e14793c967b74a76a42f94bf110046b9 caller=graphql GET /orders -> 200 3ms
+2026-11-29 18:58:59,951 orders rid=8ef54127135944529d7ae0acc99c0fd4 Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:58:59,952 orders rid=8ef54127135944529d7ae0acc99c0fd4 BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:58:59,953 orders rid=8ef54127135944529d7ae0acc99c0fd4 llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:58:59,960 orders rid=8ef54127135944529d7ae0acc99c0fd4 BD postgres orders: INSERT pedido_items (1 filas)
+2026-11-29 18:58:59,961 orders rid=8ef54127135944529d7ae0acc99c0fd4 BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:58:59,961 orders rid=8ef54127135944529d7ae0acc99c0fd4 BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:58:59,961 orders rid=8ef54127135944529d7ae0acc99c0fd4 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:59,961 orders rid=8ef54127135944529d7ae0acc99c0fd4 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:58:59,962 orders rid=8ef54127135944529d7ae0acc99c0fd4 pedido creado id=1013 user=USR-16F2C8 total=18500
+2026-11-29 18:58:59,962 orders rid=8ef54127135944529d7ae0acc99c0fd4 caller=gateway POST /orders -> 201 12ms
+2026-11-29 18:58:59,983 orders rid=8a7648303d52473bb04f8474d3ff9611 Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:58:59,984 orders rid=8a7648303d52473bb04f8474d3ff9611 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:58:59,985 orders rid=8a7648303d52473bb04f8474d3ff9611 caller=payments GET /internal/orders/1013 -> 200 2ms
+2026-11-29 18:59:00,203 orders rid=7db4e206abf440fc8a9a2b404cdee98b Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:59:00,205 orders rid=7db4e206abf440fc8a9a2b404cdee98b BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:00,205 orders rid=7db4e206abf440fc8a9a2b404cdee98b caller=payments GET /internal/orders/1013 -> 200 2ms
+2026-11-29 18:59:00,208 orders rid=7db4e206abf440fc8a9a2b404cdee98b Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:59:00,209 orders rid=7db4e206abf440fc8a9a2b404cdee98b BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:00,209 orders rid=7db4e206abf440fc8a9a2b404cdee98b BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:59:00,209 orders rid=7db4e206abf440fc8a9a2b404cdee98b BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:59:00,210 orders rid=7db4e206abf440fc8a9a2b404cdee98b BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:59:00,210 orders rid=7db4e206abf440fc8a9a2b404cdee98b llama a inventory POST /internal/reservations/1013/confirm con token_inventory de Vault secret/orders v1
+2026-11-29 18:59:00,215 orders rid=7db4e206abf440fc8a9a2b404cdee98b caller=payments POST /internal/orders/1013/paid -> 200 9ms
+2026-11-29 18:59:00,586 orders rid=eeb1a941811c4e67a037a81594561940 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:00,588 orders rid=eeb1a941811c4e67a037a81594561940 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:00,589 orders rid=eeb1a941811c4e67a037a81594561940 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:00,589 orders rid=eeb1a941811c4e67a037a81594561940 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:00,590 orders rid=eeb1a941811c4e67a037a81594561940 caller=graphql GET /orders -> 200 4ms
+2026-11-29 18:59:01,202 orders rid=d908d5176b264825949ff267dc1595e0 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:01,203 orders rid=d908d5176b264825949ff267dc1595e0 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:01,204 orders rid=d908d5176b264825949ff267dc1595e0 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:01,204 orders rid=d908d5176b264825949ff267dc1595e0 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:01,205 orders rid=d908d5176b264825949ff267dc1595e0 caller=graphql GET /orders -> 200 8ms
+2026-11-29 18:59:01,781 orders rid=22f1af84ae244180a9197bef5f6b41d5 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:01,784 orders rid=22f1af84ae244180a9197bef5f6b41d5 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:01,784 orders rid=22f1af84ae244180a9197bef5f6b41d5 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:01,785 orders rid=22f1af84ae244180a9197bef5f6b41d5 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:01,785 orders rid=22f1af84ae244180a9197bef5f6b41d5 caller=graphql GET /orders -> 200 6ms
+2026-11-29 18:59:03,952 orders rid=510fbb861cb247d1a7b147bee2f95e1d Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:03,952 orders rid=510fbb861cb247d1a7b147bee2f95e1d BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:03,954 orders rid=510fbb861cb247d1a7b147bee2f95e1d BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:03,955 orders rid=510fbb861cb247d1a7b147bee2f95e1d BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:03,956 orders rid=510fbb861cb247d1a7b147bee2f95e1d caller=graphql GET /orders -> 200 5ms
+2026-11-29 18:59:05,596 orders rid=5a8e4f26eb93452ba112e6339c37e1e3 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:05,597 orders rid=5a8e4f26eb93452ba112e6339c37e1e3 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:05,598 orders rid=5a8e4f26eb93452ba112e6339c37e1e3 BD postgres orders: SELECT pedidos (0 filas)
+2026-11-29 18:59:05,599 orders rid=5a8e4f26eb93452ba112e6339c37e1e3 caller=graphql GET /orders -> 200 4ms
+2026-11-29 18:59:05,626 orders rid=622398e93ef94e57a169536f33be106c Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:59:05,627 orders rid=622398e93ef94e57a169536f33be106c BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:59:05,628 orders rid=622398e93ef94e57a169536f33be106c llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:59:05,639 orders rid=622398e93ef94e57a169536f33be106c BD postgres orders: INSERT pedido_items (1 filas)
+2026-11-29 18:59:05,639 orders rid=622398e93ef94e57a169536f33be106c BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:59:05,639 orders rid=622398e93ef94e57a169536f33be106c BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:59:05,640 orders rid=622398e93ef94e57a169536f33be106c BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:05,640 orders rid=622398e93ef94e57a169536f33be106c BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:05,640 orders rid=622398e93ef94e57a169536f33be106c pedido creado id=1014 user=USR-393DCF total=6500
+2026-11-29 18:59:05,641 orders rid=622398e93ef94e57a169536f33be106c caller=gateway POST /orders -> 201 16ms
+2026-11-29 18:59:06,219 orders rid=ce0eb246255f4993b18f2ab8adab211d Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:59:06,222 orders rid=ce0eb246255f4993b18f2ab8adab211d BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:59:06,223 orders rid=ce0eb246255f4993b18f2ab8adab211d llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:59:06,230 orders rid=ce0eb246255f4993b18f2ab8adab211d BD postgres orders: DELETE pedidos (1 filas)
+2026-11-29 18:59:06,231 orders rid=ce0eb246255f4993b18f2ab8adab211d caller=gateway POST /orders -> 409 14ms
+2026-11-29 18:59:06,502 orders rid=adedf1bf7e084abba9c1736b33e12eca Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:59:06,504 orders rid=adedf1bf7e084abba9c1736b33e12eca BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:06,504 orders rid=adedf1bf7e084abba9c1736b33e12eca BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:59:06,505 orders rid=adedf1bf7e084abba9c1736b33e12eca BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:59:06,506 orders rid=adedf1bf7e084abba9c1736b33e12eca llama a inventory POST /internal/reservations/1014/release con token_inventory de Vault secret/orders v1
+2026-11-29 18:59:06,513 orders rid=adedf1bf7e084abba9c1736b33e12eca BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:06,513 orders rid=adedf1bf7e084abba9c1736b33e12eca BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:06,513 orders rid=adedf1bf7e084abba9c1736b33e12eca BD postgres orders: SELECT pedido_eventos (2 filas)
+2026-11-29 18:59:06,514 orders rid=adedf1bf7e084abba9c1736b33e12eca caller=gateway POST /orders/1014/cancel -> 200 12ms
+2026-11-29 18:59:08,431 orders rid=430a1b0d9c704843bc9622272d10048e Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:08,432 orders rid=430a1b0d9c704843bc9622272d10048e BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:08,432 orders rid=430a1b0d9c704843bc9622272d10048e BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:08,433 orders rid=430a1b0d9c704843bc9622272d10048e BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:08,433 orders rid=430a1b0d9c704843bc9622272d10048e caller=graphql GET /orders -> 200 3ms
+2026-11-29 18:59:09,200 orders rid=d77642754d584cd0b612bf2cae12edf0 Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:59:09,201 orders rid=d77642754d584cd0b612bf2cae12edf0 BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:59:09,202 orders rid=d77642754d584cd0b612bf2cae12edf0 llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:59:09,210 orders rid=d77642754d584cd0b612bf2cae12edf0 BD postgres orders: INSERT pedido_items (1 filas)
+2026-11-29 18:59:09,211 orders rid=d77642754d584cd0b612bf2cae12edf0 BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:59:09,211 orders rid=d77642754d584cd0b612bf2cae12edf0 BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:59:09,211 orders rid=d77642754d584cd0b612bf2cae12edf0 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:09,212 orders rid=d77642754d584cd0b612bf2cae12edf0 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:09,213 orders rid=d77642754d584cd0b612bf2cae12edf0 pedido creado id=1016 user=USR-16F2C8 total=18500
+2026-11-29 18:59:09,213 orders rid=d77642754d584cd0b612bf2cae12edf0 caller=gateway POST /orders -> 201 14ms
+2026-11-29 18:59:09,232 orders rid=8b6655cf0c8f49c587e656c8c99dbfe7 Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:59:09,233 orders rid=8b6655cf0c8f49c587e656c8c99dbfe7 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:09,233 orders rid=8b6655cf0c8f49c587e656c8c99dbfe7 caller=payments GET /internal/orders/1016 -> 200 2ms
+2026-11-29 18:59:09,812 orders rid=80c60185eafb410bae81effbeec3177b Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:09,814 orders rid=80c60185eafb410bae81effbeec3177b BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:09,815 orders rid=80c60185eafb410bae81effbeec3177b BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:59:09,815 orders rid=80c60185eafb410bae81effbeec3177b BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:09,815 orders rid=80c60185eafb410bae81effbeec3177b BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:09,815 orders rid=80c60185eafb410bae81effbeec3177b caller=graphql GET /orders -> 200 4ms
+2026-11-29 18:59:10,099 orders rid=0571bf8dfc164a8889475db9c0810476 Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:59:10,101 orders rid=0571bf8dfc164a8889475db9c0810476 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:10,101 orders rid=0571bf8dfc164a8889475db9c0810476 caller=payments GET /internal/orders/1016 -> 200 2ms
+2026-11-29 18:59:10,321 orders rid=8c857e1006fd41a985944eaf0cca190d Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:59:10,322 orders rid=8c857e1006fd41a985944eaf0cca190d BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:10,323 orders rid=8c857e1006fd41a985944eaf0cca190d caller=payments GET /internal/orders/1016 -> 200 2ms
+2026-11-29 18:59:10,325 orders rid=8c857e1006fd41a985944eaf0cca190d Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:59:10,327 orders rid=8c857e1006fd41a985944eaf0cca190d BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:10,328 orders rid=8c857e1006fd41a985944eaf0cca190d BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:59:10,328 orders rid=8c857e1006fd41a985944eaf0cca190d BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:59:10,329 orders rid=8c857e1006fd41a985944eaf0cca190d BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:59:10,330 orders rid=8c857e1006fd41a985944eaf0cca190d llama a inventory POST /internal/reservations/1016/confirm con token_inventory de Vault secret/orders v1
+2026-11-29 18:59:10,335 orders rid=8c857e1006fd41a985944eaf0cca190d caller=payments POST /internal/orders/1016/paid -> 200 10ms
+2026-11-29 18:59:10,721 orders rid=43c78535f66e4de8b1759c7fc48f504e Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:10,723 orders rid=43c78535f66e4de8b1759c7fc48f504e BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:10,723 orders rid=43c78535f66e4de8b1759c7fc48f504e BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:59:10,723 orders rid=43c78535f66e4de8b1759c7fc48f504e BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:10,724 orders rid=43c78535f66e4de8b1759c7fc48f504e BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:10,724 orders rid=43c78535f66e4de8b1759c7fc48f504e caller=graphql GET /orders -> 200 4ms
+2026-11-29 18:59:12,900 orders rid=c2b54abe84c44b8cb27a6bba86779638 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:12,901 orders rid=c2b54abe84c44b8cb27a6bba86779638 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:12,901 orders rid=c2b54abe84c44b8cb27a6bba86779638 BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:59:12,901 orders rid=c2b54abe84c44b8cb27a6bba86779638 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:12,902 orders rid=c2b54abe84c44b8cb27a6bba86779638 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:12,902 orders rid=c2b54abe84c44b8cb27a6bba86779638 caller=graphql GET /orders -> 200 2ms
+2026-11-29 18:59:13,937 orders rid=3a1dbb46a7df4f5b9a411c6db5919217 Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:59:13,939 orders rid=3a1dbb46a7df4f5b9a411c6db5919217 BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:59:13,940 orders rid=3a1dbb46a7df4f5b9a411c6db5919217 llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:59:13,951 orders rid=3a1dbb46a7df4f5b9a411c6db5919217 BD postgres orders: INSERT pedido_items (1 filas)
+2026-11-29 18:59:13,951 orders rid=3a1dbb46a7df4f5b9a411c6db5919217 BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:59:13,952 orders rid=3a1dbb46a7df4f5b9a411c6db5919217 BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:59:13,952 orders rid=3a1dbb46a7df4f5b9a411c6db5919217 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:13,952 orders rid=3a1dbb46a7df4f5b9a411c6db5919217 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:13,953 orders rid=3a1dbb46a7df4f5b9a411c6db5919217 pedido creado id=1017 user=USR-16F2C8 total=4200
+2026-11-29 18:59:13,954 orders rid=3a1dbb46a7df4f5b9a411c6db5919217 caller=gateway POST /orders -> 201 18ms
+2026-11-29 18:59:14,267 orders rid=a0b144bc1edf4cd8bc52b226c40df024 Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:59:14,270 orders rid=a0b144bc1edf4cd8bc52b226c40df024 BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:59:14,274 orders rid=a0b144bc1edf4cd8bc52b226c40df024 llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:59:14,287 orders rid=a0b144bc1edf4cd8bc52b226c40df024 BD postgres orders: INSERT pedido_items (1 filas)
+2026-11-29 18:59:14,287 orders rid=a0b144bc1edf4cd8bc52b226c40df024 BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:59:14,288 orders rid=a0b144bc1edf4cd8bc52b226c40df024 BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:59:14,288 orders rid=a0b144bc1edf4cd8bc52b226c40df024 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:14,289 orders rid=a0b144bc1edf4cd8bc52b226c40df024 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:14,290 orders rid=a0b144bc1edf4cd8bc52b226c40df024 pedido creado id=1018 user=USR-16F2C8 total=4200
+2026-11-29 18:59:14,290 orders rid=a0b144bc1edf4cd8bc52b226c40df024 caller=gateway POST /orders -> 201 23ms
+2026-11-29 18:59:14,316 orders rid=318f4168974d4a43a4c7da494635a7f0 Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:59:14,317 orders rid=318f4168974d4a43a4c7da494635a7f0 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:14,318 orders rid=318f4168974d4a43a4c7da494635a7f0 caller=payments GET /internal/orders/1018 -> 200 3ms
+2026-11-29 18:59:20,686 orders rid=aaf7cec38d984d30a768eb6f887f34ef Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:20,689 orders rid=aaf7cec38d984d30a768eb6f887f34ef BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:20,689 orders rid=aaf7cec38d984d30a768eb6f887f34ef BD postgres orders: SELECT pedidos (4 filas)
+2026-11-29 18:59:20,689 orders rid=aaf7cec38d984d30a768eb6f887f34ef BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:20,689 orders rid=aaf7cec38d984d30a768eb6f887f34ef BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:20,689 orders rid=aaf7cec38d984d30a768eb6f887f34ef BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:20,689 orders rid=aaf7cec38d984d30a768eb6f887f34ef BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:20,690 orders rid=aaf7cec38d984d30a768eb6f887f34ef caller=graphql GET /orders -> 200 4ms
+2026-11-29 18:59:21,965 orders rid=f6e9eafa4b4c4e0080585a585bbd0517 Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:59:21,968 orders rid=f6e9eafa4b4c4e0080585a585bbd0517 BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:59:21,969 orders rid=f6e9eafa4b4c4e0080585a585bbd0517 llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:59:21,969 orders rid=f6e9eafa4b4c4e0080585a585bbd0517 llama a inventory POST /internal/reservations/1019/release con token_inventory de Vault secret/orders v1
+2026-11-29 18:59:21,970 orders rid=f6e9eafa4b4c4e0080585a585bbd0517 no se pudo liberar stock pedido=1019
+2026-11-29 18:59:21,971 orders rid=f6e9eafa4b4c4e0080585a585bbd0517 BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:59:21,971 orders rid=f6e9eafa4b4c4e0080585a585bbd0517 inventory no responde, pedido=1019 fallido
+2026-11-29 18:59:21,972 orders rid=f6e9eafa4b4c4e0080585a585bbd0517 caller=gateway POST /orders -> 503 7ms
+2026-11-29 18:59:22,900 orders rid=e71a867446d344dc830014fe8547eeff Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:59:22,901 orders rid=e71a867446d344dc830014fe8547eeff BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:59:22,902 orders rid=e71a867446d344dc830014fe8547eeff llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:59:22,915 orders rid=e71a867446d344dc830014fe8547eeff BD postgres orders: INSERT pedido_items (1 filas)
+2026-11-29 18:59:22,915 orders rid=e71a867446d344dc830014fe8547eeff BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:59:22,915 orders rid=e71a867446d344dc830014fe8547eeff BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:59:22,916 orders rid=e71a867446d344dc830014fe8547eeff BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:22,916 orders rid=e71a867446d344dc830014fe8547eeff BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:22,917 orders rid=e71a867446d344dc830014fe8547eeff pedido creado id=1020 user=USR-16F2C8 total=5200
+2026-11-29 18:59:22,917 orders rid=e71a867446d344dc830014fe8547eeff caller=gateway POST /orders -> 201 18ms
+2026-11-29 18:59:22,941 orders rid=c18dedfa42ea4e72846bf984f639307b Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:59:22,942 orders rid=c18dedfa42ea4e72846bf984f639307b BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:22,943 orders rid=c18dedfa42ea4e72846bf984f639307b caller=payments GET /internal/orders/1020 -> 200 3ms
+2026-11-29 18:59:24,923 orders rid=66731a2a4d8a48f4a4747375a12fb27b Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:24,924 orders rid=66731a2a4d8a48f4a4747375a12fb27b BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:24,925 orders rid=66731a2a4d8a48f4a4747375a12fb27b BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:59:24,925 orders rid=66731a2a4d8a48f4a4747375a12fb27b BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:24,925 orders rid=66731a2a4d8a48f4a4747375a12fb27b BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:24,925 orders rid=66731a2a4d8a48f4a4747375a12fb27b caller=graphql GET /orders -> 200 3ms
+2026-11-29 18:59:27,093 orders rid=b635b56658314fa7a29da135332f0d2b Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:27,094 orders rid=b635b56658314fa7a29da135332f0d2b BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:27,094 orders rid=b635b56658314fa7a29da135332f0d2b BD postgres orders: SELECT pedidos (5 filas)
+2026-11-29 18:59:27,094 orders rid=b635b56658314fa7a29da135332f0d2b BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,094 orders rid=b635b56658314fa7a29da135332f0d2b BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,095 orders rid=b635b56658314fa7a29da135332f0d2b BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,095 orders rid=b635b56658314fa7a29da135332f0d2b BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,095 orders rid=b635b56658314fa7a29da135332f0d2b BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,095 orders rid=b635b56658314fa7a29da135332f0d2b caller=graphql GET /orders -> 200 13ms
+2026-11-29 18:59:27,116 orders rid=267aa2fdb6e5427593c53ac7e48ba0f0 Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:59:27,119 orders rid=267aa2fdb6e5427593c53ac7e48ba0f0 BD postgres orders: INSERT pedidos (1 filas)
+2026-11-29 18:59:27,120 orders rid=267aa2fdb6e5427593c53ac7e48ba0f0 llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+2026-11-29 18:59:27,129 orders rid=267aa2fdb6e5427593c53ac7e48ba0f0 BD postgres orders: INSERT pedido_items (1 filas)
+2026-11-29 18:59:27,130 orders rid=267aa2fdb6e5427593c53ac7e48ba0f0 BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:59:27,130 orders rid=267aa2fdb6e5427593c53ac7e48ba0f0 BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:59:27,131 orders rid=267aa2fdb6e5427593c53ac7e48ba0f0 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:27,131 orders rid=267aa2fdb6e5427593c53ac7e48ba0f0 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,131 orders rid=267aa2fdb6e5427593c53ac7e48ba0f0 pedido creado id=1021 user=USR-16F2C8 total=33200
+2026-11-29 18:59:27,132 orders rid=267aa2fdb6e5427593c53ac7e48ba0f0 caller=gateway POST /orders -> 201 17ms
+2026-11-29 18:59:27,148 orders rid=90dabe4b491244c7a78e7d0f577ddf36 Vault secret/orders v1: credencial de payments verificada -> permitido
+2026-11-29 18:59:27,149 orders rid=90dabe4b491244c7a78e7d0f577ddf36 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:27,150 orders rid=90dabe4b491244c7a78e7d0f577ddf36 caller=payments GET /internal/orders/1021 -> 200 2ms
+2026-11-29 18:59:27,605 orders rid=92245e4fc9c6468aaf630b23eb3c2f64 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:27,606 orders rid=92245e4fc9c6468aaf630b23eb3c2f64 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:27,607 orders rid=92245e4fc9c6468aaf630b23eb3c2f64 BD postgres orders: SELECT pedidos (6 filas)
+2026-11-29 18:59:27,607 orders rid=92245e4fc9c6468aaf630b23eb3c2f64 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,607 orders rid=92245e4fc9c6468aaf630b23eb3c2f64 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,608 orders rid=92245e4fc9c6468aaf630b23eb3c2f64 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,608 orders rid=92245e4fc9c6468aaf630b23eb3c2f64 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,608 orders rid=92245e4fc9c6468aaf630b23eb3c2f64 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,608 orders rid=92245e4fc9c6468aaf630b23eb3c2f64 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,609 orders rid=92245e4fc9c6468aaf630b23eb3c2f64 caller=graphql GET /orders -> 200 11ms
+2026-11-29 18:59:27,925 orders rid=d0483536cf5948218bde514e1caeed67 Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:59:27,927 orders rid=d0483536cf5948218bde514e1caeed67 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:27,928 orders rid=d0483536cf5948218bde514e1caeed67 BD postgres orders: UPDATE pedidos (1 filas)
+2026-11-29 18:59:27,929 orders rid=d0483536cf5948218bde514e1caeed67 BD postgres orders: INSERT pedido_eventos (1 filas)
+2026-11-29 18:59:27,931 orders rid=d0483536cf5948218bde514e1caeed67 llama a inventory POST /internal/reservations/1021/release con token_inventory de Vault secret/orders v1
+2026-11-29 18:59:27,943 orders rid=d0483536cf5948218bde514e1caeed67 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:27,943 orders rid=d0483536cf5948218bde514e1caeed67 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,944 orders rid=d0483536cf5948218bde514e1caeed67 BD postgres orders: SELECT pedido_eventos (2 filas)
+2026-11-29 18:59:27,944 orders rid=d0483536cf5948218bde514e1caeed67 caller=gateway POST /orders/1021/cancel -> 200 20ms
+2026-11-29 18:59:27,967 orders rid=9499ef41845f46e48b024723f397e5e7 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:27,973 orders rid=9499ef41845f46e48b024723f397e5e7 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:27,973 orders rid=9499ef41845f46e48b024723f397e5e7 BD postgres orders: SELECT pedidos (6 filas)
+2026-11-29 18:59:27,973 orders rid=9499ef41845f46e48b024723f397e5e7 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,974 orders rid=9499ef41845f46e48b024723f397e5e7 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,974 orders rid=9499ef41845f46e48b024723f397e5e7 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,974 orders rid=9499ef41845f46e48b024723f397e5e7 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,974 orders rid=9499ef41845f46e48b024723f397e5e7 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,974 orders rid=9499ef41845f46e48b024723f397e5e7 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:27,975 orders rid=9499ef41845f46e48b024723f397e5e7 caller=graphql GET /orders -> 200 9ms
+2026-11-29 18:59:28,391 orders rid=73ae551e048b42029d1f9bedf84deca6 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:28,392 orders rid=73ae551e048b42029d1f9bedf84deca6 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:28,393 orders rid=73ae551e048b42029d1f9bedf84deca6 BD postgres orders: SELECT pedidos (6 filas)
+2026-11-29 18:59:28,394 orders rid=73ae551e048b42029d1f9bedf84deca6 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:28,394 orders rid=73ae551e048b42029d1f9bedf84deca6 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:28,394 orders rid=73ae551e048b42029d1f9bedf84deca6 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:28,394 orders rid=73ae551e048b42029d1f9bedf84deca6 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:28,395 orders rid=73ae551e048b42029d1f9bedf84deca6 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:28,395 orders rid=73ae551e048b42029d1f9bedf84deca6 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:28,396 orders rid=73ae551e048b42029d1f9bedf84deca6 caller=graphql GET /orders -> 200 5ms
+2026-11-29 18:59:30,664 orders rid=4f32b85c32504086a2435ae383296dcd Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:30,665 orders rid=4f32b85c32504086a2435ae383296dcd BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:30,666 orders rid=4f32b85c32504086a2435ae383296dcd BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:59:30,666 orders rid=4f32b85c32504086a2435ae383296dcd BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:30,666 orders rid=4f32b85c32504086a2435ae383296dcd BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:30,667 orders rid=4f32b85c32504086a2435ae383296dcd caller=graphql GET /orders -> 200 3ms
+2026-11-29 18:59:30,701 orders rid=fbc0beea633c4ec5a85bc73aac381f06 Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:59:30,703 orders rid=fbc0beea633c4ec5a85bc73aac381f06 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:30,703 orders rid=fbc0beea633c4ec5a85bc73aac381f06 caller=gateway GET /orders/1002 -> 404 3ms
+2026-11-29 18:59:30,715 orders rid=d621e054e63c41198b51a93161ce266c Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:59:30,716 orders rid=d621e054e63c41198b51a93161ce266c BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:30,716 orders rid=d621e054e63c41198b51a93161ce266c caller=gateway POST /orders/1002/cancel -> 404 2ms
+2026-11-29 18:59:30,735 orders rid=c6595539623d4e0dae3dbd4b10784a05 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:30,736 orders rid=c6595539623d4e0dae3dbd4b10784a05 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:30,737 orders rid=c6595539623d4e0dae3dbd4b10784a05 caller=graphql GET /orders/1002 -> 404 2ms
+2026-11-29 18:59:30,752 orders rid=25fc9d12b8f64fa29134f53b6ee0367b Vault secret/orders v1: credencial de gateway verificada -> permitido
+2026-11-29 18:59:30,754 orders rid=25fc9d12b8f64fa29134f53b6ee0367b BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:30,755 orders rid=25fc9d12b8f64fa29134f53b6ee0367b caller=gateway POST /orders/1001/cancel -> 409 3ms
+2026-11-29 18:59:32,791 orders rid=650f1e9d2c904beebd88374ebf295f03 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:32,795 orders rid=650f1e9d2c904beebd88374ebf295f03 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:32,795 orders rid=650f1e9d2c904beebd88374ebf295f03 BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:59:32,795 orders rid=650f1e9d2c904beebd88374ebf295f03 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:32,796 orders rid=650f1e9d2c904beebd88374ebf295f03 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:32,796 orders rid=650f1e9d2c904beebd88374ebf295f03 caller=graphql GET /orders -> 200 6ms
+2026-11-29 18:59:33,467 orders rid=89ad9c099d1246e3b5252d542532254d Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:33,469 orders rid=89ad9c099d1246e3b5252d542532254d BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:33,470 orders rid=89ad9c099d1246e3b5252d542532254d BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:59:33,470 orders rid=89ad9c099d1246e3b5252d542532254d BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:33,470 orders rid=89ad9c099d1246e3b5252d542532254d BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:33,471 orders rid=89ad9c099d1246e3b5252d542532254d caller=graphql GET /orders -> 200 6ms
+2026-11-29 18:59:34,824 orders rid=ccb5251173dc4f8ba6c01c7b6f3281d4 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:34,828 orders rid=ccb5251173dc4f8ba6c01c7b6f3281d4 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:34,829 orders rid=ccb5251173dc4f8ba6c01c7b6f3281d4 BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:59:34,829 orders rid=ccb5251173dc4f8ba6c01c7b6f3281d4 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:34,830 orders rid=ccb5251173dc4f8ba6c01c7b6f3281d4 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:34,831 orders rid=ccb5251173dc4f8ba6c01c7b6f3281d4 caller=graphql GET /orders -> 200 7ms
+2026-11-29 18:59:37,002 orders rid=c9c4cca4334749a487d6e832be91258f Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:37,004 orders rid=c9c4cca4334749a487d6e832be91258f BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:37,005 orders rid=c9c4cca4334749a487d6e832be91258f BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:59:37,005 orders rid=c9c4cca4334749a487d6e832be91258f BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:37,006 orders rid=c9c4cca4334749a487d6e832be91258f BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:37,006 orders rid=c9c4cca4334749a487d6e832be91258f caller=graphql GET /orders -> 200 5ms
+2026-11-29 18:59:38,989 orders rid=995112d9ea654aea9c9f970f83ab3d0f Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:38,990 orders rid=995112d9ea654aea9c9f970f83ab3d0f BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:38,990 orders rid=995112d9ea654aea9c9f970f83ab3d0f BD postgres orders: SELECT pedidos (0 filas)
+2026-11-29 18:59:38,990 orders rid=995112d9ea654aea9c9f970f83ab3d0f caller=graphql GET /orders -> 200 2ms
+2026-11-29 18:59:40,496 orders rid=e44bd286241749fc9c1216d806ebff6e Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:40,498 orders rid=e44bd286241749fc9c1216d806ebff6e BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:40,498 orders rid=e44bd286241749fc9c1216d806ebff6e BD postgres orders: SELECT pedidos (0 filas)
+2026-11-29 18:59:40,499 orders rid=e44bd286241749fc9c1216d806ebff6e caller=graphql GET /orders -> 200 7ms
+2026-11-29 18:59:41,056 orders rid=79f9345719c04feaa262a8b36b49e85e Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:41,057 orders rid=79f9345719c04feaa262a8b36b49e85e BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:41,057 orders rid=79f9345719c04feaa262a8b36b49e85e BD postgres orders: SELECT pedidos (0 filas)
+2026-11-29 18:59:41,058 orders rid=79f9345719c04feaa262a8b36b49e85e caller=graphql GET /orders -> 200 5ms
+2026-11-29 18:59:43,185 orders rid=c497c2918a4e4f7bbe90777fa9a047e4 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:43,186 orders rid=c497c2918a4e4f7bbe90777fa9a047e4 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:43,189 orders rid=c497c2918a4e4f7bbe90777fa9a047e4 BD postgres orders: SELECT pedidos (0 filas)
+2026-11-29 18:59:43,192 orders rid=c497c2918a4e4f7bbe90777fa9a047e4 caller=graphql GET /orders -> 200 10ms
+2026-11-29 18:59:45,287 orders rid=28dc55703aac44838cff572fa3d860bb Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:45,288 orders rid=28dc55703aac44838cff572fa3d860bb BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:45,288 orders rid=28dc55703aac44838cff572fa3d860bb BD postgres orders: SELECT pedidos (0 filas)
+2026-11-29 18:59:45,289 orders rid=28dc55703aac44838cff572fa3d860bb caller=graphql GET /orders -> 200 3ms
+2026-11-29 18:59:50,331 orders rid=18edd6e719fe416685364d8473749ec4 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:50,333 orders rid=18edd6e719fe416685364d8473749ec4 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:50,334 orders rid=18edd6e719fe416685364d8473749ec4 BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:59:50,334 orders rid=18edd6e719fe416685364d8473749ec4 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:50,335 orders rid=18edd6e719fe416685364d8473749ec4 BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:50,335 orders rid=18edd6e719fe416685364d8473749ec4 caller=graphql GET /orders -> 200 6ms
+2026-11-29 18:59:52,440 orders rid=e6ee8353a497444a940edfd90323de13 Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:52,441 orders rid=e6ee8353a497444a940edfd90323de13 BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:52,442 orders rid=e6ee8353a497444a940edfd90323de13 BD postgres orders: SELECT pedidos (0 filas)
+2026-11-29 18:59:52,442 orders rid=e6ee8353a497444a940edfd90323de13 caller=graphql GET /orders -> 200 2ms
+2026-11-29 18:59:56,368 orders rid=d6e057c2a56e46e993c2fbf310bdcdfb Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 18:59:56,369 orders rid=d6e057c2a56e46e993c2fbf310bdcdfb BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 18:59:56,369 orders rid=d6e057c2a56e46e993c2fbf310bdcdfb BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 18:59:56,370 orders rid=d6e057c2a56e46e993c2fbf310bdcdfb BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:56,370 orders rid=d6e057c2a56e46e993c2fbf310bdcdfb BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 18:59:56,370 orders rid=d6e057c2a56e46e993c2fbf310bdcdfb caller=graphql GET /orders -> 200 3ms
+2026-11-29 19:00:02,165 orders rid=94ac02f776814b2983ab631172c981bf Vault secret/orders v1: credencial de graphql verificada -> permitido
+2026-11-29 19:00:02,166 orders rid=94ac02f776814b2983ab631172c981bf BD postgres orders: SELECT pedidos (1 filas)
+2026-11-29 19:00:02,166 orders rid=94ac02f776814b2983ab631172c981bf BD postgres orders: SELECT pedidos (2 filas)
+2026-11-29 19:00:02,166 orders rid=94ac02f776814b2983ab631172c981bf BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 19:00:02,167 orders rid=94ac02f776814b2983ab631172c981bf BD postgres orders: SELECT pedido_items (1 filas)
+2026-11-29 19:00:02,167 orders rid=94ac02f776814b2983ab631172c981bf caller=graphql GET /orders -> 200 16ms
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2768]

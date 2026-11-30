@@ -1,0 +1,77 @@
+{
+  "prueba": "P07",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA07",
+  "inicio": "2026-11-29T19:21:57-03:00",
+  "fin": "2026-11-29T19:21:59-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: cada fila con el estado, total y pago de la base. Contrato: POST /api/graphql 200 sin errores.",
+  "observado": "Se cumplieron las 5 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como ana",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "Mis pedidos cargado",
+      "esperado": "filas visibles",
+      "observado": "filas visibles",
+      "ok": true
+    },
+    {
+      "criterio": "POST /api/graphql 200 sin errores",
+      "esperado": "200 sin errors",
+      "observado": "(200, None)",
+      "ok": true
+    },
+    {
+      "criterio": "mismos pedidos en pantalla, GraphQL y base",
+      "esperado": "[1001, 1003]",
+      "observado": "[1001, 1003]",
+      "ok": true
+    },
+    {
+      "criterio": "estado, total y pago iguales en pantalla, contrato y base",
+      "esperado": "sin diferencias",
+      "observado": "sin diferencias",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN04-E159",
+    "RUN04-E160",
+    "RUN04-E161",
+    "RUN04-E162",
+    "RUN04-E163"
+  ],
+  "x_request_ids": [
+    "165c053543954dc2bc4e870d99e5194c",
+    "9ac59f124c294389bfcc275673d784c5",
+    "a3002d83511644b49f39c60716b5b4aa",
+    "dabbb073923347a5b5c5ec581275dc75",
+    "f38a478f6fb340c0bc3a3206d60919d2",
+    "f8a463a221a04394a21b3a2ed8f02b28"
+  ],
+  "referencias": [
+    "165c053543954dc2bc4e870d99e5194c",
+    "pedido=1001",
+    "pedido=1003"
+  ],
+  "motivo": ""
+}

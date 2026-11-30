@@ -1,0 +1,137 @@
+{
+  "prueba": "P06",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA06",
+  "inicio": "2026-11-29T19:21:52-03:00",
+  "fin": "2026-11-29T19:21:56-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: mensaje comprensible y carrito intacto; luego «pendiente de pago». Contrato: 503 y luego 201. Datos: sin pedido visible ni reserva durante el fallo; un pedido tras recuperarse.",
+  "observado": "Se cumplieron las 12 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r04mcli",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "detalle de choco-7 cargado",
+      "esperado": "botón de cantidad visible",
+      "observado": "botón de cantidad visible",
+      "ok": true
+    },
+    {
+      "criterio": "formulario de contacto visible",
+      "esperado": "#contactPanel visible",
+      "observado": "#contactPanel visible",
+      "ok": true
+    },
+    {
+      "criterio": "perfil precargado",
+      "esperado": "correo precargado desde clients",
+      "observado": "correo precargado desde clients",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje comprensible",
+      "esperado": "mensaje sobre la verificación de stock",
+      "observado": "mensaje sobre la verificación de stock",
+      "ok": true
+    },
+    {
+      "criterio": "POST /api/orders responde 503",
+      "esperado": "503",
+      "observado": "503",
+      "ok": true
+    },
+    {
+      "criterio": "el carrito se conserva",
+      "esperado": "1",
+      "observado": "1",
+      "ok": true
+    },
+    {
+      "criterio": "sin pedido visible durante el fallo",
+      "esperado": "3",
+      "observado": "3",
+      "ok": true
+    },
+    {
+      "criterio": "sin stock apartado por el intento fallido",
+      "esperado": "0",
+      "observado": "0",
+      "ok": true
+    },
+    {
+      "criterio": "la compra se completa tras recuperar inventory",
+      "esperado": "«pendiente de pago»",
+      "observado": "«pendiente de pago»",
+      "ok": true
+    },
+    {
+      "criterio": "un pedido nuevo tras recuperarse",
+      "esperado": "4",
+      "observado": "4",
+      "ok": true
+    },
+    {
+      "criterio": "stock de choco-7 baja en 1",
+      "esperado": "18",
+      "observado": "18",
+      "ok": true
+    }
+  ],
+  "notas": [
+    "2026-11-29T19:21:54-03:00 preparación del fallo: inventory detenido",
+    "mensaje con inventory detenido: No pudimos verificar el stock. Intenta de nuevo en unos minutos.",
+    "2026-11-29T19:21:55-03:00 inventory levantado de nuevo"
+  ],
+  "evidencias": [
+    "RUN04-E153",
+    "RUN04-E154",
+    "RUN04-E155",
+    "RUN04-E156",
+    "RUN04-E157",
+    "RUN04-E158"
+  ],
+  "x_request_ids": [
+    "25c30fc804eb443bb5076dcf599bc1e5",
+    "2838cfdf7d74474bb57a4cefaa962276",
+    "3351781d7f664c04a6c786c314dd5eb5",
+    "3fa568678e4a4c64b8b43c3c9b91a368",
+    "4035ef5f6d5e4e19b5fe9f2ce3fb0d7d",
+    "689888aeb32d42b2ae069f775d43ad59",
+    "6e0c8c8a976a45e0824f01b4a4c167e0",
+    "6e42fa8191a84d53b0c1fadf6cc59418",
+    "6f5a158543734ed4a8876759533b4b40",
+    "738d5fa788b44d69b13d6e0b9ff64ea7",
+    "77f3b6857e1d4595aa437fd159dcb6d7",
+    "a611cf18674b4c9a81a99cbaa06b8edd",
+    "bfd8262801ba403b9a02eef2aaf3d3da",
+    "eb11037d3c5a47c8944b076fa2a3972c",
+    "f71eb9e948a541bd9734037fb368c27a"
+  ],
+  "referencias": [
+    "25c30fc804eb443bb5076dcf599bc1e5",
+    "3fa568678e4a4c64b8b43c3c9b91a368",
+    "77f3b6857e1d4595aa437fd159dcb6d7",
+    "PAY-F7B1863CB910",
+    "bfd8262801ba403b9a02eef2aaf3d3da",
+    "eb11037d3c5a47c8944b076fa2a3972c",
+    "pedido=1019"
+  ],
+  "motivo": ""
+}

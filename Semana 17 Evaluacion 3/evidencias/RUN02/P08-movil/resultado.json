@@ -1,0 +1,141 @@
+{
+  "prueba": "P08",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA08",
+  "inicio": "2026-11-29T18:59:26-03:00",
+  "fin": "2026-11-29T18:59:30-03:00",
+  "estado": "fallida",
+  "esperado": "Interfaz: «Cancelado» y pago «Anulado». Contrato: POST /api/orders/{id}/cancel 200. Datos: pedido cancelado, reserva liberada, stock devuelto, pago anulado, evento registrado.",
+  "observado": "pago anulado: esperado anulado, observado ['pendiente']",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r02mcli",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "pedido pendiente visible",
+      "esperado": "Pendiente de pago",
+      "observado": "Pendiente de pago",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje de cancelación",
+      "esperado": "«Pedido #1021 cancelado»",
+      "observado": "«Pedido #1021 cancelado»",
+      "ok": true
+    },
+    {
+      "criterio": "fila «Cancelado»",
+      "esperado": "Cancelado",
+      "observado": "Cancelado",
+      "ok": true
+    },
+    {
+      "criterio": "pago «Anulado»",
+      "esperado": "Anulado",
+      "observado": "Anulado",
+      "ok": true
+    },
+    {
+      "criterio": "persiste al recargar",
+      "esperado": "Cancelado",
+      "observado": "Cancelado",
+      "ok": true
+    },
+    {
+      "criterio": "pedido cancelado en orders",
+      "esperado": "cancelado",
+      "observado": "cancelado",
+      "ok": true
+    },
+    {
+      "criterio": "evento de cancelación registrado",
+      "esperado": "pendiente_pago → cancelado",
+      "observado": "[(None, 'pendiente_pago'), ('pendiente_pago', 'cancelado')]",
+      "ok": true
+    },
+    {
+      "criterio": "reserva liberada",
+      "esperado": "liberada",
+      "observado": "['liberada']",
+      "ok": true
+    },
+    {
+      "criterio": "stock devuelto",
+      "esperado": "20",
+      "observado": "20",
+      "ok": true
+    },
+    {
+      "criterio": "pago anulado",
+      "esperado": "anulado",
+      "observado": "['pendiente']",
+      "ok": false
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN02-E142",
+    "RUN02-E143",
+    "RUN02-E144",
+    "RUN02-E145",
+    "RUN02-E146",
+    "RUN02-E147"
+  ],
+  "x_request_ids": [
+    "0571bf8dfc164a8889475db9c0810476",
+    "1292ab2d20024f59994c961c8223c49d",
+    "267aa2fdb6e5427593c53ac7e48ba0f0",
+    "318f4168974d4a43a4c7da494635a7f0",
+    "483145b8fe46475399ef6ef8666e321c",
+    "4e6ba5a5507e4a7a8f2c2113f9a75e3d",
+    "65a89c3962074934804247dc8764c773",
+    "73ae551e048b42029d1f9bedf84deca6",
+    "7a9ee91009b0455aa990dc37da24322f",
+    "7db4e206abf440fc8a9a2b404cdee98b",
+    "8a7648303d52473bb04f8474d3ff9611",
+    "8c857e1006fd41a985944eaf0cca190d",
+    "90dabe4b491244c7a78e7d0f577ddf36",
+    "92245e4fc9c6468aaf630b23eb3c2f64",
+    "9499ef41845f46e48b024723f397e5e7",
+    "9b6132a42d4c4c2cb6b9368b031b2370",
+    "9dbffdb5244940e4876d298cb398e23a",
+    "9f5a3b7ab11541b38ba90a47a444805b",
+    "b635b56658314fa7a29da135332f0d2b",
+    "c18dedfa42ea4e72846bf984f639307b",
+    "d0483536cf5948218bde514e1caeed67",
+    "f6a9bd680386431d9bba0dc770d790db",
+    "f7e52ed603604c1bb5ea04885b849d5a"
+  ],
+  "referencias": [
+    "267aa2fdb6e5427593c53ac7e48ba0f0",
+    "73ae551e048b42029d1f9bedf84deca6",
+    "90dabe4b491244c7a78e7d0f577ddf36",
+    "92245e4fc9c6468aaf630b23eb3c2f64",
+    "9499ef41845f46e48b024723f397e5e7",
+    "PAY-4E003F003E43",
+    "PAY-5991FF451796",
+    "PAY-67D99AB0ED4A",
+    "PAY-C8B90072D157",
+    "PAY-CFC280F06AF4",
+    "b635b56658314fa7a29da135332f0d2b",
+    "d0483536cf5948218bde514e1caeed67",
+    "pedido=1021"
+  ],
+  "motivo": ""
+}

@@ -1,0 +1,64 @@
+{
+  "prueba": "P11",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA11",
+  "inicio": "2026-11-29T19:22:08-03:00",
+  "fin": "2026-11-29T19:22:10-03:00",
+  "estado": "aprobada",
+  "esperado": "Contrato: ambas con errors y sin data útil.",
+  "observado": "Se cumplieron las 3 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como ana",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "consulta con 12 alias rechazada",
+      "esperado": "errors y sin datos",
+      "observado": "(200, [{'message': '12 aliases found. Allowed: 10'}])",
+      "ok": true
+    },
+    {
+      "criterio": "pedidosAdmin rechazado para el rol user",
+      "esperado": "errors y sin datos",
+      "observado": "(200, [{'message': 'Se requiere el rol admin', 'locations': [{'line': 1, 'column': 9}], 'path': ['pedidosAdmin']}])",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN04-E180",
+    "RUN04-E181",
+    "RUN04-E182"
+  ],
+  "x_request_ids": [
+    "0334cecddbce4bdf95854a2b9f4079e9",
+    "4525b741faca40b8afbba5927d8163f0",
+    "4ea79234fea54a8fbafe6fd4cb923ce7",
+    "53437042b0ab49bd89d4df5934e0ab38",
+    "8c55944056e643a5a79ccc8fb98f41cb",
+    "de71403536844ad8843a6352b3983718",
+    "e7575dc4165f41b592340720cdfabb2f"
+  ],
+  "referencias": [
+    "4525b741faca40b8afbba5927d8163f0",
+    "53437042b0ab49bd89d4df5934e0ab38",
+    "de71403536844ad8843a6352b3983718"
+  ],
+  "motivo": ""
+}

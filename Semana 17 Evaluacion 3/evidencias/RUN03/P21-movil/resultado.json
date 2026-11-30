@@ -1,0 +1,96 @@
+{
+  "prueba": "P21",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA21",
+  "inicio": "2026-11-29T19:19:29-03:00",
+  "fin": "2026-11-29T19:20:07-03:00",
+  "estado": "bloqueada",
+  "esperado": "Interfaz: mensajes de agregado, actualizado y eliminado. Contrato: 401/403 sin rol. Datos: producto con 1 imagen, precio editado, activo = 0.",
+  "observado": "Error del script de prueba: TimeoutError: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#productsTable tr[data-product-id=\\\"choco-17\\\"]\").locator(\"button\").filter(has_text=\"Editar\")\n    - locator resolved to <but",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como ernesto",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "producto agregado",
+      "esperado": "«Producto agregado: …»",
+      "observado": "«Producto agregado: …»",
+      "ok": true
+    },
+    {
+      "criterio": "inventory guarda el producto con su imagen",
+      "esperado": "precio 7900, stock 12, 1 imagen",
+      "observado": "((7900, 12), 1)",
+      "ok": true
+    },
+    {
+      "criterio": "visible para un visitante",
+      "esperado": "Bombones prueba RUN03 movil",
+      "observado": "Bombones prueba RUN03 movil",
+      "ok": true
+    },
+    {
+      "criterio": "un visitante no puede crear productos",
+      "esperado": "401 o 403",
+      "observado": "401",
+      "ok": true
+    }
+  ],
+  "notas": [
+    "chocolate amargo 85%</td> from <tr data-product-id=\"choco-8\">…</tr> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n       - waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <button type=\"button\" data-delete-id=\"choco-10\" class=\"btn btn--sm btn--ghost\">Eliminar</button> from <tr data-product-id=\"choco-10\">…</tr> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n       - waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <td>20</td> from <tr data-product-id=\"choco-8\">…</tr> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n       - waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div class=\"panel-body\">…</div> intercepts pointer events\n  - retrying click action\n    - waiting 500ms\n    - waiting for element to be visible, enabled and stable\n    - element is visible, enabled and stable\n    - scrolling into view if needed\n    - done scrolling\n    - <td>Barra chocolate amargo 85%</td> from <tr data-product-id=\"choco-8\">…</tr> subtree intercepts pointer events\n  - retrying click action\n    - waiting 500ms\n\n"
+  ],
+  "evidencias": [
+    "RUN03-E035",
+    "RUN03-E036",
+    "RUN03-E037",
+    "RUN03-E038",
+    "RUN03-E039"
+  ],
+  "x_request_ids": [
+    "00e69dd678a840a1a9a64666faf556a7",
+    "0259c2bd538b493fa9eb23ac285da162",
+    "0ccbc6cbf9c246c098a1dcb5cd4bddf1",
+    "2e8fdeb2e2f540efae32367a298edbc8",
+    "324a13f4ca454d41ad5a2d1cee0a5fbc",
+    "3f15514cf4b9400d908188944f931de8",
+    "47c647d99bcb474bbbf65dd7aba74f43",
+    "4d3c30455e9643cca41ec4a6fe6cb52f",
+    "61e1a293849043d89f96886ffc28dd0d",
+    "63c369291d9a47ae9ab774a42cee8bd9",
+    "66c57be7ae364778b9eeef9728948fd8",
+    "7d037b64344b4ac899acee73e57cdb66",
+    "926a5642428243148756c15dc36df8c9",
+    "944a481ac52e49d1be90a7091a8b6be5",
+    "9dbced6b8cf64905b4f35563c0479a89",
+    "a19a21f54e464cb594eca288d2ba5f2f",
+    "ad960eb2cd164a978ed3102839ca33c1",
+    "c3dd651f4ed2471fa3a0d4e81e9e719b",
+    "d430c8ecbe2b4269ab62fa1cd9c7e97a",
+    "e0ba99f25d8040659212574437febba9"
+  ],
+  "referencias": [
+    "0ccbc6cbf9c246c098a1dcb5cd4bddf1",
+    "63c369291d9a47ae9ab774a42cee8bd9",
+    "66c57be7ae364778b9eeef9728948fd8",
+    "PAY-664F51160F3A",
+    "PAY-D5B352DD7FDF",
+    "d430c8ecbe2b4269ab62fa1cd9c7e97a"
+  ],
+  "motivo": "Error del script de prueba: TimeoutError: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#productsTable tr[data-product-id=\\\"choco-17\\\"]\").locator(\"button\").filter(has_text=\"Editar\")\n    - locator resolved to <but"
+}

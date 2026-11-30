@@ -1,0 +1,76 @@
+[
+  {
+    "hora": "2026-11-29T18:56:45-03:00",
+    "descripcion": "Stock de choco-6 (antes)",
+    "consulta": "SELECT stock FROM inventory.productos WHERE id = %s",
+    "parametros": [
+      "choco-6"
+    ],
+    "filas": [
+      {
+        "stock": 18
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T18:56:47-03:00",
+    "descripcion": "Pedido tras el pago",
+    "consulta": "SELECT id, user_id, estado, total, pago_id FROM orders.pedidos WHERE id = %s",
+    "parametros": [
+      1013
+    ],
+    "filas": [
+      {
+        "id": 1013,
+        "user_id": "USR-051A51",
+        "estado": "pagado",
+        "total": 18500,
+        "pago_id": "PAY-E383B8E9E9ED"
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T18:56:47-03:00",
+    "descripcion": "Pagos del pedido",
+    "consulta": "SELECT id, estado, monto, metodo FROM payments.pagos WHERE pedido_id = %s",
+    "parametros": [
+      1013
+    ],
+    "filas": [
+      {
+        "id": "PAY-E383B8E9E9ED",
+        "estado": "aprobado",
+        "monto": 18500,
+        "metodo": "tarjeta"
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T18:56:47-03:00",
+    "descripcion": "Reserva del pedido",
+    "consulta": "SELECT producto_id, cantidad, estado FROM inventory.reservas WHERE pedido_id = %s",
+    "parametros": [
+      1013
+    ],
+    "filas": [
+      {
+        "producto_id": "choco-6",
+        "cantidad": 1,
+        "estado": "confirmada"
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T18:56:47-03:00",
+    "descripcion": "Stock de choco-6 (después)",
+    "consulta": "SELECT stock FROM inventory.productos WHERE id = %s",
+    "parametros": [
+      "choco-6"
+    ],
+    "filas": [
+      {
+        "stock": 17
+      }
+    ]
+  }
+]

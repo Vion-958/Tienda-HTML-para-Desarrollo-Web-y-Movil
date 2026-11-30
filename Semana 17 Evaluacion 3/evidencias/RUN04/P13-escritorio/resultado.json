@@ -1,0 +1,78 @@
+{
+  "prueba": "P13",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA13",
+  "inicio": "2026-11-29T19:20:56-03:00",
+  "fin": "2026-11-29T19:20:58-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: mensaje de correo en uso. Contrato: 409. Datos: fila del usuario de prueba sin cambios.",
+  "observado": "Se cumplieron las 6 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r04eper",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "Mis datos cargado",
+      "esperado": "correo precargado",
+      "observado": "correo precargado",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje de error",
+      "esperado": "mensaje distinto de «Datos guardados.»",
+      "observado": "mensaje distinto de «Datos guardados.»",
+      "ok": true
+    },
+    {
+      "criterio": "PUT /api/clients/me responde 409",
+      "esperado": "409",
+      "observado": "409",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje comprensible",
+      "esperado": "menciona el correo",
+      "observado": "Ese correo ya está registrado",
+      "ok": true
+    },
+    {
+      "criterio": "perfil sin cambios",
+      "esperado": "{'nombre': 'Cliente r04eper', 'email': 'r04eper@example.com', 'telefono': '+56977776666', 'direccion': 'Los Aromos 45, depto 12', 'comuna': 'Ñuñoa'}",
+      "observado": "{'nombre': 'Cliente r04eper', 'email': 'r04eper@example.com', 'telefono': '+56977776666', 'direccion': 'Los Aromos 45, depto 12', 'comuna': 'Ñuñoa'}",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN04-E069",
+    "RUN04-E070",
+    "RUN04-E071",
+    "RUN04-E072",
+    "RUN04-E073"
+  ],
+  "x_request_ids": [
+    "20a7632a57ef4ed6ad9f47b9fb702180",
+    "35bf9fcf3a704de99e472f75ce0cd2f3",
+    "46b979632a854ddaba883192d50afff2",
+    "61f036a7f426494495607fcbe2f33f44",
+    "6f19f85578eb44c5981d9d4cdda104db",
+    "bffef3128b704f9fbdfdce92d28a7ed6"
+  ],
+  "referencias": [
+    "20a7632a57ef4ed6ad9f47b9fb702180",
+    "6f19f85578eb44c5981d9d4cdda104db"
+  ],
+  "motivo": ""
+}

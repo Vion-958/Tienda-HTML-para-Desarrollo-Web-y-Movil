@@ -1,0 +1,135 @@
+{
+  "prueba": "P20",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA22",
+  "inicio": "2026-11-29T19:19:23-03:00",
+  "fin": "2026-11-29T19:19:29-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: «Transferencia confirmada» y «En preparación». Contrato: 409 en el salto. Datos: pago aprobado y eventos en orden.",
+  "observado": "Se cumplieron las 10 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r03mcli",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "sesión iniciada como ernesto",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "pedido en Gestión de pedidos",
+      "esperado": "botón «Confirmar transferencia»",
+      "observado": "botón «Confirmar transferencia»",
+      "ok": true
+    },
+    {
+      "criterio": "transferencia confirmada",
+      "esperado": "«Transferencia confirmada…»",
+      "observado": "«Transferencia confirmada…»",
+      "ok": true
+    },
+    {
+      "criterio": "botón Preparar",
+      "esperado": "«Preparar»",
+      "observado": "«Preparar»",
+      "ok": true
+    },
+    {
+      "criterio": "pedido en preparación",
+      "esperado": "En preparación",
+      "observado": "En preparación",
+      "ok": true
+    },
+    {
+      "criterio": "transición inválida rechazada",
+      "esperado": "409",
+      "observado": "409",
+      "ok": true
+    },
+    {
+      "criterio": "pedido en_preparacion en orders",
+      "esperado": "en_preparacion",
+      "observado": "en_preparacion",
+      "ok": true
+    },
+    {
+      "criterio": "pago aprobado en payments",
+      "esperado": "aprobado",
+      "observado": "['aprobado']",
+      "ok": true
+    },
+    {
+      "criterio": "eventos registrados con el actor",
+      "esperado": "pendiente_pago → pagado → en_preparacion",
+      "observado": "['pendiente_pago', 'pagado', 'en_preparacion']",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN03-E030",
+    "RUN03-E031",
+    "RUN03-E032",
+    "RUN03-E033",
+    "RUN03-E034"
+  ],
+  "x_request_ids": [
+    "0073a65b08dc4e279763d93205f8a580",
+    "0c75c9e72d954e07968a62b40bbcac5c",
+    "1bc44596cd224432970e336be84f5992",
+    "1db91f8326f74d97b239fbdd62399573",
+    "21f6f404e4d74821a3d91f6fb20e9185",
+    "26cae7722b524fd1b9065f07c571579e",
+    "2833e2b9384b4d8f93240654d5841449",
+    "324a13f4ca454d41ad5a2d1cee0a5fbc",
+    "3f15514cf4b9400d908188944f931de8",
+    "4d3c30455e9643cca41ec4a6fe6cb52f",
+    "51ddaaa9c0744de6b2194d5cc16d4e09",
+    "57d0f28c8712423aad21820b247b97f7",
+    "7e5d20905a824b3e8fe190859b3a0ad8",
+    "85b4888c119e4ed99670965af29ab1a0",
+    "8702e20fd1dc40e8b7e35008a15c27c6",
+    "9868e115a0d84cfba20b841c3dd6ce11",
+    "9bd1fa4a2ed54656872f49a4fdfd48d1",
+    "a19a21f54e464cb594eca288d2ba5f2f",
+    "a4933ffd04d3471d876e464ea8da8e43",
+    "b486e6da6332458b840e01f3a6a4e885",
+    "bf96fff965dc4c02bc37c7a4aefec612",
+    "c4fab1a241a44224abb17e9f8c2b4164",
+    "c54af37b8cb74526b7046384e8cdb7ce"
+  ],
+  "referencias": [
+    "0073a65b08dc4e279763d93205f8a580",
+    "0c75c9e72d954e07968a62b40bbcac5c",
+    "1bc44596cd224432970e336be84f5992",
+    "2833e2b9384b4d8f93240654d5841449",
+    "4d3c30455e9643cca41ec4a6fe6cb52f",
+    "51ddaaa9c0744de6b2194d5cc16d4e09",
+    "85b4888c119e4ed99670965af29ab1a0",
+    "8702e20fd1dc40e8b7e35008a15c27c6",
+    "PAY-664F51160F3A",
+    "PAY-D5B352DD7FDF",
+    "a19a21f54e464cb594eca288d2ba5f2f",
+    "bf96fff965dc4c02bc37c7a4aefec612",
+    "c54af37b8cb74526b7046384e8cdb7ce",
+    "pedido=1005"
+  ],
+  "motivo": ""
+}

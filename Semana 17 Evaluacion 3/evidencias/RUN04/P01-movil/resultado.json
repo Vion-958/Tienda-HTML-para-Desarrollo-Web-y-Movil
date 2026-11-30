@@ -1,0 +1,174 @@
+{
+  "prueba": "P01",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA01",
+  "inicio": "2026-11-29T19:21:31-03:00",
+  "fin": "2026-11-29T19:21:36-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: «Pago aprobado» y fila «Pagado». Contrato: POST /api/orders 201 y POST /api/payments 201 con redirect_url. Datos: pedido pagado, un pago aprobado con el monto del pedido, stock −1, reserva confirmada.",
+  "observado": "Se cumplieron las 16 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r04mcli",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "detalle de choco-6 cargado",
+      "esperado": "botón de cantidad visible",
+      "observado": "botón de cantidad visible",
+      "ok": true
+    },
+    {
+      "criterio": "formulario de contacto visible",
+      "esperado": "#contactPanel visible",
+      "observado": "#contactPanel visible",
+      "ok": true
+    },
+    {
+      "criterio": "perfil precargado",
+      "esperado": "correo precargado desde clients",
+      "observado": "correo precargado desde clients",
+      "ok": true
+    },
+    {
+      "criterio": "el navegador llega a SandboxPay",
+      "esperado": "URL /checkout/… de la pasarela sandbox",
+      "observado": "URL /checkout/… de la pasarela sandbox",
+      "ok": true
+    },
+    {
+      "criterio": "vuelve a Mi cuenta",
+      "esperado": "URL cuenta.php",
+      "observado": "URL cuenta.php",
+      "ok": true
+    },
+    {
+      "criterio": "POST /api/orders responde 201 con el pedido",
+      "esperado": "201 y order.id",
+      "observado": "order.id=1013",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje de pago aprobado",
+      "esperado": "«Pago aprobado»",
+      "observado": "«Pago aprobado»",
+      "ok": true
+    },
+    {
+      "criterio": "fila del pedido «Pagado»",
+      "esperado": "Pagado",
+      "observado": "Pagado",
+      "ok": true
+    },
+    {
+      "criterio": "pedido pagado en orders",
+      "esperado": "estado = pagado",
+      "observado": "pagado",
+      "ok": true
+    },
+    {
+      "criterio": "un solo pago aprobado con el monto del pedido",
+      "esperado": "1 aprobado de 18500",
+      "observado": "1 aprobado(s): [18500]",
+      "ok": true
+    },
+    {
+      "criterio": "stock de choco-6 baja en 1",
+      "esperado": "17",
+      "observado": "17",
+      "ok": true
+    },
+    {
+      "criterio": "reserva confirmada",
+      "esperado": "1 reserva de 1 unidad",
+      "observado": "[{'producto_id': 'choco-6', 'cantidad': 1, 'estado': 'confirmada'}]",
+      "ok": true
+    },
+    {
+      "criterio": "persiste al recargar",
+      "esperado": "Pagado",
+      "observado": "Pagado",
+      "ok": true
+    },
+    {
+      "criterio": "sesión iniciada como r04mcli",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "persiste en una sesión nueva",
+      "esperado": "Pagado",
+      "observado": "Pagado",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN04-E121",
+    "RUN04-E122",
+    "RUN04-E123",
+    "RUN04-E124",
+    "RUN04-E125",
+    "RUN04-E126",
+    "RUN04-E127",
+    "RUN04-E128"
+  ],
+  "x_request_ids": [
+    "04faaa0677ea4eb59f2b5d63e3192e56",
+    "1af404b9e5e54fbeb740997ea2586b3b",
+    "1ce02f1acc954117ab07c9097f0d79b3",
+    "2ff39f702d914eadb6c1f2851d489663",
+    "30f58d45d3f44aabaebe88cc25f18877",
+    "32c0d25f3ae84ed19953e6f7c692cd4c",
+    "487f1a8edb3245cb81233d4ae82ff48d",
+    "58a50eb15db74ea1a8967f68173a89ce",
+    "5b8b616e7a05430e8fb3cd83d5bfa63a",
+    "63f87e86835c4abfa3721461f3cf33e4",
+    "6a0497330c424a329cd7281eeb91a0e1",
+    "7367bbcb652740c29aee36270d376e37",
+    "78e459bd380948a390191b610de3a600",
+    "7e76d9df3d8d4477b55ab6020fd6238e",
+    "8ac5599c9fa64dce9372906a1ae7c1a3",
+    "9147ca2f87ce4f6c97f08f273ceccd4f",
+    "a4edd3d4093c4bc4adfe8dbf7296612b",
+    "a8ae394cb61d418a9b657566205b6c14",
+    "b2079cf82acd4de98e87e8533c040ccd",
+    "bbdb8c29735940e190f96cb284f51932",
+    "bf34aa36af2a421db32dcc6fdc4cd726",
+    "c0fbe4cf136547a3b978c53a9b66efcc",
+    "d10c6152d0fe4c42b00e1dddc4882284",
+    "d376ddf47daa4c3496e5a8fdfd0db207",
+    "db90d6d91a894d3bb94087a0c116dd6a",
+    "e41f4c22e45b489a8636121dd376acfe",
+    "eacb5411b5af4c66b1f062ba5699c7ad",
+    "f2c53bdaf55c4951b275f265ca53a0ea"
+  ],
+  "referencias": [
+    "1ce02f1acc954117ab07c9097f0d79b3",
+    "30f58d45d3f44aabaebe88cc25f18877",
+    "6a0497330c424a329cd7281eeb91a0e1",
+    "78e459bd380948a390191b610de3a600",
+    "7e76d9df3d8d4477b55ab6020fd6238e",
+    "PAY-10B7E7BA63B8",
+    "b2079cf82acd4de98e87e8533c040ccd",
+    "bf34aa36af2a421db32dcc6fdc4cd726",
+    "pedido=1013"
+  ],
+  "motivo": ""
+}

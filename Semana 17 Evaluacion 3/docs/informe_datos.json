@@ -1,0 +1,5969 @@
+{
+ "runs": [
+  {
+   "run": "RUN01",
+   "version": "v3.0",
+   "huella": "9e9507866b3e",
+   "commit": "52b1460 (origin/main, carpeta Semana 16)",
+   "entorno": "E1 local: procesos de iniciar.py",
+   "inicio": "2026-11-29T18:55:33-03:00",
+   "fin": "2026-11-29T18:57:50-03:00",
+   "navegador": "Chromium 153.0.8010.12 (Playwright)",
+   "viewports": "Escritorio 1366×768; Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)",
+   "pruebas": 17,
+   "resultados": 34,
+   "aprobadas": 25,
+   "fallidas": 9,
+   "bloqueadas": 0,
+   "evidencias": 196,
+   "base": "PostgreSQL 16.2",
+   "secretos": "vault-local (API HTTP de Vault KV v2)",
+   "pasarela": "SandboxPay local (doble de prueba)",
+   "ejecutor": "validacion/ejecutar.py (automatizado), lanzado por root",
+   "protocolo": "1.0"
+  },
+  {
+   "run": "RUN02",
+   "version": "v3.0",
+   "huella": "9e9507866b3e",
+   "commit": "52b1460 (origin/main, carpeta Semana 16)",
+   "entorno": "E1 local: procesos de iniciar.py",
+   "inicio": "2026-11-29T18:57:57-03:00",
+   "fin": "2026-11-29T19:00:04-03:00",
+   "navegador": "Chromium 153.0.8010.12 (Playwright)",
+   "viewports": "Escritorio 1366×768; Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)",
+   "pruebas": 17,
+   "resultados": 34,
+   "aprobadas": 25,
+   "fallidas": 9,
+   "bloqueadas": 0,
+   "evidencias": 196,
+   "base": "PostgreSQL 16.2",
+   "secretos": "vault-local (API HTTP de Vault KV v2)",
+   "pasarela": "SandboxPay local (doble de prueba)",
+   "ejecutor": "validacion/ejecutar.py (automatizado), lanzado por root",
+   "protocolo": "1.0"
+  },
+  {
+   "run": "RUN03",
+   "version": "v3.0",
+   "huella": "9e9507866b3e",
+   "commit": "52b1460 (origin/main, carpeta Semana 16)",
+   "entorno": "E1 local: procesos de iniciar.py",
+   "inicio": "2026-11-29T19:18:16-03:00",
+   "fin": "2026-11-29T19:20:10-03:00",
+   "navegador": "Chromium 153.0.8010.12 (Playwright)",
+   "viewports": "Escritorio 1366×768; Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)",
+   "pruebas": 4,
+   "resultados": 8,
+   "aprobadas": 7,
+   "fallidas": 0,
+   "bloqueadas": 1,
+   "evidencias": 44,
+   "base": "PostgreSQL 16.2",
+   "secretos": "vault-local (API HTTP de Vault KV v2)",
+   "pasarela": "SandboxPay local (doble de prueba)",
+   "ejecutor": "validacion/ejecutar.py (automatizado), lanzado por root",
+   "protocolo": "1.0"
+  },
+  {
+   "run": "RUN04",
+   "version": "v3.1",
+   "huella": "db70b3534cd3",
+   "commit": "sin commit: carpeta Semana 17 Evaluacion 3 (identificada por su huella)",
+   "entorno": "E1 local: procesos de iniciar.py",
+   "inicio": "2026-11-29T19:20:16-03:00",
+   "fin": "2026-11-29T19:22:57-03:00",
+   "navegador": "Chromium 153.0.8010.12 (Playwright)",
+   "viewports": "Escritorio 1366×768; Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)",
+   "pruebas": 21,
+   "resultados": 42,
+   "aprobadas": 42,
+   "fallidas": 0,
+   "bloqueadas": 0,
+   "evidencias": 240,
+   "base": "PostgreSQL 16.2",
+   "secretos": "vault-local (API HTTP de Vault KV v2)",
+   "pasarela": "SandboxPay local (doble de prueba)",
+   "ejecutor": "validacion/ejecutar.py (automatizado), lanzado por root",
+   "protocolo": "1.0"
+  },
+  {
+   "run": "RUN05",
+   "version": "v3.1",
+   "huella": "db70b3534cd3",
+   "commit": "sin commit: carpeta Semana 17 Evaluacion 3 (identificada por su huella)",
+   "entorno": "E1 local: procesos de iniciar.py",
+   "inicio": "2026-11-29T19:23:03-03:00",
+   "fin": "2026-11-29T19:25:42-03:00",
+   "navegador": "Chromium 153.0.8010.12 (Playwright)",
+   "viewports": "Escritorio 1366×768; Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)",
+   "pruebas": 21,
+   "resultados": 42,
+   "aprobadas": 42,
+   "fallidas": 0,
+   "bloqueadas": 0,
+   "evidencias": 240,
+   "base": "PostgreSQL 16.2",
+   "secretos": "vault-local (API HTTP de Vault KV v2)",
+   "pasarela": "SandboxPay local (doble de prueba)",
+   "ejecutor": "validacion/ejecutar.py (automatizado), lanzado por root",
+   "protocolo": "1.0"
+  }
+ ],
+ "regresiones": [
+  {
+   "id": "REG01",
+   "version": "v3.0",
+   "huella": "9e9507866b3e",
+   "entorno": "E1",
+   "base": "PostgreSQL 16.2",
+   "fecha": "2026-11-29",
+   "comando": "CHOCOMANIA_POSTGRES=<url> pytest pruebas -q (en la carpeta Semana 16)",
+   "casos": [
+    {
+     "nombre": "test_F01_compra_con_pasarela_y_aviso_duplicado",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F02_pago_rechazado_permite_reintentar",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F03_cancelar_devuelve_stock",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F04_sin_stock",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F05_transferencia_confirmada_por_admin_y_despacho",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F06_registro_y_perfil",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F07_agregacion_graphql_desde_el_gateway",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F08_admin_crud_producto",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F09_cotizacion_y_contacto_llegan_al_admin",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N01_registro_compra_y_pago_aprobado[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N02_carrito_pide_sesion[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N03_cliente_cancela_y_no_ve_administracion[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N04_admin_gestiona_pedidos_y_productos[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N05_perfil_se_lee_y_guarda_en_el_backend[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N06_cerrar_sesion_revoca_la_cookie[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N07_login_incorrecto_no_abre_sesion[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N08_mis_pedidos_refleja_el_backend[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_BD01_la_url_de_la_base_esta_solo_en_vault",
+     "modulo": "pruebas.integracion.test_postgres",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_BD02_cada_rol_solo_ve_su_esquema",
+     "modulo": "pruebas.integracion.test_postgres",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_BD03_el_pedido_queda_en_postgres",
+     "modulo": "pruebas.integracion.test_postgres",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_BD04_clave_de_la_base_rotada_en_vault_sin_reinicio",
+     "modulo": "pruebas.integracion.test_postgres",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V01_catalogo_anonimo",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V02_operacion_protegida_sin_sesion",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V03_admin_desde_rol_sin_permiso",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V04_pedido_ajeno",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[auth-8100]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[inventory-9101]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[orders-9102]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[clients-9103]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[payments-9104]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[graphql-9200]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V06_cabeceras_de_identidad_del_navegador_se_descartan",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V07_pago_no_se_confirma_con_datos_del_frontend",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V08_limite_de_intentos_de_login",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V09_ruta_interna_no_publicada",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V10_cookie_httponly_y_sin_token_en_respuestas",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V11_logout_revoca_en_el_servidor",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V12_logs_sin_secretos",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S01_cada_servicio_lee_solo_su_ruta",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S02_un_servicio_no_puede_escribir_en_vault",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S03_las_credenciales_no_estan_en_el_entorno",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S04_health_informa_el_acceso_a_vault",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S05_rotacion_sin_reinicio_ni_cortes",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S06_rotacion_de_la_credencial_del_gateway",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S07_vault_caido_usa_cache_y_luego_responde_503",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S08_token_de_vault_invalido_responde_503_controlado",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S09_servicio_caido_responde_503_controlado",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_login_introspect_logout",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_contrasena_incorrecta_y_solo_gateway",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_registro_valida_y_guarda_hash_con_sal",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_perfil_propio",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_lote_graphql_solo_devuelve_el_propio",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_listado_de_clientes_solo_admin",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_solicitudes_publicas_y_gestion_admin",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[GET-products-anonimo-inventory]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-products-admin-inventory]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[PUT-products/choco-1-admin-inventory]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[DELETE-products/choco-1-admin-inventory]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-orders-sesion-orders]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-orders/1003/cancel-sesion-orders]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[PATCH-admin/orders/1003/estado-admin-orders]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[GET-clients/me-sesion-clients]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-payments/webhook-anonimo-payments]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-admin/payments/PAY-1/confirmar-admin-payments]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-graphql-sesion-graphql]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-solicitudes-opcional-clients]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[GET-admin/solicitudes-admin-clients]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[GET-internal/products]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[POST-internal/reservations]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[POST-internal/orders/1/paid]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[GET-admin/orders/../internal]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[GET-orders/abc]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[DELETE-orders/1003]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[GET-graphql]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_ids_de_ruta_unicos",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_limitador",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_agrega_tres_subsistemas_con_una_llamada_por_tipo",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_error_parcial_si_un_servicio_cae",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_consulta_admin_requiere_rol",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_limites",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_tamano_maximo",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_solo_el_gateway_puede_llamar",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_sin_credencial_de_servicio_403",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_catalogo_paginado_y_filtrado",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_crear_editar_y_baja_logica",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_usuario_sin_rol_admin_no_crea",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_validaciones[cambio0-precio]",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_validaciones[cambio1-nombre]",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_validaciones[cambio2-stock]",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_validaciones[cambio3-alergenos]",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_archivo_que_no_es_imagen",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_reserva_descuenta_es_idempotente_y_se_libera",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_sin_stock_409_y_no_descuenta",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_solo_orders_reserva",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_total_lo_calcula_el_servidor",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_envio_delivery",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_inventory_caido_compensa_y_503",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_sin_stock_409",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_pedido_ajeno_404",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_cancelar_propio_conserva_historial_y_libera",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_cliente_no_cancela_pagado",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_transiciones_admin",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_solo_payments_marca_pagado_e_idempotente",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_identidad_falsa_desde_llamador_no_confiable",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_inicio_usa_monto_del_pedido_y_es_idempotente",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_pedido_ajeno_404",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_aviso_valido_marca_pagado_una_sola_vez",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_avisos_alterados_se_rechazan[firma]",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_avisos_alterados_se_rechazan[vencido]",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_avisos_alterados_se_rechazan[monto]",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_si_orders_cae_el_proveedor_reintenta_sin_duplicar",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_transferencia_la_confirma_solo_admin",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_transferencia_de_pedido_cancelado_se_anula",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_aviso_aprobado_de_pedido_cancelado_se_anula",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_base_antigua_se_migra",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_lee_y_guarda_en_cache",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_refresca_al_vencer_el_ttl",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_vault_caido_usa_la_cache_durante_la_gracia",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_token_sin_permiso_no_obtiene_secretos",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_falta_clave",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_sin_token_no_arranca",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_verificador_acepta_dos_credenciales_durante_la_rotacion",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_verificador_rechaza[gateway-]",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_verificador_rechaza[-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_verificador_rechaza[orders-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_verificador_rechaza[gateway-corta]",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    }
+   ],
+   "aprobada": 126,
+   "fallida": 0,
+   "omitida": 0
+  },
+  {
+   "id": "REG02",
+   "version": "v3.1",
+   "huella": "(ver consolidado)",
+   "entorno": "E1",
+   "base": "PostgreSQL 16.2",
+   "fecha": "2026-11-29",
+   "comando": "CHOCOMANIA_POSTGRES=<url> pytest pruebas -q",
+   "casos": [
+    {
+     "nombre": "test_F01_compra_con_pasarela_y_aviso_duplicado",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F02_pago_rechazado_permite_reintentar",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F03_cancelar_devuelve_stock",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F04_sin_stock",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F05_transferencia_confirmada_por_admin_y_despacho",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F06_registro_y_perfil",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F07_agregacion_graphql_desde_el_gateway",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F08_admin_crud_producto",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F09_cotizacion_y_contacto_llegan_al_admin",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N01_registro_compra_y_pago_aprobado[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N02_carrito_pide_sesion[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N03_cliente_cancela_y_no_ve_administracion[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N04_admin_gestiona_pedidos_y_productos[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N05_perfil_se_lee_y_guarda_en_el_backend[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N06_cerrar_sesion_revoca_la_cookie[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N07_login_incorrecto_no_abre_sesion[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N08_mis_pedidos_refleja_el_backend[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_BD01_la_url_de_la_base_esta_solo_en_vault",
+     "modulo": "pruebas.integracion.test_postgres",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_BD02_cada_rol_solo_ve_su_esquema",
+     "modulo": "pruebas.integracion.test_postgres",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_BD03_el_pedido_queda_en_postgres",
+     "modulo": "pruebas.integracion.test_postgres",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_BD04_clave_de_la_base_rotada_en_vault_sin_reinicio",
+     "modulo": "pruebas.integracion.test_postgres",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V01_catalogo_anonimo",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V02_operacion_protegida_sin_sesion",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V03_admin_desde_rol_sin_permiso",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V04_pedido_ajeno",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[auth-8100]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[inventory-9101]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[orders-9102]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[clients-9103]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[payments-9104]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[graphql-9200]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V06_cabeceras_de_identidad_del_navegador_se_descartan",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V07_pago_no_se_confirma_con_datos_del_frontend",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V08_limite_de_intentos_de_login",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V09_ruta_interna_no_publicada",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V10_cookie_httponly_y_sin_token_en_respuestas",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V11_logout_revoca_en_el_servidor",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V12_logs_sin_secretos",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S01_cada_servicio_lee_solo_su_ruta",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S02_un_servicio_no_puede_escribir_en_vault",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S03_las_credenciales_no_estan_en_el_entorno",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S04_health_informa_el_acceso_a_vault",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S05_rotacion_sin_reinicio_ni_cortes",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S06_rotacion_de_la_credencial_del_gateway",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S07_vault_caido_usa_cache_y_luego_responde_503",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S08_token_de_vault_invalido_responde_503_controlado",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S09_servicio_caido_responde_503_controlado",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_W01_pago_aprobado_en_webpay_marca_el_pedido_pagado",
+     "modulo": "pruebas.integracion.test_webpay",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_W02_rechazo_y_reintento",
+     "modulo": "pruebas.integracion.test_webpay",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_W03_anular_en_webpay_deja_el_pedido_pendiente",
+     "modulo": "pruebas.integracion.test_webpay",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_W04_retorno_repetido_no_reprocesa_y_token_desconocido_no_cambia_nada",
+     "modulo": "pruebas.integracion.test_webpay",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_login_introspect_logout",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_contrasena_incorrecta_y_solo_gateway",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_registro_valida_y_guarda_hash_con_sal",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_perfil_propio",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_lote_graphql_solo_devuelve_el_propio",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_listado_de_clientes_solo_admin",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_solicitudes_publicas_y_gestion_admin",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[GET-products-anonimo-inventory]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-products-admin-inventory]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[PUT-products/choco-1-admin-inventory]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[DELETE-products/choco-1-admin-inventory]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-orders-sesion-orders]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-orders/1003/cancel-sesion-orders]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[PATCH-admin/orders/1003/estado-admin-orders]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[GET-clients/me-sesion-clients]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-payments/webhook-anonimo-payments]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-admin/payments/PAY-1/confirmar-admin-payments]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-graphql-sesion-graphql]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-solicitudes-opcional-clients]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[GET-admin/solicitudes-admin-clients]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[GET-internal/products]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[POST-internal/reservations]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[POST-internal/orders/1/paid]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[GET-admin/orders/../internal]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[GET-orders/abc]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[DELETE-orders/1003]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[GET-graphql]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_ids_de_ruta_unicos",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_limitador",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_agrega_tres_subsistemas_con_una_llamada_por_tipo",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_error_parcial_si_un_servicio_cae",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_consulta_admin_requiere_rol",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_limites",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_tamano_maximo",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_solo_el_gateway_puede_llamar",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_sin_credencial_de_servicio_403",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_catalogo_paginado_y_filtrado",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_crear_editar_y_baja_logica",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_usuario_sin_rol_admin_no_crea",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_validaciones[cambio0-precio]",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_validaciones[cambio1-nombre]",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_validaciones[cambio2-stock]",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_validaciones[cambio3-alergenos]",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_archivo_que_no_es_imagen",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_reserva_descuenta_es_idempotente_y_se_libera",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_sin_stock_409_y_no_descuenta",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_solo_orders_reserva",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_total_lo_calcula_el_servidor",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_envio_delivery",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_inventory_caido_compensa_y_503",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_sin_stock_409",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_pedido_ajeno_404",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_cancelar_propio_conserva_historial_y_libera",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_cliente_no_cancela_pagado",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_transiciones_admin",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_solo_payments_marca_pagado_e_idempotente",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_identidad_falsa_desde_llamador_no_confiable",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_reintento_con_la_misma_clave_no_duplica",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_clave_de_otro_usuario_no_devuelve_su_pedido",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_reintento_tras_fallo_de_inventory_crea_el_pedido",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_clave_invalida_422",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_cancelar_avisa_a_payments",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_cancelar_funciona_aunque_payments_no_responda",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_inicio_usa_monto_del_pedido_y_es_idempotente",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_pedido_ajeno_404",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_aviso_valido_marca_pagado_una_sola_vez",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_avisos_alterados_se_rechazan[firma]",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_avisos_alterados_se_rechazan[vencido]",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_avisos_alterados_se_rechazan[monto]",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_si_orders_cae_el_proveedor_reintenta_sin_duplicar",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_transferencia_la_confirma_solo_admin",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_transferencia_de_pedido_cancelado_se_anula",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_aviso_aprobado_de_pedido_cancelado_se_anula",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_base_antigua_se_migra",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_cancelacion_anula_los_pagos_pendientes",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_solo_orders_puede_anular",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_webpay_inicio_entrega_token_para_post",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_webpay_aprobado_marca_el_pedido_una_vez",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_webpay_respuesta_que_no_coincide_se_rechaza[cambio0]",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_webpay_respuesta_que_no_coincide_se_rechaza[cambio1]",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_webpay_respuesta_que_no_coincide_se_rechaza[cambio2]",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_webpay_anulado_por_el_cliente",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_webpay_sin_red_responde_503_y_no_deja_pago",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_retorno_solo_desde_el_gateway",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_lee_y_guarda_en_cache",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_refresca_al_vencer_el_ttl",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_vault_caido_usa_la_cache_durante_la_gracia",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_token_sin_permiso_no_obtiene_secretos",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_falta_clave",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_sin_token_no_arranca",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_verificador_acepta_dos_credenciales_durante_la_rotacion",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_verificador_rechaza[gateway-]",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_verificador_rechaza[-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_verificador_rechaza[orders-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_verificador_rechaza[gateway-corta]",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    }
+   ],
+   "aprobada": 146,
+   "fallida": 0,
+   "omitida": 0
+  },
+  {
+   "id": "REG03",
+   "version": "v3.1",
+   "huella": "(ver consolidado)",
+   "entorno": "E1",
+   "base": "SQLite (un archivo por servicio)",
+   "fecha": "2026-11-29",
+   "comando": "pytest pruebas -q",
+   "casos": [
+    {
+     "nombre": "test_F01_compra_con_pasarela_y_aviso_duplicado",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F02_pago_rechazado_permite_reintentar",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F03_cancelar_devuelve_stock",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F04_sin_stock",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F05_transferencia_confirmada_por_admin_y_despacho",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F06_registro_y_perfil",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F07_agregacion_graphql_desde_el_gateway",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F08_admin_crud_producto",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_F09_cotizacion_y_contacto_llegan_al_admin",
+     "modulo": "pruebas.integracion.test_flujos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N01_registro_compra_y_pago_aprobado[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N02_carrito_pide_sesion[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N03_cliente_cancela_y_no_ve_administracion[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N04_admin_gestiona_pedidos_y_productos[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N05_perfil_se_lee_y_guarda_en_el_backend[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N06_cerrar_sesion_revoca_la_cookie[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N07_login_incorrecto_no_abre_sesion[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_N08_mis_pedidos_refleja_el_backend[chromium]",
+     "modulo": "pruebas.integracion.test_navegador",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_BD01_la_url_de_la_base_esta_solo_en_vault",
+     "modulo": "pruebas.integracion.test_postgres",
+     "estado": "omitida"
+    },
+    {
+     "nombre": "test_BD02_cada_rol_solo_ve_su_esquema",
+     "modulo": "pruebas.integracion.test_postgres",
+     "estado": "omitida"
+    },
+    {
+     "nombre": "test_BD03_el_pedido_queda_en_postgres",
+     "modulo": "pruebas.integracion.test_postgres",
+     "estado": "omitida"
+    },
+    {
+     "nombre": "test_BD04_clave_de_la_base_rotada_en_vault_sin_reinicio",
+     "modulo": "pruebas.integracion.test_postgres",
+     "estado": "omitida"
+    },
+    {
+     "nombre": "test_V01_catalogo_anonimo",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V02_operacion_protegida_sin_sesion",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V03_admin_desde_rol_sin_permiso",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V04_pedido_ajeno",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[auth-8100]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[inventory-9101]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[orders-9102]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[clients-9103]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[payments-9104]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V05_acceso_directo_a_servicios_internos[graphql-9200]",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V06_cabeceras_de_identidad_del_navegador_se_descartan",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V07_pago_no_se_confirma_con_datos_del_frontend",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V08_limite_de_intentos_de_login",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V09_ruta_interna_no_publicada",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V10_cookie_httponly_y_sin_token_en_respuestas",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V11_logout_revoca_en_el_servidor",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_V12_logs_sin_secretos",
+     "modulo": "pruebas.integracion.test_seguridad",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S01_cada_servicio_lee_solo_su_ruta",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S02_un_servicio_no_puede_escribir_en_vault",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S03_las_credenciales_no_estan_en_el_entorno",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S04_health_informa_el_acceso_a_vault",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S05_rotacion_sin_reinicio_ni_cortes",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S06_rotacion_de_la_credencial_del_gateway",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S07_vault_caido_usa_cache_y_luego_responde_503",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S08_token_de_vault_invalido_responde_503_controlado",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_S09_servicio_caido_responde_503_controlado",
+     "modulo": "pruebas.integracion.test_vault",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_W01_pago_aprobado_en_webpay_marca_el_pedido_pagado",
+     "modulo": "pruebas.integracion.test_webpay",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_W02_rechazo_y_reintento",
+     "modulo": "pruebas.integracion.test_webpay",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_W03_anular_en_webpay_deja_el_pedido_pendiente",
+     "modulo": "pruebas.integracion.test_webpay",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_W04_retorno_repetido_no_reprocesa_y_token_desconocido_no_cambia_nada",
+     "modulo": "pruebas.integracion.test_webpay",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_login_introspect_logout",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_contrasena_incorrecta_y_solo_gateway",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_registro_valida_y_guarda_hash_con_sal",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_perfil_propio",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_lote_graphql_solo_devuelve_el_propio",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_listado_de_clientes_solo_admin",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_solicitudes_publicas_y_gestion_admin",
+     "modulo": "pruebas.unitarias.test_auth_clients",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[GET-products-anonimo-inventory]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-products-admin-inventory]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[PUT-products/choco-1-admin-inventory]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[DELETE-products/choco-1-admin-inventory]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-orders-sesion-orders]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-orders/1003/cancel-sesion-orders]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[PATCH-admin/orders/1003/estado-admin-orders]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[GET-clients/me-sesion-clients]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-payments/webhook-anonimo-payments]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-admin/payments/PAY-1/confirmar-admin-payments]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-graphql-sesion-graphql]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[POST-solicitudes-opcional-clients]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_politica_de_cada_ruta[GET-admin/solicitudes-admin-clients]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[GET-internal/products]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[POST-internal/reservations]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[POST-internal/orders/1/paid]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[GET-admin/orders/../internal]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[GET-orders/abc]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[DELETE-orders/1003]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_rutas_internas_o_no_publicadas_no_existen[GET-graphql]",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_ids_de_ruta_unicos",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_limitador",
+     "modulo": "pruebas.unitarias.test_gateway",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_agrega_tres_subsistemas_con_una_llamada_por_tipo",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_error_parcial_si_un_servicio_cae",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_consulta_admin_requiere_rol",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_limites",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_tamano_maximo",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_solo_el_gateway_puede_llamar",
+     "modulo": "pruebas.unitarias.test_graphql",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_sin_credencial_de_servicio_403",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_catalogo_paginado_y_filtrado",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_crear_editar_y_baja_logica",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_usuario_sin_rol_admin_no_crea",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_validaciones[cambio0-precio]",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_validaciones[cambio1-nombre]",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_validaciones[cambio2-stock]",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_validaciones[cambio3-alergenos]",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_archivo_que_no_es_imagen",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_reserva_descuenta_es_idempotente_y_se_libera",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_sin_stock_409_y_no_descuenta",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_solo_orders_reserva",
+     "modulo": "pruebas.unitarias.test_inventory",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_total_lo_calcula_el_servidor",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_envio_delivery",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_inventory_caido_compensa_y_503",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_sin_stock_409",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_pedido_ajeno_404",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_cancelar_propio_conserva_historial_y_libera",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_cliente_no_cancela_pagado",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_transiciones_admin",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_solo_payments_marca_pagado_e_idempotente",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_identidad_falsa_desde_llamador_no_confiable",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_reintento_con_la_misma_clave_no_duplica",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_clave_de_otro_usuario_no_devuelve_su_pedido",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_reintento_tras_fallo_de_inventory_crea_el_pedido",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_clave_invalida_422",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_cancelar_avisa_a_payments",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_cancelar_funciona_aunque_payments_no_responda",
+     "modulo": "pruebas.unitarias.test_orders",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_inicio_usa_monto_del_pedido_y_es_idempotente",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_pedido_ajeno_404",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_aviso_valido_marca_pagado_una_sola_vez",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_avisos_alterados_se_rechazan[firma]",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_avisos_alterados_se_rechazan[vencido]",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_avisos_alterados_se_rechazan[monto]",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_si_orders_cae_el_proveedor_reintenta_sin_duplicar",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_transferencia_la_confirma_solo_admin",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_transferencia_de_pedido_cancelado_se_anula",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_aviso_aprobado_de_pedido_cancelado_se_anula",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_base_antigua_se_migra",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_cancelacion_anula_los_pagos_pendientes",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_solo_orders_puede_anular",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_webpay_inicio_entrega_token_para_post",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_webpay_aprobado_marca_el_pedido_una_vez",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_webpay_respuesta_que_no_coincide_se_rechaza[cambio0]",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_webpay_respuesta_que_no_coincide_se_rechaza[cambio1]",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_webpay_respuesta_que_no_coincide_se_rechaza[cambio2]",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_webpay_anulado_por_el_cliente",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_webpay_sin_red_responde_503_y_no_deja_pago",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_retorno_solo_desde_el_gateway",
+     "modulo": "pruebas.unitarias.test_payments",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_lee_y_guarda_en_cache",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_refresca_al_vencer_el_ttl",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_vault_caido_usa_la_cache_durante_la_gracia",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_token_sin_permiso_no_obtiene_secretos",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_falta_clave",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_sin_token_no_arranca",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_verificador_acepta_dos_credenciales_durante_la_rotacion",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_verificador_rechaza[gateway-]",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_verificador_rechaza[-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_verificador_rechaza[orders-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    },
+    {
+     "nombre": "test_verificador_rechaza[gateway-corta]",
+     "modulo": "pruebas.unitarias.test_secretos",
+     "estado": "aprobada"
+    }
+   ],
+   "aprobada": 142,
+   "fallida": 0,
+   "omitida": 4
+  }
+ ],
+ "huellas": {
+  "v3.0": "9e9507866b3e",
+  "v3.1": "db70b3534cd3"
+ },
+ "consolidado_base": {
+  "P01": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN01",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN01",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN01",
+    "RUN02"
+   ]
+  },
+  "P02": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN01",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN01",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN01",
+    "RUN02"
+   ]
+  },
+  "P03": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN01",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN01",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN01",
+    "RUN02"
+   ]
+  },
+  "P04": {
+   "estado": "fallida",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN01",
+     "escritorio",
+     "fallida"
+    ],
+    [
+     "RUN01",
+     "movil",
+     "fallida"
+    ],
+    [
+     "RUN02",
+     "escritorio",
+     "fallida"
+    ],
+    [
+     "RUN02",
+     "movil",
+     "fallida"
+    ]
+   ],
+   "runs": [
+    "RUN01",
+    "RUN02"
+   ]
+  },
+  "P05": {
+   "estado": "fallida",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN01",
+     "escritorio",
+     "fallida"
+    ],
+    [
+     "RUN01",
+     "movil",
+     "fallida"
+    ],
+    [
+     "RUN02",
+     "escritorio",
+     "fallida"
+    ],
+    [
+     "RUN02",
+     "movil",
+     "fallida"
+    ]
+   ],
+   "runs": [
+    "RUN01",
+    "RUN02"
+   ]
+  },
+  "P06": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN01",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN01",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN01",
+    "RUN02"
+   ]
+  },
+  "P07": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN01",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN01",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN01",
+    "RUN02"
+   ]
+  },
+  "P08": {
+   "estado": "fallida",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN01",
+     "escritorio",
+     "fallida"
+    ],
+    [
+     "RUN01",
+     "movil",
+     "fallida"
+    ],
+    [
+     "RUN02",
+     "escritorio",
+     "fallida"
+    ],
+    [
+     "RUN02",
+     "movil",
+     "fallida"
+    ]
+   ],
+   "runs": [
+    "RUN01",
+    "RUN02"
+   ]
+  },
+  "P09": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN01",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN01",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN01",
+    "RUN02"
+   ]
+  },
+  "P10": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN01",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN01",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN01",
+    "RUN02"
+   ]
+  },
+  "P11": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN01",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN01",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN01",
+    "RUN02"
+   ]
+  },
+  "P12": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN01",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN01",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN01",
+    "RUN02"
+   ]
+  },
+  "P13": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN01",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN01",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN01",
+    "RUN02"
+   ]
+  },
+  "P14": {
+   "estado": "fallida",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN01",
+     "escritorio",
+     "fallida"
+    ],
+    [
+     "RUN01",
+     "movil",
+     "fallida"
+    ],
+    [
+     "RUN02",
+     "escritorio",
+     "fallida"
+    ],
+    [
+     "RUN02",
+     "movil",
+     "fallida"
+    ]
+   ],
+   "runs": [
+    "RUN01",
+    "RUN02"
+   ]
+  },
+  "P15": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN01",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN01",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN01",
+    "RUN02"
+   ]
+  },
+  "P16": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN01",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN01",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN01",
+    "RUN02"
+   ]
+  },
+  "P17": {
+   "estado": "fallida",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN01",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN01",
+     "movil",
+     "fallida"
+    ],
+    [
+     "RUN02",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN02",
+     "movil",
+     "fallida"
+    ]
+   ],
+   "runs": [
+    "RUN01",
+    "RUN02"
+   ]
+  },
+  "P18": {
+   "estado": "no ejecutada",
+   "intermitente": false,
+   "detalle": [],
+   "runs": []
+  },
+  "P19": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN03",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN03",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN03"
+   ]
+  },
+  "P20": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN03",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN03",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN03"
+   ]
+  },
+  "P21": {
+   "estado": "bloqueada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN03",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN03",
+     "movil",
+     "bloqueada"
+    ]
+   ],
+   "runs": [
+    "RUN03"
+   ]
+  },
+  "P22": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN03",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN03",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN03"
+   ]
+  }
+ },
+ "consolidado_final": {
+  "P01": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P02": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P03": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P04": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P05": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P06": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P07": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P08": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P09": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P10": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P11": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P12": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P13": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P14": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P15": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P16": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P17": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P18": {
+   "estado": "no ejecutada",
+   "intermitente": false,
+   "detalle": [],
+   "runs": []
+  },
+  "P19": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P20": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P21": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  },
+  "P22": {
+   "estado": "aprobada",
+   "intermitente": false,
+   "detalle": [
+    [
+     "RUN04",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN04",
+     "movil",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "escritorio",
+     "aprobada"
+    ],
+    [
+     "RUN05",
+     "movil",
+     "aprobada"
+    ]
+   ],
+   "runs": [
+    "RUN04",
+    "RUN05"
+   ]
+  }
+ },
+ "requisitos": [
+  {
+   "id": "R01",
+   "texto": "Ver el catálogo y filtrarlo sin iniciar sesión",
+   "flujos": "F01",
+   "pantalla": "P01 Catálogo",
+   "rol": "Visitante",
+   "servicios": "S01, S03 → inventory",
+   "criterios": "CA05, CA17",
+   "pruebas": "P05, P17",
+   "regresion": "test_V01_catalogo_anonimo",
+   "estados": {
+    "P05": "aprobada",
+    "P17": "aprobada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "Demostrado en el entorno evaluado",
+   "pendientes": []
+  },
+  {
+   "id": "R02",
+   "texto": "Ver el detalle de un producto",
+   "flujos": "F02",
+   "pantalla": "P02 Producto",
+   "rol": "Visitante",
+   "servicios": "S02 → inventory",
+   "criterios": "CA17, CA19",
+   "pruebas": "P17, P22",
+   "regresion": "test_N08_mis_pedidos_refleja_el_backend",
+   "estados": {
+    "P17": "aprobada",
+    "P22": "aprobada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "Demostrado en el entorno evaluado",
+   "pendientes": []
+  },
+  {
+   "id": "R03",
+   "texto": "Armar un carrito y confirmar un pedido",
+   "flujos": "F04",
+   "pantalla": "P03 Carrito",
+   "rol": "Cliente",
+   "servicios": "S14, S07 → clients, orders, inventory",
+   "criterios": "CA01, CA02, CA04, CA06, CA17",
+   "pruebas": "P01, P02, P04, P06, P17",
+   "regresion": "test_F04_sin_stock, test_N08_mis_pedidos_refleja_el_backend",
+   "estados": {
+    "P01": "aprobada",
+    "P02": "aprobada",
+    "P04": "aprobada",
+    "P06": "aprobada",
+    "P17": "aprobada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "Demostrado en el entorno evaluado",
+   "pendientes": []
+  },
+  {
+   "id": "R04",
+   "texto": "Pagar con tarjeta (Webpay o sandbox) o transferencia",
+   "flujos": "F05, F06, F16",
+   "pantalla": "P03, SandboxPay/Webpay, P04",
+   "rol": "Cliente; proveedor",
+   "servicios": "S16, S17, S23, S24 → payments, orders; pasarela",
+   "criterios": "CA01, CA03, CA18",
+   "pruebas": "P01, P03, P18",
+   "regresion": "test_F01_compra_con_pasarela_y_aviso_duplicado, test_F02_pago_rechazado_permite_reintentar, test_V07_pago_no_se_confirma_con_datos_del_frontend, test_W01, test_W02, test_W03, test_W04",
+   "estados": {
+    "P01": "aprobada",
+    "P03": "aprobada",
+    "P18": "no ejecutada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "Parcialmente demostrado",
+   "pendientes": [
+    "P18"
+   ]
+  },
+  {
+   "id": "R05",
+   "texto": "Crear una cuenta, iniciar y cerrar sesión",
+   "flujos": "F03",
+   "pantalla": "P04 Cuenta",
+   "rol": "Visitante / Cliente",
+   "servicios": "A01–A04 → Auth Service",
+   "criterios": "CA14",
+   "pruebas": "P14",
+   "regresion": "test_N06_cerrar_sesion_revoca_la_cookie, test_N07_login_incorrecto_no_abre_sesion, test_V11_logout_revoca_en_el_servidor",
+   "estados": {
+    "P14": "aprobada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "Demostrado en el entorno evaluado",
+   "pendientes": []
+  },
+  {
+   "id": "R06",
+   "texto": "Ver y editar los datos personales",
+   "flujos": "F09",
+   "pantalla": "P04 Mis datos",
+   "rol": "Cliente",
+   "servicios": "S13, S14 → clients",
+   "criterios": "CA12, CA13, CA14, CA16, CA17",
+   "pruebas": "P12, P13, P14, P16, P17",
+   "regresion": "test_N05_perfil_se_lee_y_guarda_en_el_backend",
+   "estados": {
+    "P12": "aprobada",
+    "P13": "aprobada",
+    "P14": "aprobada",
+    "P16": "aprobada",
+    "P17": "aprobada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "Demostrado en el entorno evaluado",
+   "pendientes": []
+  },
+  {
+   "id": "R07",
+   "texto": "Ver los pedidos propios y cancelar los pendientes",
+   "flujos": "F07, F08",
+   "pantalla": "P04 Mis pedidos",
+   "rol": "Cliente",
+   "servicios": "S19 → GraphQL → orders, payments, inventory, clients; S10 → orders",
+   "criterios": "CA07, CA08, CA09, CA10, CA11, CA17",
+   "pruebas": "P07, P08, P09, P10, P11, P17",
+   "regresion": "test_F03_cancelar_devuelve_stock, test_V04_pedido_ajeno",
+   "estados": {
+    "P07": "aprobada",
+    "P08": "aprobada",
+    "P09": "aprobada",
+    "P10": "aprobada",
+    "P11": "aprobada",
+    "P17": "aprobada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "Demostrado en el entorno evaluado",
+   "pendientes": []
+  },
+  {
+   "id": "R08",
+   "texto": "Solicitar una cotización",
+   "flujos": "F10",
+   "pantalla": "P05 Pedidos Especiales",
+   "rol": "Visitante / Cliente",
+   "servicios": "S20 → clients",
+   "criterios": "CA20",
+   "pruebas": "P19",
+   "regresion": "test_F09_cotizacion_y_contacto_llegan_al_admin",
+   "estados": {
+    "P19": "aprobada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "Demostrado en el entorno evaluado",
+   "pendientes": []
+  },
+  {
+   "id": "R09",
+   "texto": "Enviar un mensaje de contacto",
+   "flujos": "F11",
+   "pantalla": "P06 Sobre Nosotros",
+   "rol": "Visitante / Cliente",
+   "servicios": "S20 → clients",
+   "criterios": "CA20",
+   "pruebas": "P19",
+   "regresion": "test_F09_cotizacion_y_contacto_llegan_al_admin",
+   "estados": {
+    "P19": "aprobada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "Demostrado en el entorno evaluado",
+   "pendientes": []
+  },
+  {
+   "id": "R10",
+   "texto": "Administrar productos con imágenes",
+   "flujos": "F12",
+   "pantalla": "P04 (admin)",
+   "rol": "Administrador",
+   "servicios": "S04–S06 → inventory",
+   "criterios": "CA21",
+   "pruebas": "P21",
+   "regresion": "test_F08_admin_crud_producto, test_N04_admin_gestiona_pedidos_y_productos",
+   "estados": {
+    "P21": "aprobada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "Demostrado en el entorno evaluado",
+   "pendientes": []
+  },
+  {
+   "id": "R11",
+   "texto": "Gestionar pedidos y confirmar transferencias",
+   "flujos": "F13, F14",
+   "pantalla": "P04 (admin)",
+   "rol": "Administrador",
+   "servicios": "S11, S12, S18, S19 → orders, payments, GraphQL",
+   "criterios": "CA15, CA22",
+   "pruebas": "P15, P20",
+   "regresion": "test_F05_transferencia_confirmada_por_admin_y_despacho, test_N04_admin_gestiona_pedidos_y_productos, test_V03_admin_desde_rol_sin_permiso",
+   "estados": {
+    "P15": "aprobada",
+    "P20": "aprobada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "Demostrado en el entorno evaluado",
+   "pendientes": []
+  },
+  {
+   "id": "R12",
+   "texto": "Revisar solicitudes de clientes",
+   "flujos": "F15",
+   "pantalla": "P04 (admin)",
+   "rol": "Administrador",
+   "servicios": "S21, S22 → clients",
+   "criterios": "CA20",
+   "pruebas": "P19",
+   "regresion": "test_F09_cotizacion_y_contacto_llegan_al_admin",
+   "estados": {
+    "P19": "aprobada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "Demostrado en el entorno evaluado",
+   "pendientes": []
+  }
+ ],
+ "requisitos_base": [
+  {
+   "id": "R01",
+   "texto": "Ver el catálogo y filtrarlo sin iniciar sesión",
+   "flujos": "F01",
+   "pantalla": "P01 Catálogo",
+   "rol": "Visitante",
+   "servicios": "S01, S03 → inventory",
+   "criterios": "CA05, CA17",
+   "pruebas": "P05, P17",
+   "regresion": "test_V01_catalogo_anonimo",
+   "estados": {
+    "P05": "fallida",
+    "P17": "fallida"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "No demostrado",
+   "pendientes": [
+    "P05",
+    "P17"
+   ]
+  },
+  {
+   "id": "R02",
+   "texto": "Ver el detalle de un producto",
+   "flujos": "F02",
+   "pantalla": "P02 Producto",
+   "rol": "Visitante",
+   "servicios": "S02 → inventory",
+   "criterios": "CA17, CA19",
+   "pruebas": "P17, P22",
+   "regresion": "test_N08_mis_pedidos_refleja_el_backend",
+   "estados": {
+    "P17": "fallida",
+    "P22": "aprobada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "No demostrado",
+   "pendientes": [
+    "P17"
+   ]
+  },
+  {
+   "id": "R03",
+   "texto": "Armar un carrito y confirmar un pedido",
+   "flujos": "F04",
+   "pantalla": "P03 Carrito",
+   "rol": "Cliente",
+   "servicios": "S14, S07 → clients, orders, inventory",
+   "criterios": "CA01, CA02, CA04, CA06, CA17",
+   "pruebas": "P01, P02, P04, P06, P17",
+   "regresion": "test_F04_sin_stock, test_N08_mis_pedidos_refleja_el_backend",
+   "estados": {
+    "P01": "aprobada",
+    "P02": "aprobada",
+    "P04": "fallida",
+    "P06": "aprobada",
+    "P17": "fallida"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "No demostrado",
+   "pendientes": [
+    "P04",
+    "P17"
+   ]
+  },
+  {
+   "id": "R04",
+   "texto": "Pagar con tarjeta (Webpay o sandbox) o transferencia",
+   "flujos": "F05, F06, F16",
+   "pantalla": "P03, SandboxPay/Webpay, P04",
+   "rol": "Cliente; proveedor",
+   "servicios": "S16, S17, S23, S24 → payments, orders; pasarela",
+   "criterios": "CA01, CA03, CA18",
+   "pruebas": "P01, P03, P18",
+   "regresion": "test_F01_compra_con_pasarela_y_aviso_duplicado, test_F02_pago_rechazado_permite_reintentar, test_V07_pago_no_se_confirma_con_datos_del_frontend, test_W01, test_W02, test_W03, test_W04",
+   "estados": {
+    "P01": "aprobada",
+    "P03": "aprobada",
+    "P18": "no ejecutada"
+   },
+   "regresion_ok": false,
+   "regresion_mal": [
+    "test_W01",
+    "test_W02",
+    "test_W03",
+    "test_W04"
+   ],
+   "resultado": "Parcialmente demostrado",
+   "pendientes": [
+    "P18"
+   ]
+  },
+  {
+   "id": "R05",
+   "texto": "Crear una cuenta, iniciar y cerrar sesión",
+   "flujos": "F03",
+   "pantalla": "P04 Cuenta",
+   "rol": "Visitante / Cliente",
+   "servicios": "A01–A04 → Auth Service",
+   "criterios": "CA14",
+   "pruebas": "P14",
+   "regresion": "test_N06_cerrar_sesion_revoca_la_cookie, test_N07_login_incorrecto_no_abre_sesion, test_V11_logout_revoca_en_el_servidor",
+   "estados": {
+    "P14": "fallida"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "No demostrado",
+   "pendientes": [
+    "P14"
+   ]
+  },
+  {
+   "id": "R06",
+   "texto": "Ver y editar los datos personales",
+   "flujos": "F09",
+   "pantalla": "P04 Mis datos",
+   "rol": "Cliente",
+   "servicios": "S13, S14 → clients",
+   "criterios": "CA12, CA13, CA14, CA16, CA17",
+   "pruebas": "P12, P13, P14, P16, P17",
+   "regresion": "test_N05_perfil_se_lee_y_guarda_en_el_backend",
+   "estados": {
+    "P12": "aprobada",
+    "P13": "aprobada",
+    "P14": "fallida",
+    "P16": "aprobada",
+    "P17": "fallida"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "No demostrado",
+   "pendientes": [
+    "P14",
+    "P17"
+   ]
+  },
+  {
+   "id": "R07",
+   "texto": "Ver los pedidos propios y cancelar los pendientes",
+   "flujos": "F07, F08",
+   "pantalla": "P04 Mis pedidos",
+   "rol": "Cliente",
+   "servicios": "S19 → GraphQL → orders, payments, inventory, clients; S10 → orders",
+   "criterios": "CA07, CA08, CA09, CA10, CA11, CA17",
+   "pruebas": "P07, P08, P09, P10, P11, P17",
+   "regresion": "test_F03_cancelar_devuelve_stock, test_V04_pedido_ajeno",
+   "estados": {
+    "P07": "aprobada",
+    "P08": "fallida",
+    "P09": "aprobada",
+    "P10": "aprobada",
+    "P11": "aprobada",
+    "P17": "fallida"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "No demostrado",
+   "pendientes": [
+    "P08",
+    "P17"
+   ]
+  },
+  {
+   "id": "R08",
+   "texto": "Solicitar una cotización",
+   "flujos": "F10",
+   "pantalla": "P05 Pedidos Especiales",
+   "rol": "Visitante / Cliente",
+   "servicios": "S20 → clients",
+   "criterios": "CA20",
+   "pruebas": "P19",
+   "regresion": "test_F09_cotizacion_y_contacto_llegan_al_admin",
+   "estados": {
+    "P19": "aprobada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "Demostrado en el entorno evaluado",
+   "pendientes": []
+  },
+  {
+   "id": "R09",
+   "texto": "Enviar un mensaje de contacto",
+   "flujos": "F11",
+   "pantalla": "P06 Sobre Nosotros",
+   "rol": "Visitante / Cliente",
+   "servicios": "S20 → clients",
+   "criterios": "CA20",
+   "pruebas": "P19",
+   "regresion": "test_F09_cotizacion_y_contacto_llegan_al_admin",
+   "estados": {
+    "P19": "aprobada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "Demostrado en el entorno evaluado",
+   "pendientes": []
+  },
+  {
+   "id": "R10",
+   "texto": "Administrar productos con imágenes",
+   "flujos": "F12",
+   "pantalla": "P04 (admin)",
+   "rol": "Administrador",
+   "servicios": "S04–S06 → inventory",
+   "criterios": "CA21",
+   "pruebas": "P21",
+   "regresion": "test_F08_admin_crud_producto, test_N04_admin_gestiona_pedidos_y_productos",
+   "estados": {
+    "P21": "bloqueada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "No demostrado",
+   "pendientes": [
+    "P21"
+   ]
+  },
+  {
+   "id": "R11",
+   "texto": "Gestionar pedidos y confirmar transferencias",
+   "flujos": "F13, F14",
+   "pantalla": "P04 (admin)",
+   "rol": "Administrador",
+   "servicios": "S11, S12, S18, S19 → orders, payments, GraphQL",
+   "criterios": "CA15, CA22",
+   "pruebas": "P15, P20",
+   "regresion": "test_F05_transferencia_confirmada_por_admin_y_despacho, test_N04_admin_gestiona_pedidos_y_productos, test_V03_admin_desde_rol_sin_permiso",
+   "estados": {
+    "P15": "aprobada",
+    "P20": "aprobada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "Demostrado en el entorno evaluado",
+   "pendientes": []
+  },
+  {
+   "id": "R12",
+   "texto": "Revisar solicitudes de clientes",
+   "flujos": "F15",
+   "pantalla": "P04 (admin)",
+   "rol": "Administrador",
+   "servicios": "S21, S22 → clients",
+   "criterios": "CA20",
+   "pruebas": "P19",
+   "regresion": "test_F09_cotizacion_y_contacto_llegan_al_admin",
+   "estados": {
+    "P19": "aprobada"
+   },
+   "regresion_ok": true,
+   "regresion_mal": [],
+   "resultado": "Demostrado en el entorno evaluado",
+   "pendientes": []
+  }
+ ],
+ "indicadores": {
+  "v3.0": {
+   "planificadas": 22,
+   "aprobadas": 15,
+   "fallidas": 5,
+   "bloqueadas": 1,
+   "no_ejecutadas": 1,
+   "intermitentes": 0,
+   "requisitos": 12,
+   "requisitos_con_diseno": 12,
+   "requisitos_demostrados": 4,
+   "parciales": 1,
+   "cobertura_diseno": 100.0,
+   "ejecucion_plan": 90.9,
+   "aprobacion_observada": 75.0,
+   "logro_demostrado": 33.3
+  },
+  "v3.1": {
+   "planificadas": 22,
+   "aprobadas": 21,
+   "fallidas": 0,
+   "bloqueadas": 0,
+   "no_ejecutadas": 1,
+   "intermitentes": 0,
+   "requisitos": 12,
+   "requisitos_con_diseno": 12,
+   "requisitos_demostrados": 11,
+   "parciales": 1,
+   "cobertura_diseno": 100.0,
+   "ejecucion_plan": 95.5,
+   "aprobacion_observada": 100.0,
+   "logro_demostrado": 91.7
+  }
+ },
+ "evidencias_por_prueba": {
+  "P01": [
+   "RUN04-E001",
+   "RUN04-E002",
+   "RUN04-E003",
+   "RUN04-E004",
+   "RUN04-E005",
+   "RUN04-E006",
+   "RUN04-E007",
+   "RUN04-E008",
+   "RUN04-E121",
+   "RUN04-E122",
+   "RUN04-E123",
+   "RUN04-E124",
+   "RUN04-E125",
+   "RUN04-E126",
+   "RUN04-E127",
+   "RUN04-E128",
+   "RUN05-E001",
+   "RUN05-E002",
+   "RUN05-E003",
+   "RUN05-E004",
+   "RUN05-E005",
+   "RUN05-E006",
+   "RUN05-E007",
+   "RUN05-E008",
+   "RUN05-E121",
+   "RUN05-E122",
+   "RUN05-E123",
+   "RUN05-E124",
+   "RUN05-E125",
+   "RUN05-E126",
+   "RUN05-E127",
+   "RUN05-E128"
+  ],
+  "P02": [
+   "RUN04-E009",
+   "RUN04-E010",
+   "RUN04-E011",
+   "RUN04-E012",
+   "RUN04-E013",
+   "RUN04-E129",
+   "RUN04-E130",
+   "RUN04-E131",
+   "RUN04-E132",
+   "RUN04-E133",
+   "RUN05-E009",
+   "RUN05-E010",
+   "RUN05-E011",
+   "RUN05-E012",
+   "RUN05-E013",
+   "RUN05-E129",
+   "RUN05-E130",
+   "RUN05-E131",
+   "RUN05-E132",
+   "RUN05-E133"
+  ],
+  "P03": [
+   "RUN04-E014",
+   "RUN04-E015",
+   "RUN04-E016",
+   "RUN04-E017",
+   "RUN04-E018",
+   "RUN04-E019",
+   "RUN04-E020",
+   "RUN04-E021",
+   "RUN04-E134",
+   "RUN04-E135",
+   "RUN04-E136",
+   "RUN04-E137",
+   "RUN04-E138",
+   "RUN04-E139",
+   "RUN04-E140",
+   "RUN04-E141",
+   "RUN05-E014",
+   "RUN05-E015",
+   "RUN05-E016",
+   "RUN05-E017",
+   "RUN05-E018",
+   "RUN05-E019",
+   "RUN05-E020",
+   "RUN05-E021",
+   "RUN05-E134",
+   "RUN05-E135",
+   "RUN05-E136",
+   "RUN05-E137",
+   "RUN05-E138",
+   "RUN05-E139",
+   "RUN05-E140",
+   "RUN05-E141"
+  ],
+  "P04": [
+   "RUN04-E022",
+   "RUN04-E023",
+   "RUN04-E024",
+   "RUN04-E025",
+   "RUN04-E026",
+   "RUN04-E027",
+   "RUN04-E142",
+   "RUN04-E143",
+   "RUN04-E144",
+   "RUN04-E145",
+   "RUN04-E146",
+   "RUN04-E147",
+   "RUN05-E022",
+   "RUN05-E023",
+   "RUN05-E024",
+   "RUN05-E025",
+   "RUN05-E026",
+   "RUN05-E027",
+   "RUN05-E142",
+   "RUN05-E143",
+   "RUN05-E144",
+   "RUN05-E145",
+   "RUN05-E146",
+   "RUN05-E147"
+  ],
+  "P05": [
+   "RUN04-E028",
+   "RUN04-E029",
+   "RUN04-E030",
+   "RUN04-E031",
+   "RUN04-E032",
+   "RUN04-E148",
+   "RUN04-E149",
+   "RUN04-E150",
+   "RUN04-E151",
+   "RUN04-E152",
+   "RUN05-E028",
+   "RUN05-E029",
+   "RUN05-E030",
+   "RUN05-E031",
+   "RUN05-E032",
+   "RUN05-E148",
+   "RUN05-E149",
+   "RUN05-E150",
+   "RUN05-E151",
+   "RUN05-E152"
+  ],
+  "P06": [
+   "RUN04-E033",
+   "RUN04-E034",
+   "RUN04-E035",
+   "RUN04-E036",
+   "RUN04-E037",
+   "RUN04-E038",
+   "RUN04-E153",
+   "RUN04-E154",
+   "RUN04-E155",
+   "RUN04-E156",
+   "RUN04-E157",
+   "RUN04-E158",
+   "RUN05-E033",
+   "RUN05-E034",
+   "RUN05-E035",
+   "RUN05-E036",
+   "RUN05-E037",
+   "RUN05-E038",
+   "RUN05-E153",
+   "RUN05-E154",
+   "RUN05-E155",
+   "RUN05-E156",
+   "RUN05-E157",
+   "RUN05-E158"
+  ],
+  "P07": [
+   "RUN04-E039",
+   "RUN04-E040",
+   "RUN04-E041",
+   "RUN04-E042",
+   "RUN04-E043",
+   "RUN04-E159",
+   "RUN04-E160",
+   "RUN04-E161",
+   "RUN04-E162",
+   "RUN04-E163",
+   "RUN05-E039",
+   "RUN05-E040",
+   "RUN05-E041",
+   "RUN05-E042",
+   "RUN05-E043",
+   "RUN05-E159",
+   "RUN05-E160",
+   "RUN05-E161",
+   "RUN05-E162",
+   "RUN05-E163"
+  ],
+  "P08": [
+   "RUN04-E044",
+   "RUN04-E045",
+   "RUN04-E046",
+   "RUN04-E047",
+   "RUN04-E048",
+   "RUN04-E049",
+   "RUN04-E164",
+   "RUN04-E165",
+   "RUN04-E166",
+   "RUN04-E167",
+   "RUN04-E168",
+   "RUN04-E169",
+   "RUN05-E044",
+   "RUN05-E045",
+   "RUN05-E046",
+   "RUN05-E047",
+   "RUN05-E048",
+   "RUN05-E049",
+   "RUN05-E164",
+   "RUN05-E165",
+   "RUN05-E166",
+   "RUN05-E167",
+   "RUN05-E168",
+   "RUN05-E169"
+  ],
+  "P09": [
+   "RUN04-E050",
+   "RUN04-E051",
+   "RUN04-E052",
+   "RUN04-E053",
+   "RUN04-E054",
+   "RUN04-E170",
+   "RUN04-E171",
+   "RUN04-E172",
+   "RUN04-E173",
+   "RUN04-E174",
+   "RUN05-E050",
+   "RUN05-E051",
+   "RUN05-E052",
+   "RUN05-E053",
+   "RUN05-E054",
+   "RUN05-E170",
+   "RUN05-E171",
+   "RUN05-E172",
+   "RUN05-E173",
+   "RUN05-E174"
+  ],
+  "P10": [
+   "RUN04-E055",
+   "RUN04-E056",
+   "RUN04-E057",
+   "RUN04-E058",
+   "RUN04-E059",
+   "RUN04-E175",
+   "RUN04-E176",
+   "RUN04-E177",
+   "RUN04-E178",
+   "RUN04-E179",
+   "RUN05-E055",
+   "RUN05-E056",
+   "RUN05-E057",
+   "RUN05-E058",
+   "RUN05-E059",
+   "RUN05-E175",
+   "RUN05-E176",
+   "RUN05-E177",
+   "RUN05-E178",
+   "RUN05-E179"
+  ],
+  "P11": [
+   "RUN04-E060",
+   "RUN04-E061",
+   "RUN04-E062",
+   "RUN04-E180",
+   "RUN04-E181",
+   "RUN04-E182",
+   "RUN05-E060",
+   "RUN05-E061",
+   "RUN05-E062",
+   "RUN05-E180",
+   "RUN05-E181",
+   "RUN05-E182"
+  ],
+  "P12": [
+   "RUN04-E063",
+   "RUN04-E064",
+   "RUN04-E065",
+   "RUN04-E066",
+   "RUN04-E067",
+   "RUN04-E068",
+   "RUN04-E183",
+   "RUN04-E184",
+   "RUN04-E185",
+   "RUN04-E186",
+   "RUN04-E187",
+   "RUN04-E188",
+   "RUN05-E063",
+   "RUN05-E064",
+   "RUN05-E065",
+   "RUN05-E066",
+   "RUN05-E067",
+   "RUN05-E068",
+   "RUN05-E183",
+   "RUN05-E184",
+   "RUN05-E185",
+   "RUN05-E186",
+   "RUN05-E187",
+   "RUN05-E188"
+  ],
+  "P13": [
+   "RUN04-E069",
+   "RUN04-E070",
+   "RUN04-E071",
+   "RUN04-E072",
+   "RUN04-E073",
+   "RUN04-E189",
+   "RUN04-E190",
+   "RUN04-E191",
+   "RUN04-E192",
+   "RUN04-E193",
+   "RUN05-E069",
+   "RUN05-E070",
+   "RUN05-E071",
+   "RUN05-E072",
+   "RUN05-E073",
+   "RUN05-E189",
+   "RUN05-E190",
+   "RUN05-E191",
+   "RUN05-E192",
+   "RUN05-E193"
+  ],
+  "P14": [
+   "RUN04-E074",
+   "RUN04-E075",
+   "RUN04-E076",
+   "RUN04-E077",
+   "RUN04-E078",
+   "RUN04-E079",
+   "RUN04-E194",
+   "RUN04-E195",
+   "RUN04-E196",
+   "RUN04-E197",
+   "RUN04-E198",
+   "RUN04-E199",
+   "RUN05-E074",
+   "RUN05-E075",
+   "RUN05-E076",
+   "RUN05-E077",
+   "RUN05-E078",
+   "RUN05-E079",
+   "RUN05-E194",
+   "RUN05-E195",
+   "RUN05-E196",
+   "RUN05-E197",
+   "RUN05-E198",
+   "RUN05-E199"
+  ],
+  "P15": [
+   "RUN04-E080",
+   "RUN04-E081",
+   "RUN04-E082",
+   "RUN04-E083",
+   "RUN04-E084",
+   "RUN04-E200",
+   "RUN04-E201",
+   "RUN04-E202",
+   "RUN04-E203",
+   "RUN04-E204",
+   "RUN05-E080",
+   "RUN05-E081",
+   "RUN05-E082",
+   "RUN05-E083",
+   "RUN05-E084",
+   "RUN05-E200",
+   "RUN05-E201",
+   "RUN05-E202",
+   "RUN05-E203",
+   "RUN05-E204"
+  ],
+  "P16": [
+   "RUN04-E085",
+   "RUN04-E086",
+   "RUN04-E087",
+   "RUN04-E088",
+   "RUN04-E089",
+   "RUN04-E090",
+   "RUN04-E205",
+   "RUN04-E206",
+   "RUN04-E207",
+   "RUN04-E208",
+   "RUN04-E209",
+   "RUN04-E210",
+   "RUN05-E085",
+   "RUN05-E086",
+   "RUN05-E087",
+   "RUN05-E088",
+   "RUN05-E089",
+   "RUN05-E090",
+   "RUN05-E205",
+   "RUN05-E206",
+   "RUN05-E207",
+   "RUN05-E208",
+   "RUN05-E209",
+   "RUN05-E210"
+  ],
+  "P17": [
+   "RUN04-E091",
+   "RUN04-E092",
+   "RUN04-E093",
+   "RUN04-E094",
+   "RUN04-E095",
+   "RUN04-E096",
+   "RUN04-E097",
+   "RUN04-E098",
+   "RUN04-E211",
+   "RUN04-E212",
+   "RUN04-E213",
+   "RUN04-E214",
+   "RUN04-E215",
+   "RUN04-E216",
+   "RUN04-E217",
+   "RUN04-E218",
+   "RUN05-E091",
+   "RUN05-E092",
+   "RUN05-E093",
+   "RUN05-E094",
+   "RUN05-E095",
+   "RUN05-E096",
+   "RUN05-E097",
+   "RUN05-E098",
+   "RUN05-E211",
+   "RUN05-E212",
+   "RUN05-E213",
+   "RUN05-E214",
+   "RUN05-E215",
+   "RUN05-E216",
+   "RUN05-E217",
+   "RUN05-E218"
+  ],
+  "P19": [
+   "RUN04-E099",
+   "RUN04-E100",
+   "RUN04-E101",
+   "RUN04-E102",
+   "RUN04-E103",
+   "RUN04-E104",
+   "RUN04-E105",
+   "RUN04-E219",
+   "RUN04-E220",
+   "RUN04-E221",
+   "RUN04-E222",
+   "RUN04-E223",
+   "RUN04-E224",
+   "RUN04-E225",
+   "RUN05-E099",
+   "RUN05-E100",
+   "RUN05-E101",
+   "RUN05-E102",
+   "RUN05-E103",
+   "RUN05-E104",
+   "RUN05-E105",
+   "RUN05-E219",
+   "RUN05-E220",
+   "RUN05-E221",
+   "RUN05-E222",
+   "RUN05-E223",
+   "RUN05-E224",
+   "RUN05-E225"
+  ],
+  "P20": [
+   "RUN04-E106",
+   "RUN04-E107",
+   "RUN04-E108",
+   "RUN04-E109",
+   "RUN04-E110",
+   "RUN04-E226",
+   "RUN04-E227",
+   "RUN04-E228",
+   "RUN04-E229",
+   "RUN04-E230",
+   "RUN05-E106",
+   "RUN05-E107",
+   "RUN05-E108",
+   "RUN05-E109",
+   "RUN05-E110",
+   "RUN05-E226",
+   "RUN05-E227",
+   "RUN05-E228",
+   "RUN05-E229",
+   "RUN05-E230"
+  ],
+  "P21": [
+   "RUN04-E111",
+   "RUN04-E112",
+   "RUN04-E113",
+   "RUN04-E114",
+   "RUN04-E115",
+   "RUN04-E231",
+   "RUN04-E232",
+   "RUN04-E233",
+   "RUN04-E234",
+   "RUN04-E235",
+   "RUN05-E111",
+   "RUN05-E112",
+   "RUN05-E113",
+   "RUN05-E114",
+   "RUN05-E115",
+   "RUN05-E231",
+   "RUN05-E232",
+   "RUN05-E233",
+   "RUN05-E234",
+   "RUN05-E235"
+  ],
+  "P22": [
+   "RUN04-E116",
+   "RUN04-E117",
+   "RUN04-E118",
+   "RUN04-E119",
+   "RUN04-E120",
+   "RUN04-E236",
+   "RUN04-E237",
+   "RUN04-E238",
+   "RUN04-E239",
+   "RUN04-E240",
+   "RUN05-E116",
+   "RUN05-E117",
+   "RUN05-E118",
+   "RUN05-E119",
+   "RUN05-E120",
+   "RUN05-E236",
+   "RUN05-E237",
+   "RUN05-E238",
+   "RUN05-E239",
+   "RUN05-E240"
+  ]
+ },
+ "incidencias": [
+  {
+   "id": "INC01",
+   "prueba": "P05",
+   "criterio": "CA05",
+   "prioridad": "Alta",
+   "sintoma": "Con inventory detenido, el catálogo muestra 6 productos con precios y botones «Agregar» activos.",
+   "impacto": "El cliente ve precios y stock que no vienen del servicio y puede llenar un carrito con productos que quizás ya no existen. Un fallo de una dependencia se presenta como información completa y válida.",
+   "reproducir": "Detener inventory y abrir catalogo.php.",
+   "esperado": "Mensaje de catálogo no disponible y ningún producto comprable.",
+   "causa": "Confirmada: js/api.js usaba window.CHOCO_DEMO_PRODUCTS (inyectado por catalogo.php desde data/productos.php) cuando GET /api/products fallaba.",
+   "correccion": "Se elimina el respaldo local en api.js, catalogo.php y producto.php; catalogo.js y producto.js muestran el error con «Reintentar».",
+   "archivos": "chocomania-frontend/js/api.js, js/catalogo.js, js/producto.js, js/cuenta.js, catalogo.php, producto.php; se borra data/productos.php",
+   "origen": [
+    "RUN01 escritorio: fallida (RUN01-E028, RUN01-E029, RUN01-E030…)",
+    "RUN01 movil: fallida (RUN01-E126, RUN01-E127, RUN01-E128…)",
+    "RUN02 escritorio: fallida (RUN02-E028, RUN02-E029, RUN02-E030…)",
+    "RUN02 movil: fallida (RUN02-E126, RUN02-E127, RUN02-E128…)"
+   ],
+   "nueva_ejecucion": [
+    "RUN04 escritorio: aprobada (RUN04-E028, RUN04-E029, RUN04-E030…)",
+    "RUN04 movil: aprobada (RUN04-E148, RUN04-E149, RUN04-E150…)",
+    "RUN05 escritorio: aprobada (RUN05-E028, RUN05-E029, RUN05-E030…)",
+    "RUN05 movil: aprobada (RUN05-E148, RUN05-E149, RUN05-E150…)"
+   ],
+   "estado_final": "Cerrada"
+  },
+  {
+   "id": "INC02",
+   "prueba": "P04",
+   "criterio": "CA04",
+   "prioridad": "Alta",
+   "sintoma": "Si la respuesta de «Confirmar y pagar» se pierde y el cliente reintenta, quedan 2 pedidos y 2 reservas de stock.",
+   "impacto": "Stock apartado dos veces y un pedido duplicado que el cliente podría pagar dos veces.",
+   "reproducir": "Descartar en el navegador la respuesta del primer POST /api/orders (ya procesado por el servidor) y volver a confirmar.",
+   "esperado": "Un solo pedido y una sola reserva.",
+   "causa": "Confirmada: POST /api/orders no tenía clave de idempotencia; cada solicitud crea un pedido.",
+   "correccion": "El carrito envía Idempotency-Key (una por carrito); el Gateway la reenvía solo en S07; orders guarda la clave con índice único por usuario y devuelve el pedido existente; el mensaje del carrito explica que reintentar no duplica.",
+   "archivos": "servicios/orders/app.py, schema.sql; servicios/api-gateway/app.py; chocomania-frontend/js/api.js, js/carrito.js",
+   "origen": [
+    "RUN01 escritorio: fallida (RUN01-E022, RUN01-E023, RUN01-E024…)",
+    "RUN01 movil: fallida (RUN01-E120, RUN01-E121, RUN01-E122…)",
+    "RUN02 escritorio: fallida (RUN02-E022, RUN02-E023, RUN02-E024…)",
+    "RUN02 movil: fallida (RUN02-E120, RUN02-E121, RUN02-E122…)"
+   ],
+   "nueva_ejecucion": [
+    "RUN04 escritorio: aprobada (RUN04-E022, RUN04-E023, RUN04-E024…)",
+    "RUN04 movil: aprobada (RUN04-E142, RUN04-E143, RUN04-E144…)",
+    "RUN05 escritorio: aprobada (RUN05-E022, RUN05-E023, RUN05-E024…)",
+    "RUN05 movil: aprobada (RUN05-E142, RUN05-E143, RUN05-E144…)"
+   ],
+   "estado_final": "Cerrada"
+  },
+  {
+   "id": "INC03",
+   "prueba": "P08",
+   "criterio": "CA08",
+   "prioridad": "Media",
+   "sintoma": "Tras cancelar un pedido pendiente de transferencia, payments conserva el pago en estado «pendiente».",
+   "impacto": "La pantalla muestra «Anulado» porque GraphQL lo deduce, pero payments y orders quedan inconsistentes hasta que alguien intente confirmar el pago; un reporte que lea payments contaría ese pago como pendiente.",
+   "reproducir": "Crear un pedido con transferencia, iniciar el pago y cancelarlo en Mis pedidos; consultar payments.pagos.",
+   "esperado": "Pago «anulado» en payments.",
+   "causa": "Confirmada: la anulación era diferida (payments solo anulaba al recibir un aviso o una confirmación); orders no tenía credencial para avisar a payments.",
+   "correccion": "orders llama a POST /internal/payments/anular al cancelar, con una credencial nueva orders → payments en Vault; si payments no responde, se mantiene la anulación diferida.",
+   "archivos": "servicios/orders/app.py, servicios/payments/app.py, iniciar.py (LLAMADAS), docker-compose.yml",
+   "origen": [
+    "RUN01 escritorio: fallida (RUN01-E044, RUN01-E045, RUN01-E046…)",
+    "RUN01 movil: fallida (RUN01-E142, RUN01-E143, RUN01-E144…)",
+    "RUN02 escritorio: fallida (RUN02-E044, RUN02-E045, RUN02-E046…)",
+    "RUN02 movil: fallida (RUN02-E142, RUN02-E143, RUN02-E144…)"
+   ],
+   "nueva_ejecucion": [
+    "RUN04 escritorio: aprobada (RUN04-E044, RUN04-E045, RUN04-E046…)",
+    "RUN04 movil: aprobada (RUN04-E164, RUN04-E165, RUN04-E166…)",
+    "RUN05 escritorio: aprobada (RUN05-E044, RUN05-E045, RUN05-E046…)",
+    "RUN05 movil: aprobada (RUN05-E164, RUN05-E165, RUN05-E166…)"
+   ],
+   "estado_final": "Cerrada"
+  },
+  {
+   "id": "INC04",
+   "prueba": "P14",
+   "criterio": "CA14",
+   "prioridad": "Media",
+   "sintoma": "Con la sesión vencida, guardar Mis datos muestra «Sesión requerida» y deja el formulario como si la sesión siguiera abierta.",
+   "impacto": "El cliente no entiende por qué no se guarda y no se le ofrece iniciar sesión; no hay modificación indebida (la API responde 401).",
+   "reproducir": "Vencer la sesión en la base y guardar Mis datos.",
+   "esperado": "La cuenta pide iniciar sesión.",
+   "causa": "Confirmada: guardarPerfil en cuenta.js no trataba el 401, a diferencia de pedidos y pagos.",
+   "correccion": "guardarPerfil llama a sesionExpirada() ante 401.",
+   "archivos": "chocomania-frontend/js/cuenta.js",
+   "origen": [
+    "RUN01 escritorio: fallida (RUN01-E074, RUN01-E075, RUN01-E076…)",
+    "RUN01 movil: fallida (RUN01-E172, RUN01-E173, RUN01-E174…)",
+    "RUN02 escritorio: fallida (RUN02-E074, RUN02-E075, RUN02-E076…)",
+    "RUN02 movil: fallida (RUN02-E172, RUN02-E173, RUN02-E174…)"
+   ],
+   "nueva_ejecucion": [
+    "RUN04 escritorio: aprobada (RUN04-E074, RUN04-E075, RUN04-E076…)",
+    "RUN04 movil: aprobada (RUN04-E194, RUN04-E195, RUN04-E196…)",
+    "RUN05 escritorio: aprobada (RUN05-E074, RUN05-E075, RUN05-E076…)",
+    "RUN05 movil: aprobada (RUN05-E194, RUN05-E195, RUN05-E196…)"
+   ],
+   "estado_final": "Cerrada"
+  },
+  {
+   "id": "INC05",
+   "prueba": "P17",
+   "criterio": "CA17",
+   "prioridad": "Media",
+   "relacionadas": "P21 (móvil, RUN03)",
+   "sintoma": "En móvil (412 px), Mi cuenta mide 654 px de ancho: la página se desplaza en horizontal (P17). En RUN03, P21 en móvil quedó bloqueada porque el botón «Editar» de la tabla de productos estaba cubierto por otras filas («subtree intercepts pointer events»): mismo desborde de las tablas de Mi cuenta.",
+   "impacto": "En el teléfono el estado y las acciones de los pedidos quedan fuera de la pantalla o se ven reducidos.",
+   "reproducir": "Abrir Mi cuenta con sesión en un viewport de 412 px.",
+   "esperado": "Ancho del documento ≤ 412 px.",
+   "causa": "Confirmada midiendo cada elemento: la tabla ya se desplazaba dentro de su contenedor, pero el texto oculto «Acciones» del encabezado (position: absolute) tomaba como referencia la página y no el contenedor, y la ensanchaba a 654 px.",
+   "correccion": "El contenedor de la tabla pasa a position: relative y .visually-hidden usa margin −1px, sin borde ni relleno (patrón estándar de texto solo para lectores de pantalla). La tabla sigue desplazándose dentro de su panel.",
+   "archivos": "chocomania-frontend/css/styles.css",
+   "origen": [
+    "RUN01 escritorio: aprobada (RUN01-E091, RUN01-E092, RUN01-E093…)",
+    "RUN01 movil: fallida (RUN01-E189, RUN01-E190, RUN01-E191…)",
+    "RUN02 escritorio: aprobada (RUN02-E091, RUN02-E092, RUN02-E093…)",
+    "RUN02 movil: fallida (RUN02-E189, RUN02-E190, RUN02-E191…)"
+   ],
+   "nueva_ejecucion": [
+    "RUN04 escritorio: aprobada (RUN04-E091, RUN04-E092, RUN04-E093…)",
+    "RUN04 movil: aprobada (RUN04-E211, RUN04-E212, RUN04-E213…)",
+    "RUN05 escritorio: aprobada (RUN05-E091, RUN05-E092, RUN05-E093…)",
+    "RUN05 movil: aprobada (RUN05-E211, RUN05-E212, RUN05-E213…)"
+   ],
+   "estado_final": "Cerrada"
+  }
+ ],
+ "contratos": [
+  {
+   "linea": 49,
+   "metodo": "POST",
+   "ruta_js": "/auth/login",
+   "ruta": "/auth/login",
+   "ruta_gateway": "A01",
+   "coincide": true
+  },
+  {
+   "linea": 55,
+   "metodo": "POST",
+   "ruta_js": "/auth/register",
+   "ruta": "/auth/register",
+   "ruta_gateway": "A02",
+   "coincide": true
+  },
+  {
+   "linea": 62,
+   "metodo": "GET",
+   "ruta_js": "/auth/me",
+   "ruta": "/auth/me",
+   "ruta_gateway": "A03",
+   "coincide": true
+  },
+  {
+   "linea": 68,
+   "metodo": "POST",
+   "ruta_js": "/auth/logout",
+   "ruta": "/auth/logout",
+   "ruta_gateway": "A04",
+   "coincide": true
+  },
+  {
+   "linea": 80,
+   "metodo": "GET",
+   "ruta_js": "/api/products",
+   "ruta": "/api/products",
+   "ruta_gateway": "S01",
+   "coincide": true
+  },
+  {
+   "linea": 94,
+   "metodo": "GET",
+   "ruta_js": "/api/products/${encodeURIComponent(id)}",
+   "ruta": "/api/products/1",
+   "ruta_gateway": "S02",
+   "coincide": true
+  },
+  {
+   "linea": 106,
+   "metodo": "POST",
+   "ruta_js": "/api/products",
+   "ruta": "/api/products",
+   "ruta_gateway": "S04",
+   "coincide": true
+  },
+  {
+   "linea": 108,
+   "metodo": "PUT",
+   "ruta_js": "/api/products/${encodeURIComponent(id)}",
+   "ruta": "/api/products/1",
+   "ruta_gateway": "S05",
+   "coincide": true
+  },
+  {
+   "linea": 110,
+   "metodo": "DELETE",
+   "ruta_js": "/api/products/${encodeURIComponent(id)}",
+   "ruta": "/api/products/1",
+   "ruta_gateway": "S06",
+   "coincide": true
+  },
+  {
+   "linea": 114,
+   "metodo": "GET",
+   "ruta_js": "/api/clients/me",
+   "ruta": "/api/clients/me",
+   "ruta_gateway": "S13",
+   "coincide": true
+  },
+  {
+   "linea": 115,
+   "metodo": "PUT",
+   "ruta_js": "/api/clients/me",
+   "ruta": "/api/clients/me",
+   "ruta_gateway": "S14",
+   "coincide": true
+  },
+  {
+   "linea": 119,
+   "metodo": "POST",
+   "ruta_js": "/api/orders",
+   "ruta": "/api/orders",
+   "ruta_gateway": "S07",
+   "coincide": true
+  },
+  {
+   "linea": 120,
+   "metodo": "GET",
+   "ruta_js": "/api/orders",
+   "ruta": "/api/orders",
+   "ruta_gateway": "S08",
+   "coincide": true
+  },
+  {
+   "linea": 122,
+   "metodo": "POST",
+   "ruta_js": "/api/orders/${encodeURIComponent(id)}/cancel",
+   "ruta": "/api/orders/1/cancel",
+   "ruta_gateway": "S10",
+   "coincide": true
+  },
+  {
+   "linea": 124,
+   "metodo": "PATCH",
+   "ruta_js": "/api/admin/orders/${encodeURIComponent(id)}/estado",
+   "ruta": "/api/admin/orders/1/estado",
+   "ruta_gateway": "S12",
+   "coincide": true
+  },
+  {
+   "linea": 126,
+   "metodo": "POST",
+   "ruta_js": "/api/payments",
+   "ruta": "/api/payments",
+   "ruta_gateway": "S16",
+   "coincide": true
+  },
+  {
+   "linea": 128,
+   "metodo": "POST",
+   "ruta_js": "/api/admin/payments/${encodeURIComponent(pagoId)}/confirmar",
+   "ruta": "/api/admin/payments/1/confirmar",
+   "ruta_gateway": "S18",
+   "coincide": true
+  },
+  {
+   "linea": 131,
+   "metodo": "POST",
+   "ruta_js": "/api/solicitudes",
+   "ruta": "/api/solicitudes",
+   "ruta_gateway": "S20",
+   "coincide": true
+  },
+  {
+   "linea": 132,
+   "metodo": "GET",
+   "ruta_js": "/api/admin/solicitudes${estado ",
+   "ruta": "/api/admin/solicitudes",
+   "ruta_gateway": "S21",
+   "coincide": true
+  },
+  {
+   "linea": 134,
+   "metodo": "PATCH",
+   "ruta_js": "/api/admin/solicitudes/${encodeURIComponent(id)}",
+   "ruta": "/api/admin/solicitudes/1",
+   "ruta_gateway": "S22",
+   "coincide": true
+  },
+  {
+   "linea": 138,
+   "metodo": "POST",
+   "ruta_js": "/api/graphql",
+   "ruta": "/api/graphql",
+   "ruta_gateway": "S19",
+   "coincide": true
+  }
+ ],
+ "conclusiones": [
+  {
+   "requisito": "R01",
+   "afirmacion": "Ver el catálogo y filtrarlo sin iniciar sesión funciona desde el frontend con los servicios reales.",
+   "criterios": "CA05, CA17",
+   "respaldo": "P05 aprobada (RUN04, RUN05, 20 evidencias); P17 aprobada (RUN04, RUN05, 32 evidencias); regresión aprobada",
+   "resultado": "Demostrado en el entorno evaluado",
+   "limite": "Entorno E1: una máquina, datos ficticios, móvil emulado (Pixel 7), Vault compatible (vault-local) en lugar de HashiCorp; no se probó concurrencia masiva ni dispositivos físicos.",
+   "riesgo": "Bajo en el alcance probado.",
+   "accion": "Repetir en E2 (docker compose) con HashiCorp Vault."
+  },
+  {
+   "requisito": "R02",
+   "afirmacion": "Ver el detalle de un producto funciona desde el frontend con los servicios reales.",
+   "criterios": "CA17, CA19",
+   "respaldo": "P17 aprobada (RUN04, RUN05, 32 evidencias); P22 aprobada (RUN04, RUN05, 20 evidencias); regresión aprobada",
+   "resultado": "Demostrado en el entorno evaluado",
+   "limite": "Entorno E1: una máquina, datos ficticios, móvil emulado (Pixel 7), Vault compatible (vault-local) en lugar de HashiCorp; no se probó concurrencia masiva ni dispositivos físicos.",
+   "riesgo": "Bajo en el alcance probado.",
+   "accion": "Repetir en E2 (docker compose) con HashiCorp Vault."
+  },
+  {
+   "requisito": "R03",
+   "afirmacion": "Armar un carrito y confirmar un pedido funciona desde el frontend con los servicios reales.",
+   "criterios": "CA01, CA02, CA04, CA06, CA17",
+   "respaldo": "P01 aprobada (RUN04, RUN05, 32 evidencias); P02 aprobada (RUN04, RUN05, 20 evidencias); P04 aprobada (RUN04, RUN05, 24 evidencias); P06 aprobada (RUN04, RUN05, 24 evidencias); P17 aprobada (RUN04, RUN05, 32 evidencias); regresión aprobada",
+   "resultado": "Demostrado en el entorno evaluado",
+   "limite": "Entorno E1: una máquina, datos ficticios, móvil emulado (Pixel 7), Vault compatible (vault-local) en lugar de HashiCorp; no se probó concurrencia masiva ni dispositivos físicos.",
+   "riesgo": "Bajo en el alcance probado.",
+   "accion": "Repetir en E2 (docker compose) con HashiCorp Vault."
+  },
+  {
+   "requisito": "R04",
+   "afirmacion": "Pagar con tarjeta (Webpay o sandbox) o transferencia funciona desde el frontend con los servicios reales.",
+   "criterios": "CA01, CA03, CA18",
+   "respaldo": "P01 aprobada (RUN04, RUN05, 32 evidencias); P03 aprobada (RUN04, RUN05, 32 evidencias); P18 no ejecutada (sin ejecución, 0 evidencias); regresión aprobada",
+   "resultado": "Parcialmente demostrado",
+   "limite": "Entorno E1: una máquina, datos ficticios, móvil emulado (Pixel 7), Vault compatible (vault-local) en lugar de HashiCorp; no se probó concurrencia masiva ni dispositivos físicos. El pago con tarjeta se validó con SandboxPay y con un doble del contrato de Webpay; P18 (Webpay real) requiere internet.",
+   "riesgo": "Pruebas sin aprobar en v3.1: P18.",
+   "accion": "Ejecutar P18 en E2 con el ambiente de integración de Transbank."
+  },
+  {
+   "requisito": "R05",
+   "afirmacion": "Crear una cuenta, iniciar y cerrar sesión funciona desde el frontend con los servicios reales.",
+   "criterios": "CA14",
+   "respaldo": "P14 aprobada (RUN04, RUN05, 24 evidencias); regresión aprobada",
+   "resultado": "Demostrado en el entorno evaluado",
+   "limite": "Entorno E1: una máquina, datos ficticios, móvil emulado (Pixel 7), Vault compatible (vault-local) en lugar de HashiCorp; no se probó concurrencia masiva ni dispositivos físicos.",
+   "riesgo": "Bajo en el alcance probado.",
+   "accion": "Repetir en E2 (docker compose) con HashiCorp Vault."
+  },
+  {
+   "requisito": "R06",
+   "afirmacion": "Ver y editar los datos personales funciona desde el frontend con los servicios reales.",
+   "criterios": "CA12, CA13, CA14, CA16, CA17",
+   "respaldo": "P12 aprobada (RUN04, RUN05, 24 evidencias); P13 aprobada (RUN04, RUN05, 20 evidencias); P14 aprobada (RUN04, RUN05, 24 evidencias); P16 aprobada (RUN04, RUN05, 24 evidencias); P17 aprobada (RUN04, RUN05, 32 evidencias); regresión aprobada",
+   "resultado": "Demostrado en el entorno evaluado",
+   "limite": "Entorno E1: una máquina, datos ficticios, móvil emulado (Pixel 7), Vault compatible (vault-local) en lugar de HashiCorp; no se probó concurrencia masiva ni dispositivos físicos.",
+   "riesgo": "Bajo en el alcance probado.",
+   "accion": "Repetir en E2 (docker compose) con HashiCorp Vault."
+  },
+  {
+   "requisito": "R07",
+   "afirmacion": "Ver los pedidos propios y cancelar los pendientes funciona desde el frontend con los servicios reales.",
+   "criterios": "CA07, CA08, CA09, CA10, CA11, CA17",
+   "respaldo": "P07 aprobada (RUN04, RUN05, 20 evidencias); P08 aprobada (RUN04, RUN05, 24 evidencias); P09 aprobada (RUN04, RUN05, 20 evidencias); P10 aprobada (RUN04, RUN05, 20 evidencias); P11 aprobada (RUN04, RUN05, 12 evidencias); P17 aprobada (RUN04, RUN05, 32 evidencias); regresión aprobada",
+   "resultado": "Demostrado en el entorno evaluado",
+   "limite": "Entorno E1: una máquina, datos ficticios, móvil emulado (Pixel 7), Vault compatible (vault-local) en lugar de HashiCorp; no se probó concurrencia masiva ni dispositivos físicos.",
+   "riesgo": "Bajo en el alcance probado.",
+   "accion": "Repetir en E2 (docker compose) con HashiCorp Vault."
+  },
+  {
+   "requisito": "R08",
+   "afirmacion": "Solicitar una cotización funciona desde el frontend con los servicios reales.",
+   "criterios": "CA20",
+   "respaldo": "P19 aprobada (RUN04, RUN05, 28 evidencias); regresión aprobada",
+   "resultado": "Demostrado en el entorno evaluado",
+   "limite": "Entorno E1: una máquina, datos ficticios, móvil emulado (Pixel 7), Vault compatible (vault-local) en lugar de HashiCorp; no se probó concurrencia masiva ni dispositivos físicos.",
+   "riesgo": "Bajo en el alcance probado.",
+   "accion": "Repetir en E2 (docker compose) con HashiCorp Vault."
+  },
+  {
+   "requisito": "R09",
+   "afirmacion": "Enviar un mensaje de contacto funciona desde el frontend con los servicios reales.",
+   "criterios": "CA20",
+   "respaldo": "P19 aprobada (RUN04, RUN05, 28 evidencias); regresión aprobada",
+   "resultado": "Demostrado en el entorno evaluado",
+   "limite": "Entorno E1: una máquina, datos ficticios, móvil emulado (Pixel 7), Vault compatible (vault-local) en lugar de HashiCorp; no se probó concurrencia masiva ni dispositivos físicos.",
+   "riesgo": "Bajo en el alcance probado.",
+   "accion": "Repetir en E2 (docker compose) con HashiCorp Vault."
+  },
+  {
+   "requisito": "R10",
+   "afirmacion": "Administrar productos con imágenes funciona desde el frontend con los servicios reales.",
+   "criterios": "CA21",
+   "respaldo": "P21 aprobada (RUN04, RUN05, 20 evidencias); regresión aprobada",
+   "resultado": "Demostrado en el entorno evaluado",
+   "limite": "Entorno E1: una máquina, datos ficticios, móvil emulado (Pixel 7), Vault compatible (vault-local) en lugar de HashiCorp; no se probó concurrencia masiva ni dispositivos físicos.",
+   "riesgo": "Bajo en el alcance probado.",
+   "accion": "Repetir en E2 (docker compose) con HashiCorp Vault."
+  },
+  {
+   "requisito": "R11",
+   "afirmacion": "Gestionar pedidos y confirmar transferencias funciona desde el frontend con los servicios reales.",
+   "criterios": "CA15, CA22",
+   "respaldo": "P15 aprobada (RUN04, RUN05, 20 evidencias); P20 aprobada (RUN04, RUN05, 20 evidencias); regresión aprobada",
+   "resultado": "Demostrado en el entorno evaluado",
+   "limite": "Entorno E1: una máquina, datos ficticios, móvil emulado (Pixel 7), Vault compatible (vault-local) en lugar de HashiCorp; no se probó concurrencia masiva ni dispositivos físicos.",
+   "riesgo": "Bajo en el alcance probado.",
+   "accion": "Repetir en E2 (docker compose) con HashiCorp Vault."
+  },
+  {
+   "requisito": "R12",
+   "afirmacion": "Revisar solicitudes de clientes funciona desde el frontend con los servicios reales.",
+   "criterios": "CA20",
+   "respaldo": "P19 aprobada (RUN04, RUN05, 28 evidencias); regresión aprobada",
+   "resultado": "Demostrado en el entorno evaluado",
+   "limite": "Entorno E1: una máquina, datos ficticios, móvil emulado (Pixel 7), Vault compatible (vault-local) en lugar de HashiCorp; no se probó concurrencia masiva ni dispositivos físicos.",
+   "riesgo": "Bajo en el alcance probado.",
+   "accion": "Repetir en E2 (docker compose) con HashiCorp Vault."
+  }
+ ],
+ "cadena_ejemplo": {
+  "run": "RUN04",
+  "prueba": "P01",
+  "viewport": "escritorio",
+  "rid": "00c33590f1a945d0aff0fcb453188d30",
+  "pedido": 1004,
+  "estado_pedido": 201,
+  "lineas": [
+   "[gateway] 2026-11-29 19:20:18,054 gateway rid=00c33590… pide validacion de la sesion a Auth Service (POST /introspect)",
+   "[auth] 2026-11-29 19:20:18,056 auth rid=00c33590… Vault secret/auth v1: credencial de gateway verificada -> permitido",
+   "[auth] 2026-11-29 19:20:18,058 auth rid=00c33590… autorizacion: sesion valida usuario=r04ecli (USR-DDC442) roles=user",
+   "[auth] 2026-11-29 19:20:18,058 auth rid=00c33590… caller=gateway POST /introspect -> 200 3ms",
+   "[gateway] 2026-11-29 19:20:18,059 gateway rid=00c33590… Auth Service: sesion valida user=USR-DDC442 roles=user",
+   "[gateway] 2026-11-29 19:20:18,060 gateway rid=00c33590… enruta a orders POST /orders con la credencial token_orders de Vault secret/gateway v1",
+   "[orders] 2026-11-29 19:20:18,063 orders rid=00c33590… Vault secret/orders v1: credencial de gateway verificada -> permitido",
+   "[orders] 2026-11-29 19:20:18,067 orders rid=00c33590… llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1",
+   "[inventory] 2026-11-29 19:20:18,070 inventory rid=00c33590… Vault secret/inventory v1: credencial de orders verificada -> permitido",
+   "[inventory] 2026-11-29 19:20:18,075 inventory rid=00c33590… caller=orders POST /internal/reservations -> 200 6ms",
+   "[orders] 2026-11-29 19:20:18,080 orders rid=00c33590… pedido creado id=1004 user=USR-DDC442 total=18500",
+   "[orders] 2026-11-29 19:20:18,080 orders rid=00c33590… caller=gateway POST /orders -> 201 19ms",
+   "[gateway] 2026-11-29 19:20:18,081 gateway rid=00c33590… user=USR-DDC442 ruta=S07 POST /api/orders -> 201 22ms"
+  ],
+  "capturas": [
+   "RUN04-E001 Carrito listo para confirmar con tarjeta",
+   "RUN04-E002 SandboxPay con el monto del pedido",
+   "RUN04-E003 Mis pedidos con el pedido #1004 pagado",
+   "RUN04-E004 Sesión nueva: el pedido sigue pagado",
+   "RUN04-E005 Estado final de la pantalla"
+  ],
+  "ev_red": "RUN04-E006",
+  "ev_logs": "RUN04-E007",
+  "ev_bd": "RUN04-E008",
+  "resultado": "aprobada",
+  "bd": [
+   [
+    "Pedido tras el pago",
+    "[{\"id\": 1004, \"user_id\": \"USR-DDC442\", \"estado\": \"pagado\", \"total\": 18500, \"pago_id\": \"PAY-677B820B87DD\"}]"
+   ],
+   [
+    "Pagos del pedido",
+    "[{\"id\": \"PAY-677B820B87DD\", \"estado\": \"aprobado\", \"monto\": 18500, \"metodo\": \"tarjeta\"}]"
+   ],
+   [
+    "Reserva del pedido",
+    "[{\"producto_id\": \"choco-6\", \"cantidad\": 1, \"estado\": \"confirmada\"}]"
+   ],
+   [
+    "Stock de choco-6 (después)",
+    "[{\"stock\": 19}]"
+   ]
+  ]
+ },
+ "carga": {
+  "filas": [
+   [
+    "Catálogo anónimo",
+    "248,4",
+    "73,2",
+    "142,5",
+    "0.0 %",
+    "500 ms",
+    "sí"
+   ],
+   [
+    "Mis pedidos (GraphQL)",
+    "67,7",
+    "277,6",
+    "431,4",
+    "0.0 %",
+    "800 ms",
+    "sí"
+   ],
+   [
+    "Crear y cancelar pedido",
+    "41,8",
+    "465,6",
+    "606,0",
+    "0.0 %",
+    "1000 ms",
+    "sí"
+   ]
+  ],
+  "condiciones": "20 usuarios concurrentes, 20 s por escenario, todo en una máquina; mismos objetivos de la Unidad 2 (ADR de analítica), elegidos para un pico estimado de 20 clientes en fechas especiales. Base de datos: PostgreSQL (E1)."
+ },
+ "regresion_final": "REG02: 146 aprobadas, 0 fallidas, 0 omitidas; REG03: 142 aprobadas, 0 fallidas, 4 omitidas",
+ "entorno": {
+  "E1 (ejecuciones de este informe)": "Linux, Python 3.13, PostgreSQL 16.2 local, vault-local (API HTTP de Vault KV v2), procesos de iniciar.py, Chromium de Playwright.",
+  "E2 (despliegue declarado)": "docker compose: HashiCorp Vault 1.17, postgres:16-alpine, php:8.3-cli, python:3.12-slim.",
+  "Configuración sin secretos": ".env.example (crear_env.py genera valores al azar); las credenciales entre servicios y las URL de las bases las genera vault-init.",
+  "Cuentas por rol (ficticias)": "ana / 1234 (cliente), ernesto / admin123 (administrador); usuarios de prueba creados por la API en cada ejecución.",
+  "Restauración del estado inicial": "E1: python iniciar.py --postgres <url> --reiniciar-datos. E2: docker compose down -v; docker compose up -d. El ejecutor lo hace solo al iniciar cada RUN.",
+  "Repetir la validación": "python validacion/ejecutar.py --entorno docker --run RUNxx --version v3.1"
+ },
+ "fichas": [
+  {
+   "id": "P01",
+   "recorrido": "RC1",
+   "flujo": "F01, F04, F05",
+   "requisito": "R01, R03, R04",
+   "criterio": "CA01",
+   "tipo": "Éxito",
+   "riesgo": "Una compra aprobada que no queda registrada o que descuenta mal el stock.",
+   "precondiciones": "Datos semilla; usuario de prueba nuevo con perfil; servicios arriba; Vault con secretos cargados.",
+   "procedimiento": [
+    "Iniciar sesión como el usuario de prueba.",
+    "Agregar 1 unidad de choco-6 desde el catálogo.",
+    "En el carrito, completar contacto, elegir retiro y tarjeta, aceptar términos y «Confirmar y pagar».",
+    "En SandboxPay, «Aprobar pago».",
+    "Al volver a Mi cuenta, leer la fila del pedido.",
+    "Recargar y abrir una sesión nueva en otro contexto del navegador."
+   ],
+   "esperado": "Interfaz: «Pago aprobado» y fila «Pagado». Contrato: POST /api/orders 201 y POST /api/payments 201 con redirect_url. Datos: pedido pagado, un pago aprobado con el monto del pedido, stock −1, reserva confirmada.",
+   "verificacion": "Capturas, red saneada con X-Request-ID, logs por rid, consulta en PostgreSQL antes y después.",
+   "restauracion": "Usa un usuario y un pedido nuevos; el entorno completo se restaura al iniciar cada ejecución."
+  },
+  {
+   "id": "P02",
+   "recorrido": "RC1",
+   "flujo": "F04",
+   "requisito": "R03",
+   "criterio": "CA02",
+   "tipo": "Rechazo",
+   "riesgo": "Vender sin stock o dejar reservas a medias cuando dos clientes compran lo mismo.",
+   "precondiciones": "Usuario de prueba con sesión; stock de choco-4 leído antes de empezar; un segundo cliente de prueba.",
+   "procedimiento": [
+    "Agregar al carrito todo el stock disponible de choco-4 desde el detalle del producto.",
+    "Otro cliente compra 1 unidad de choco-4 (preparación del fallo, por la API).",
+    "«Confirmar y pagar» con transferencia."
+   ],
+   "esperado": "Interfaz: «No hay stock suficiente…» y carrito conservado. Contrato: POST /api/orders 409. Datos: sin pedido nuevo visible; stock igual al que dejó el otro cliente.",
+   "verificacion": "Captura, red, logs por rid, conteo de pedidos y stock en PostgreSQL.",
+   "restauracion": "Se cancela el pedido del otro cliente al final."
+  },
+  {
+   "id": "P03",
+   "recorrido": "RC1",
+   "flujo": "F05, F16",
+   "requisito": "R04",
+   "criterio": "CA03",
+   "tipo": "Límite / recuperación",
+   "riesgo": "Un pago rechazado bloquea el pedido o permite dos pagos aprobados.",
+   "precondiciones": "Usuario de prueba con sesión.",
+   "procedimiento": [
+    "Comprar 1 unidad de choco-6 con tarjeta.",
+    "En SandboxPay, «Rechazar pago».",
+    "En Mi cuenta, pulsar «Pagar» en ese pedido.",
+    "En SandboxPay, «Aprobar pago»."
+   ],
+   "esperado": "Tras el rechazo: «Pendiente de pago», pago «Rechazado» y botón «Pagar». Tras el reintento: «Pagado». Datos: dos pagos del pedido, uno rechazado y uno aprobado.",
+   "verificacion": "Capturas de ambos estados, red, logs, consulta de pagos en PostgreSQL.",
+   "restauracion": "Pedido nuevo del usuario de prueba."
+  },
+  {
+   "id": "P04",
+   "recorrido": "RC1",
+   "flujo": "F04",
+   "requisito": "R03",
+   "criterio": "CA04",
+   "tipo": "Límite / recuperación",
+   "riesgo": "Un corte de red en el peor momento duplica el pedido y la reserva de stock.",
+   "precondiciones": "Usuario de prueba con sesión. Preparación del fallo: el navegador descarta la respuesta del primer POST /api/orders después de que llega al servidor (route de Playwright).",
+   "procedimiento": [
+    "Agregar 1 unidad de choco-6.",
+    "«Confirmar y pagar» con transferencia: la respuesta se pierde.",
+    "Leer el mensaje y volver a pulsar «Confirmar y pagar»."
+   ],
+   "esperado": "Interfaz: tras el reintento, el pedido queda registrado. Datos: un solo pedido visible y una sola reserva para ese carrito.",
+   "verificacion": "Capturas, red de ambos intentos, logs, conteo de pedidos y reservas en PostgreSQL.",
+   "restauracion": "Pedidos nuevos del usuario de prueba."
+  },
+  {
+   "id": "P05",
+   "recorrido": "RC1",
+   "flujo": "F01",
+   "requisito": "R01",
+   "criterio": "CA05",
+   "tipo": "Fallo y recuperación",
+   "riesgo": "Mostrar precios o stock que no son los reales y dejar comprar productos que no existen.",
+   "precondiciones": "Preparación del fallo: inventory detenido (proceso o contenedor).",
+   "procedimiento": [
+    "Abrir el catálogo con inventory detenido.",
+    "Observar el mensaje y los botones «Agregar».",
+    "Levantar inventory y recargar el catálogo."
+   ],
+   "esperado": "Interfaz: mensaje de catálogo no disponible y ningún producto comprable mientras inventory está detenido; tras levantarlo, productos de la API. Contrato: GET /api/products 503 y luego 200.",
+   "verificacion": "Capturas antes y después, red, logs del Gateway.",
+   "restauracion": "Se levanta inventory al final, aunque la prueba falle."
+  },
+  {
+   "id": "P06",
+   "recorrido": "RC1",
+   "flujo": "F04",
+   "requisito": "R03",
+   "criterio": "CA06",
+   "tipo": "Fallo y recuperación",
+   "riesgo": "Pedidos huérfanos o stock apartado cuando inventory no responde.",
+   "precondiciones": "Usuario de prueba con 1 unidad de choco-6 en el carrito. Preparación del fallo: inventory detenido después de cargar el carrito.",
+   "procedimiento": [
+    "Con inventory detenido, «Confirmar y pagar» con transferencia.",
+    "Leer el mensaje y el carrito.",
+    "Levantar inventory y volver a confirmar."
+   ],
+   "esperado": "Interfaz: mensaje comprensible y carrito intacto; luego «pendiente de pago». Contrato: 503 y luego 201. Datos: sin pedido visible ni reserva durante el fallo; un pedido tras recuperarse.",
+   "verificacion": "Capturas, red, logs, consulta de pedidos visibles y reservas.",
+   "restauracion": "Se levanta inventory al final, aunque la prueba falle."
+  },
+  {
+   "id": "P07",
+   "recorrido": "RC2",
+   "flujo": "F07",
+   "requisito": "R07",
+   "criterio": "CA07",
+   "tipo": "Éxito",
+   "riesgo": "La pantalla y el backend muestran estados distintos.",
+   "precondiciones": "Cuenta semilla «ana» con los pedidos 1001 (pagado) y 1003 (pendiente).",
+   "procedimiento": [
+    "Iniciar sesión como ana.",
+    "Leer Mis pedidos.",
+    "Comparar cada fila con orders y payments en la base."
+   ],
+   "esperado": "Interfaz: cada fila con el estado, total y pago de la base. Contrato: POST /api/graphql 200 sin errores.",
+   "verificacion": "Captura, respuesta GraphQL, logs por rid (GraphQL → orders, payments, inventory), consulta en PostgreSQL.",
+   "restauracion": "Solo lectura."
+  },
+  {
+   "id": "P08",
+   "recorrido": "RC2",
+   "flujo": "F08",
+   "requisito": "R07",
+   "criterio": "CA08",
+   "tipo": "Éxito (cambio de estado)",
+   "riesgo": "Cancelar sin devolver stock o sin anular el pago.",
+   "precondiciones": "Usuario de prueba con un pedido nuevo pendiente de transferencia.",
+   "procedimiento": [
+    "En Mis pedidos, «Cancelar» ese pedido.",
+    "Recargar la página."
+   ],
+   "esperado": "Interfaz: «Cancelado» y pago «Anulado». Contrato: POST /api/orders/{id}/cancel 200. Datos: pedido cancelado, reserva liberada, stock devuelto, pago anulado, evento registrado.",
+   "verificacion": "Capturas, red, logs, consulta antes y después.",
+   "restauracion": "Pedido nuevo del usuario de prueba."
+  },
+  {
+   "id": "P09",
+   "recorrido": "RC2",
+   "flujo": "F07, F08",
+   "requisito": "R07",
+   "criterio": "CA09",
+   "tipo": "Rechazo",
+   "riesgo": "Un cliente ve o cancela pedidos de otro.",
+   "precondiciones": "Sesión de ana; pedido 1002 pertenece a ernesto; 1001 está pagado.",
+   "procedimiento": [
+    "Con la sesión del navegador, pedir GET /api/orders/1002 y POST /api/orders/1002/cancel.",
+    "Pedir pedido(id: 1002) por GraphQL.",
+    "Pedir POST /api/orders/1001/cancel."
+   ],
+   "esperado": "Contrato: 404 sin datos para 1002 y pedido null en GraphQL; 409 para 1001. Datos: 1001 y 1002 sin cambios.",
+   "verificacion": "Red, logs por rid, consulta de 1001 y 1002 antes y después.",
+   "restauracion": "No cambia datos."
+  },
+  {
+   "id": "P10",
+   "recorrido": "RC2",
+   "flujo": "F07",
+   "requisito": "R07",
+   "criterio": "CA10",
+   "tipo": "Fallo y recuperación",
+   "riesgo": "Presentar un pedido pagado como si no tuviera pago.",
+   "precondiciones": "Sesión de ana. Preparación del fallo: payments detenido.",
+   "procedimiento": [
+    "Abrir Mis pedidos con payments detenido.",
+    "Levantar payments y recargar."
+   ],
+   "esperado": "Interfaz: pedidos visibles y aviso de datos incompletos; luego, pagos visibles sin aviso. Contrato: GraphQL 200 con errors y luego sin errors.",
+   "verificacion": "Capturas, red, logs.",
+   "restauracion": "Se levanta payments al final, aunque la prueba falle."
+  },
+  {
+   "id": "P11",
+   "recorrido": "RC2",
+   "flujo": "F07",
+   "requisito": "R07",
+   "criterio": "CA11",
+   "tipo": "Límite",
+   "riesgo": "Consultas abusivas o escalamiento de privilegios por GraphQL.",
+   "precondiciones": "Sesión de ana.",
+   "procedimiento": [
+    "Enviar desde el navegador una consulta con 12 alias de misPedidos.",
+    "Enviar la consulta pedidosAdmin."
+   ],
+   "esperado": "Contrato: ambas con errors y sin data útil.",
+   "verificacion": "Red, logs del GraphQL Gateway por rid.",
+   "restauracion": "Solo lectura."
+  },
+  {
+   "id": "P12",
+   "recorrido": "RC3",
+   "flujo": "F09",
+   "requisito": "R06",
+   "criterio": "CA12",
+   "tipo": "Éxito (cambio de estado)",
+   "riesgo": "Datos de despacho que no se guardan o se guardan mal.",
+   "precondiciones": "Usuario de prueba con sesión.",
+   "procedimiento": [
+    "En Mis datos, cambiar teléfono, dirección y comuna y guardar.",
+    "Recargar.",
+    "Abrir una sesión nueva."
+   ],
+   "esperado": "Interfaz: «Datos guardados.» y valores nuevos tras recargar y en la sesión nueva. Contrato: PUT /api/clients/me 200. Datos: fila de clients actualizada.",
+   "verificacion": "Capturas, red, logs, consulta en PostgreSQL.",
+   "restauracion": "Usuario de prueba."
+  },
+  {
+   "id": "P13",
+   "recorrido": "RC3",
+   "flujo": "F09",
+   "requisito": "R06",
+   "criterio": "CA13",
+   "tipo": "Rechazo",
+   "riesgo": "Un cliente toma el correo de otro.",
+   "precondiciones": "Usuario de prueba con sesión; el correo ernesto@example.com pertenece a otro cliente.",
+   "procedimiento": [
+    "En Mis datos, escribir el correo de ernesto y guardar."
+   ],
+   "esperado": "Interfaz: mensaje de correo en uso. Contrato: 409. Datos: fila del usuario de prueba sin cambios.",
+   "verificacion": "Captura, red, logs, consulta antes y después.",
+   "restauracion": "No cambia datos."
+  },
+  {
+   "id": "P14",
+   "recorrido": "RC3",
+   "flujo": "F03, F09",
+   "requisito": "R05, R06",
+   "criterio": "CA14",
+   "tipo": "Rechazo (sesión)",
+   "riesgo": "Operar con una sesión vencida o sin sesión.",
+   "precondiciones": "Usuario de prueba con sesión abierta en Mis datos. Preparación del fallo: la sesión se vence en la base (expira = 0).",
+   "procedimiento": [
+    "Con la sesión vencida, cambiar el teléfono y guardar.",
+    "Abrir cuenta.php en un contexto sin sesión.",
+    "Pedir GET /api/clients/me sin sesión."
+   ],
+   "esperado": "Interfaz: pide iniciar sesión. Contrato: 401. Datos: teléfono sin cambios.",
+   "verificacion": "Capturas, red, logs, consulta antes y después.",
+   "restauracion": "La sesión vencida queda inutilizable; el usuario de prueba vuelve a iniciar sesión si se necesita."
+  },
+  {
+   "id": "P15",
+   "recorrido": "RC3",
+   "flujo": "F13",
+   "requisito": "R11",
+   "criterio": "CA15",
+   "tipo": "Rechazo (rol)",
+   "riesgo": "Un cliente usa funciones de administración.",
+   "precondiciones": "Sesión de ana (rol user); pedido 1003 pendiente.",
+   "procedimiento": [
+    "Abrir Mi cuenta y revisar que no aparezca la administración.",
+    "Pedir GET /api/admin/orders y PATCH /api/admin/orders/1003/estado."
+   ],
+   "esperado": "Interfaz: sin secciones de admin. Contrato: 403. Datos: 1003 sin cambios.",
+   "verificacion": "Captura, red, logs, consulta de 1003.",
+   "restauracion": "No cambia datos."
+  },
+  {
+   "id": "P16",
+   "recorrido": "RC3",
+   "flujo": "F09",
+   "requisito": "R06",
+   "criterio": "CA16",
+   "tipo": "Fallo y recuperación",
+   "riesgo": "Perder lo escrito o mostrar un error técnico cuando clients no responde.",
+   "precondiciones": "Usuario de prueba en Mis datos. Preparación del fallo: clients detenido.",
+   "procedimiento": [
+    "Con clients detenido, cambiar el teléfono y guardar.",
+    "Levantar clients y guardar de nuevo."
+   ],
+   "esperado": "Interfaz: mensaje comprensible y el valor escrito se conserva; luego «Datos guardados.». Contrato: 503 y luego 200.",
+   "verificacion": "Capturas, red, logs, consulta en PostgreSQL.",
+   "restauracion": "Se levanta clients al final, aunque la prueba falle."
+  },
+  {
+   "id": "P17",
+   "recorrido": "Transversal",
+   "flujo": "F01, F02, F04, F07, F09",
+   "requisito": "R01–R03, R06, R07",
+   "criterio": "CA17",
+   "tipo": "Límite (interfaz responsiva)",
+   "riesgo": "En el teléfono, una tabla o un formulario más ancho que la pantalla esconde estados o botones.",
+   "precondiciones": "Sesión de ana con 1 producto en el carrito.",
+   "procedimiento": [
+    "Abrir inicio, catálogo, detalle, carrito y Mi cuenta.",
+    "En cada pantalla medir el ancho del documento contra el del viewport.",
+    "Comprobar que la acción principal (Agregar, Confirmar, filas de pedidos) es visible y usable."
+   ],
+   "esperado": "Ancho del documento ≤ ancho del viewport y acción principal visible en cada pantalla, en ambos viewports.",
+   "verificacion": "Capturas de cada pantalla y medición registrada en el resultado.",
+   "restauracion": "Deja 1 producto en el carrito del navegador de prueba (se descarta al cerrar el contexto)."
+  },
+  {
+   "id": "P18",
+   "recorrido": "RC1",
+   "flujo": "F05",
+   "requisito": "R04",
+   "criterio": "CA18",
+   "tipo": "Éxito y rechazo (manual)",
+   "riesgo": "Marcar pagado un pedido sin confirmación del proveedor real, o perder un pago aprobado.",
+   "precondiciones": "E2 (docker compose) con PASARELA_PROVEEDOR=webpay y salida a internet hacia webpay3gint.transbank.cl; credenciales públicas de integración en Vault.",
+   "procedimiento": [
+    "Comprar 1 producto con tarjeta.",
+    "En Webpay: tarjeta 4051 8856 0044 6623, CVV 123, fecha futura; RUT 11.111.111-1, clave 123; aceptar.",
+    "Comprobar «Pagado» en Mis pedidos.",
+    "Repetir y rechazar en la página del banco de prueba; luego «Pagar» y aprobar."
+   ],
+   "esperado": "Aprobado: «Pagado», pago aprobado en payments, log «webpay: pago=… aprobado (status=AUTHORIZED response_code=0)». Rechazado: «Pendiente de pago», pago rechazado y botón «Pagar».",
+   "verificacion": "Capturas del formulario de Transbank y de Mis pedidos, logs de payments y gateway por X-Request-ID, consulta de payments.pagos.",
+   "restauracion": "docker compose down -v; docker compose up -d.",
+   "manual": true
+  },
+  {
+   "id": "P19",
+   "recorrido": "—",
+   "flujo": "F10, F11, F15",
+   "requisito": "R08, R09, R12",
+   "criterio": "CA20",
+   "tipo": "Éxito (cambio de estado)",
+   "riesgo": "Una cotización o un reclamo que no llega al equipo.",
+   "precondiciones": "Sin sesión; cuenta admin ernesto.",
+   "procedimiento": [
+    "Enviar una cotización desde Inicio y un mensaje desde Sobre Nosotros.",
+    "Entrar como ernesto y ver ambas en Solicitudes de clientes.",
+    "Marcar la cotización como respondida."
+   ],
+   "esperado": "Interfaz: N° de solicitud al cliente; filas «Nueva» y luego «Respondida» para el admin. Datos: 2 filas en clients.solicitudes.",
+   "verificacion": "Capturas, red, logs, consulta en PostgreSQL.",
+   "restauracion": "Solicitudes nuevas; el entorno se restaura por ejecución."
+  },
+  {
+   "id": "P20",
+   "recorrido": "—",
+   "flujo": "F13, F14",
+   "requisito": "R11",
+   "criterio": "CA22",
+   "tipo": "Éxito y rechazo",
+   "riesgo": "Despachar un pedido sin pago o saltarse estados.",
+   "precondiciones": "Pedido nuevo del usuario de prueba, pendiente de transferencia.",
+   "procedimiento": [
+    "Entrar como ernesto; «Confirmar transferencia» y «Preparar».",
+    "Intentar pasar el pedido a «entregado» directamente."
+   ],
+   "esperado": "Interfaz: «Transferencia confirmada» y «En preparación». Contrato: 409 en el salto. Datos: pago aprobado y eventos en orden.",
+   "verificacion": "Capturas, red, logs, consulta en PostgreSQL.",
+   "restauracion": "Pedido nuevo del usuario de prueba."
+  },
+  {
+   "id": "P21",
+   "recorrido": "—",
+   "flujo": "F12",
+   "requisito": "R10",
+   "criterio": "CA21",
+   "tipo": "Éxito y rechazo",
+   "riesgo": "Un producto mal cargado o modificable por un visitante.",
+   "precondiciones": "Cuenta admin ernesto; imagen PNG del sitio.",
+   "procedimiento": [
+    "Crear un producto con imagen.",
+    "Verlo como visitante.",
+    "Editar el precio y darlo de baja.",
+    "Intentar crear un producto sin sesión."
+   ],
+   "esperado": "Interfaz: mensajes de agregado, actualizado y eliminado. Contrato: 401/403 sin rol. Datos: producto con 1 imagen, precio editado, activo = 0.",
+   "verificacion": "Capturas, red, logs, consulta en PostgreSQL.",
+   "restauracion": "El producto queda dado de baja."
+  },
+  {
+   "id": "P22",
+   "recorrido": "—",
+   "flujo": "F02",
+   "requisito": "R02",
+   "criterio": "CA19",
+   "tipo": "Éxito",
+   "riesgo": "Mostrar un precio distinto del que cobra el servidor.",
+   "precondiciones": "Sin sesión.",
+   "procedimiento": [
+    "Abrir el detalle de choco-3.",
+    "Agregarlo al carrito."
+   ],
+   "esperado": "El precio y el stock en pantalla y en el carrito son los de inventory.",
+   "verificacion": "Captura, red, consulta en PostgreSQL.",
+   "restauracion": "Solo lectura."
+  }
+ ],
+ "criterios": {
+  "CA01": "Un cliente con sesión que confirma un carrito y aprueba el pago en el sandbox ve su pedido como «Pagado» en Mis pedidos; en la base, el pedido queda «pagado», existe exactamente un pago «aprobado» con el mismo monto y el stock bajó en la cantidad comprada. El resultado se mantiene al recargar y en una sesión nueva.",
+  "CA02": "Si la cantidad pedida supera el stock, la interfaz muestra «No hay stock suficiente» con el producto y lo disponible; la API responde 409; no se crea ningún pedido visible y el stock no cambia.",
+  "CA03": "Si el pago se rechaza en el sandbox, el pedido queda «Pendiente de pago» con el pago «Rechazado» y la opción «Pagar»; un segundo intento aprobado deja el pedido «Pagado» con un solo pago aprobado.",
+  "CA04": "Si la respuesta de «Confirmar y pagar» se pierde después de que el servidor creó el pedido y el cliente vuelve a confirmar, el sistema registra un solo pedido y una sola reserva de stock para ese carrito.",
+  "CA05": "Con inventory detenido, el catálogo no presenta productos como disponibles ni comprables: informa que no se pudo cargar. Al volver inventory, el catálogo se recupera sin reiniciar otros servicios.",
+  "CA06": "Con inventory detenido, «Confirmar y pagar» responde un mensaje comprensible (503), el carrito se conserva y no queda ningún pedido visible ni stock reservado; al volver inventory, la misma compra se completa.",
+  "CA07": "Mis pedidos muestra, para cada pedido del cliente, el mismo estado, total y estado de pago que guardan orders y payments.",
+  "CA08": "Cancelar un pedido pendiente lo deja «Cancelado» en la interfaz y en la base, devuelve el stock reservado y anula el pago vivo; el cambio se mantiene al recargar.",
+  "CA09": "Un cliente no puede leer ni cancelar un pedido ajeno: la API responde 404 sin datos del pedido y la base no cambia. Cancelar un pedido pagado responde 409 sin cambios.",
+  "CA10": "Con payments detenido, Mis pedidos muestra los pedidos y un aviso de que hay datos que no se pudieron cargar; no presenta el pago como inexistente sin advertirlo. Al volver payments, la vista se completa.",
+  "CA11": "Una consulta GraphQL que excede el límite de alias o pide una operación de administrador desde una sesión de cliente se rechaza con un error y sin datos.",
+  "CA12": "Guardar «Mis datos» con valores válidos muestra «Datos guardados.»; los valores se mantienen al recargar, en una sesión nueva y en la base.",
+  "CA13": "Guardar «Mis datos» con un correo que pertenece a otro cliente muestra un mensaje de error comprensible y la base no cambia.",
+  "CA14": "Sin sesión o con la sesión expirada, la cuenta pide iniciar sesión, la API protegida responde 401 y ningún dato cambia.",
+  "CA15": "Un cliente sin rol admin no ve la administración y sus llamadas a rutas de administración responden 403 sin cambios en la base.",
+  "CA17": "En escritorio (1366×768) y en móvil emulado (Pixel 7), las pantallas de los recorridos críticos no tienen desplazamiento horizontal de la página y su acción principal es visible y usable.",
+  "CA18": "Con Webpay Plus en ambiente de integración, una compra con tarjeta de prueba aprobada deja el pedido «Pagado» solo después de que payments confirma la transacción con Transbank (PUT) y el monto y la orden coinciden; si el cliente rechaza o anula, el pedido queda «Pendiente de pago» con la opción «Pagar».",
+  "CA16": "Con clients detenido, Mis datos informa un error comprensible sin borrar lo escrito; al volver clients, guardar funciona.",
+  "CA19": "El detalle de un producto muestra el precio y el stock que entrega inventory y permite agregarlo al carrito.",
+  "CA20": "Una cotización o un mensaje enviado (con o sin sesión) queda registrado en clients y aparece al administrador, que puede marcarlo respondido.",
+  "CA21": "El administrador crea, edita y da de baja productos con imágenes validadas; un cliente no puede hacerlo.",
+  "CA22": "El administrador confirma una transferencia y avanza el pedido por estados válidos; una transición inválida se rechaza con 409."
+ },
+ "flujos": [
+  {
+   "id": "F01",
+   "requisito": "R01",
+   "objetivo": "Consultar el catálogo y filtrarlo",
+   "rol": "Visitante",
+   "pantalla": "P01 Catálogo",
+   "servicios": "Navegador → API Gateway (HTTP/JSON, S01, S03) → inventory",
+   "datos": "Lectura de productos, tags e imágenes",
+   "criticidad": "Alta",
+   "justificacion": "Es la entrada de toda compra; si muestra precios o stock que no son los reales, el cliente compra con información falsa.",
+   "estado": "Integrado con la API; con inventory caído usa un respaldo local",
+   "responsable": "Vicente Ortega",
+   "dependencia": "Ninguna externa",
+   "criterio": "CA05",
+   "recorrido": "RC1"
+  },
+  {
+   "id": "F02",
+   "requisito": "R02",
+   "objetivo": "Ver el detalle de un producto",
+   "rol": "Visitante",
+   "pantalla": "P02 Producto",
+   "servicios": "Navegador → API Gateway (S02, S03) → inventory",
+   "datos": "Lectura de un producto",
+   "criticidad": "Media",
+   "justificacion": "Informa alérgenos y stock; un error confunde, pero no altera datos.",
+   "estado": "Integrado",
+   "responsable": "Vicente Ortega",
+   "dependencia": "Ninguna externa",
+   "criterio": "Regresión N08",
+   "recorrido": "—"
+  },
+  {
+   "id": "F03",
+   "requisito": "R05",
+   "objetivo": "Crear una cuenta, iniciar y cerrar sesión",
+   "rol": "Visitante / Cliente",
+   "pantalla": "P04 Cuenta",
+   "servicios": "Navegador → API Gateway (A01–A04) → Auth Service; clients (S14)",
+   "datos": "Usuarios, sesiones, perfil",
+   "criticidad": "Alta",
+   "justificacion": "Controla el acceso a datos personales y pedidos.",
+   "estado": "Integrado",
+   "responsable": "Vicente Ortega",
+   "dependencia": "Ninguna externa",
+   "criterio": "CA14, CA15",
+   "recorrido": "RC3"
+  },
+  {
+   "id": "F04",
+   "requisito": "R03",
+   "objetivo": "Confirmar un pedido desde el carrito",
+   "rol": "Cliente",
+   "pantalla": "P03 Carrito",
+   "servicios": "Navegador → API Gateway (S14, S07) → clients, orders → inventory",
+   "datos": "Pedido, ítems, reserva de stock, perfil",
+   "criticidad": "Alta",
+   "justificacion": "Cambia stock y crea obligaciones de pago; un duplicado o una reserva perdida afecta al cliente y al inventario.",
+   "estado": "Integrado; sin protección ante reintentos",
+   "responsable": "Vicente Ortega",
+   "dependencia": "Ninguna externa",
+   "criterio": "CA01, CA02, CA04, CA06",
+   "recorrido": "RC1"
+  },
+  {
+   "id": "F05",
+   "requisito": "R04",
+   "objetivo": "Pagar con tarjeta",
+   "rol": "Cliente",
+   "pantalla": "P03 Carrito → SandboxPay → P04 Cuenta",
+   "servicios": "API Gateway (S16) → payments → pasarela sandbox; aviso firmado (S17) → payments → orders",
+   "datos": "Pago, estado del pedido",
+   "criticidad": "Alta",
+   "justificacion": "Un pago aprobado que no marca el pedido, o un pedido marcado sin pago, es una pérdida directa.",
+   "estado": "Integrado con sandbox",
+   "responsable": "Vicente Ortega",
+   "dependencia": "Pasarela de pago: sandbox local (simula el contrato, no un proveedor real)",
+   "criterio": "CA01, CA03",
+   "recorrido": "RC1"
+  },
+  {
+   "id": "F06",
+   "requisito": "R04",
+   "objetivo": "Pagar por transferencia",
+   "rol": "Cliente",
+   "pantalla": "P03 Carrito",
+   "servicios": "API Gateway (S16) → payments",
+   "datos": "Pago pendiente",
+   "criticidad": "Media",
+   "justificacion": "Deja el pedido pendiente hasta que el admin confirme.",
+   "estado": "Integrado",
+   "responsable": "Vicente Ortega",
+   "dependencia": "Ninguna externa",
+   "criterio": "CA04, CA08",
+   "recorrido": "RC1"
+  },
+  {
+   "id": "F07",
+   "requisito": "R07",
+   "objetivo": "Ver mis pedidos con su estado y pago",
+   "rol": "Cliente",
+   "pantalla": "P04 Cuenta → Mis pedidos",
+   "servicios": "API Gateway (S19) → GraphQL Gateway → orders, payments, inventory, clients",
+   "datos": "Lectura agregada",
+   "criticidad": "Alta",
+   "justificacion": "Es donde el cliente comprueba su compra; un estado falso genera reclamos o pagos dobles.",
+   "estado": "Integrado (GraphQL)",
+   "responsable": "Vicente Ortega",
+   "dependencia": "Ninguna externa",
+   "criterio": "CA07, CA10, CA11",
+   "recorrido": "RC2"
+  },
+  {
+   "id": "F08",
+   "requisito": "R07",
+   "objetivo": "Cancelar un pedido pendiente",
+   "rol": "Cliente",
+   "pantalla": "P04 Cuenta → Mis pedidos",
+   "servicios": "API Gateway (S10) → orders → inventory, payments",
+   "datos": "Estado del pedido, stock, pago",
+   "criticidad": "Alta",
+   "justificacion": "Debe devolver el stock y anular el pago; si falla, el inventario queda bloqueado.",
+   "estado": "Integrado",
+   "responsable": "Vicente Ortega",
+   "dependencia": "Ninguna externa",
+   "criterio": "CA08, CA09",
+   "recorrido": "RC2"
+  },
+  {
+   "id": "F09",
+   "requisito": "R06",
+   "objetivo": "Ver y editar mis datos",
+   "rol": "Cliente",
+   "pantalla": "P04 Cuenta → Mis datos",
+   "servicios": "API Gateway (S13, S14) → clients",
+   "datos": "Perfil (nombre, correo, teléfono, dirección)",
+   "criticidad": "Media",
+   "justificacion": "Datos personales; una escritura indebida expone o corrompe la dirección de despacho.",
+   "estado": "Integrado",
+   "responsable": "Vicente Ortega",
+   "dependencia": "Ninguna externa",
+   "criterio": "CA12, CA13, CA16",
+   "recorrido": "RC3"
+  },
+  {
+   "id": "F10",
+   "requisito": "R08",
+   "objetivo": "Solicitar una cotización",
+   "rol": "Visitante / Cliente",
+   "pantalla": "P05 Pedidos Especiales",
+   "servicios": "API Gateway (S20) → clients",
+   "datos": "Solicitud",
+   "criticidad": "Baja",
+   "justificacion": "Un fallo retrasa una venta, sin pérdida de dinero ni de datos.",
+   "estado": "Integrado",
+   "responsable": "Vicente Ortega",
+   "dependencia": "Ninguna externa",
+   "criterio": "Regresión F09",
+   "recorrido": "—"
+  },
+  {
+   "id": "F11",
+   "requisito": "R09",
+   "objetivo": "Enviar un mensaje de contacto",
+   "rol": "Visitante / Cliente",
+   "pantalla": "P06 Sobre Nosotros",
+   "servicios": "API Gateway (S20) → clients",
+   "datos": "Solicitud",
+   "criticidad": "Baja",
+   "justificacion": "Igual que F10.",
+   "estado": "Integrado",
+   "responsable": "Vicente Ortega",
+   "dependencia": "Ninguna externa",
+   "criterio": "Regresión F09",
+   "recorrido": "—"
+  },
+  {
+   "id": "F12",
+   "requisito": "R10",
+   "objetivo": "Administrar productos con imágenes",
+   "rol": "Administrador",
+   "pantalla": "P04 Cuenta (admin)",
+   "servicios": "API Gateway (S04–S06) → inventory",
+   "datos": "Productos e imágenes",
+   "criticidad": "Media",
+   "justificacion": "Cambia lo que ven todos los clientes; está limitado al rol admin.",
+   "estado": "Integrado",
+   "responsable": "Vicente Ortega",
+   "dependencia": "Ninguna externa",
+   "criterio": "Regresión N04, F08",
+   "recorrido": "—"
+  },
+  {
+   "id": "F13",
+   "requisito": "R11",
+   "objetivo": "Gestionar el estado de los pedidos",
+   "rol": "Administrador",
+   "pantalla": "P04 Cuenta (admin)",
+   "servicios": "API Gateway (S11, S12, S19) → orders, GraphQL",
+   "datos": "Estado de pedidos",
+   "criticidad": "Alta",
+   "justificacion": "Un cambio de estado indebido despacha pedidos sin pagar.",
+   "estado": "Integrado",
+   "responsable": "Vicente Ortega",
+   "dependencia": "Ninguna externa",
+   "criterio": "CA15 (rechazo de rol); regresión N04, F05",
+   "recorrido": "RC3 (solo control de rol)"
+  },
+  {
+   "id": "F14",
+   "requisito": "R11",
+   "objetivo": "Confirmar una transferencia",
+   "rol": "Administrador",
+   "pantalla": "P04 Cuenta (admin)",
+   "servicios": "API Gateway (S18) → payments → orders",
+   "datos": "Pago y pedido",
+   "criticidad": "Alta",
+   "justificacion": "Marca un pedido como pagado.",
+   "estado": "Integrado",
+   "responsable": "Vicente Ortega",
+   "dependencia": "Ninguna externa",
+   "criterio": "Regresión N04, F05",
+   "recorrido": "—"
+  },
+  {
+   "id": "F15",
+   "requisito": "R12",
+   "objetivo": "Revisar solicitudes de clientes",
+   "rol": "Administrador",
+   "pantalla": "P04 Cuenta (admin)",
+   "servicios": "API Gateway (S21, S22) → clients",
+   "datos": "Solicitudes",
+   "criticidad": "Baja",
+   "justificacion": "Afecta la atención, no datos críticos.",
+   "estado": "Integrado",
+   "responsable": "Vicente Ortega",
+   "dependencia": "Ninguna externa",
+   "criterio": "Regresión F09",
+   "recorrido": "—"
+  },
+  {
+   "id": "F16",
+   "requisito": "R04",
+   "objetivo": "Recibir el aviso del proveedor de pagos",
+   "rol": "Proveedor (sistema)",
+   "pantalla": "— (servidor a servidor)",
+   "servicios": "Pasarela sandbox → API Gateway (S17, firma HMAC) → payments → orders",
+   "datos": "Pago y pedido",
+   "criticidad": "Alta",
+   "justificacion": "Es lo único que puede marcar un pago con tarjeta como aprobado.",
+   "estado": "Integrado con sandbox",
+   "responsable": "Vicente Ortega",
+   "dependencia": "Pasarela sandbox local (doble del proveedor)",
+   "criterio": "CA01, CA03; regresión F01, V07",
+   "recorrido": "RC1"
+  }
+ ],
+ "recorridos": [
+  {
+   "id": "RC1",
+   "nombre": "Comprar y pagar",
+   "flujos": "F01, F04, F05, F06, F16",
+   "cubre": "Lectura (catálogo), cambio persistente (pedido, stock, pago), acceso protegido (sesión)",
+   "servicios": "inventory, orders, clients, payments, pasarela sandbox",
+   "motivo": "Es el flujo que genera ingresos y el único que cambia stock y dinero a la vez."
+  },
+  {
+   "id": "RC2",
+   "nombre": "Mis pedidos y cancelación",
+   "flujos": "F07, F08",
+   "cubre": "Lectura agregada (GraphQL), cambio de estado, acceso a recurso ajeno",
+   "servicios": "GraphQL Gateway, orders, payments, inventory, clients",
+   "motivo": "El cliente decide con esta pantalla si pagar o cancelar; un dato incompleto presentado como completo lleva a errores."
+  },
+  {
+   "id": "RC3",
+   "nombre": "Perfil y acceso protegido",
+   "flujos": "F03, F09, F13 (rol)",
+   "cubre": "Acceso protegido, sesión expirada, rol sin permiso, cambio persistente de datos personales",
+   "servicios": "Auth Service, clients, orders (control de rol)",
+   "motivo": "Protege datos personales y operaciones de administración."
+  }
+ ],
+ "componentes": [
+  [
+   "Sitio PHP (frontend)",
+   "Real",
+   "Contenedor sitio (php:8.3-cli) o php -S"
+  ],
+  [
+   "API Gateway",
+   "Real",
+   "FastAPI propio"
+  ],
+  [
+   "Auth Service",
+   "Real",
+   "FastAPI propio"
+  ],
+  [
+   "Administrador de secretos",
+   "Real en E2 (HashiCorp Vault 1.17); compatible en E1 (vault-local, misma API HTTP)",
+   "Ver amenazas a la validez"
+  ],
+  [
+   "GraphQL Gateway",
+   "Real",
+   "Strawberry"
+  ],
+  [
+   "inventory, orders, clients, payments",
+   "Real",
+   "FastAPI propios"
+  ],
+  [
+   "PostgreSQL",
+   "Real",
+   "PostgreSQL 16 (E1: 16.2 local; E2: postgres:16-alpine)"
+  ],
+  [
+   "Webpay Plus (Transbank)",
+   "Sandbox del proveedor real (ambiente de integración)",
+   "Proveedor por defecto en docker compose; se prueba en P18 (manual, requiere internet) y contra un doble del contrato en W01–W04"
+  ],
+  [
+   "Pasarela de pago SandboxPay",
+   "Doble de prueba declarado",
+   "SandboxPay local: simula el contrato; no demuestra interoperabilidad con un proveedor real"
+  ],
+  [
+   "Analítica",
+   "No aplica",
+   "ADR-02 de la Unidad 2, se mantiene"
+  ],
+  [
+   "gRPC",
+   "No aplica",
+   "ADR-01 de la Unidad 2, se mantiene"
+  ]
+ ],
+ "bitacora": [
+  {
+   "id": "I00",
+   "fecha": "2026-11-23",
+   "version": "v3.0 (52b1460)",
+   "flujo": "Todos",
+   "diferencia": "Semana 15–16: los siete servicios leen sus secretos desde Vault; persistencia en PostgreSQL con un esquema y un rol por servicio.",
+   "cambio": "Integración previa a esta evaluación (ver docs/SEMANA15.md y docs/SEMANA16.md).",
+   "prueba": "Regresión automatizada (126 pruebas)",
+   "estado": "Integrado",
+   "siguiente": "Línea base de la Evaluación 3"
+  },
+  {
+   "id": "I01",
+   "fecha": "2026-11-29",
+   "version": "v3.0",
+   "flujo": "Todos",
+   "diferencia": "Contrato frontend → Gateway: 21 llamadas de js/api.js comparadas con la tabla de rutas.",
+   "cambio": "Ninguno: todas tienen ruta publicada (validacion/contratos.py).",
+   "prueba": "Comparación de contratos; RUN01 y RUN02",
+   "estado": "Sin diferencias",
+   "siguiente": "Ejecutar el protocolo"
+  },
+  {
+   "id": "I02",
+   "fecha": "2026-11-29",
+   "version": "v3.0 → v3.1",
+   "flujo": "F01",
+   "diferencia": "El catálogo usaba un respaldo local (data/productos.php) cuando inventory no respondía.",
+   "cambio": "Se elimina el respaldo; el catálogo y el detalle muestran un mensaje y un botón para reintentar.",
+   "prueba": "P05",
+   "estado": "Corregido",
+   "siguiente": "Revalidar en RUN03 y RUN04",
+   "incidencia": "INC01"
+  },
+  {
+   "id": "I03",
+   "fecha": "2026-11-29",
+   "version": "v3.0 → v3.1",
+   "flujo": "F04",
+   "diferencia": "POST /api/orders no tenía protección ante reintentos.",
+   "cambio": "Cabecera Idempotency-Key: el carrito la genera, el Gateway la reenvía y orders devuelve el mismo pedido.",
+   "prueba": "P04; unitarias test_reintento_con_la_misma_clave_no_duplica y relacionadas",
+   "estado": "Corregido",
+   "siguiente": "Revalidar",
+   "incidencia": "INC02"
+  },
+  {
+   "id": "I04",
+   "fecha": "2026-11-29",
+   "version": "v3.0 → v3.1",
+   "flujo": "F08",
+   "diferencia": "orders no avisaba a payments al cancelar; el pago quedaba «pendiente» en payments.",
+   "cambio": "Nueva ruta interna POST /internal/payments/anular y nueva credencial orders → payments en Vault (13 en total).",
+   "prueba": "P08; unitarias test_cancelar_avisa_a_payments, test_cancelacion_anula_los_pagos_pendientes",
+   "estado": "Corregido",
+   "siguiente": "Revalidar",
+   "incidencia": "INC03"
+  },
+  {
+   "id": "I05",
+   "fecha": "2026-11-29",
+   "version": "v3.0 → v3.1",
+   "flujo": "F09",
+   "diferencia": "Mis datos mostraba «Sesión requerida» con la sesión vencida, sin pedir iniciar sesión.",
+   "cambio": "cuenta.js trata el 401 al guardar como sesión expirada.",
+   "prueba": "P14",
+   "estado": "Corregido",
+   "siguiente": "Revalidar",
+   "incidencia": "INC04"
+  },
+  {
+   "id": "I06",
+   "fecha": "2026-11-29",
+   "version": "v3.0 → v3.1",
+   "flujo": "F07, F09",
+   "diferencia": "En móvil, Mi cuenta era más ancha que la pantalla.",
+   "cambio": "El contenedor de la tabla contiene el texto oculto (position: relative).",
+   "prueba": "P17",
+   "estado": "Corregido",
+   "siguiente": "Revalidar",
+   "incidencia": "INC05"
+  },
+  {
+   "id": "I07",
+   "fecha": "2026-11-29",
+   "version": "v3.1",
+   "flujo": "F05, F16",
+   "diferencia": "El pago con tarjeta usaba solo el simulador propio (SandboxPay), que no demuestra interoperabilidad con un proveedor real.",
+   "cambio": "Adaptador de Webpay Plus (API REST v1.2, ambiente de integración de Transbank): creación de la transacción, formulario por POST con token_ws, retorno S23/S24 en el Gateway y confirmación (PUT) en payments, que verifica estado, monto y orden de compra. Credenciales en Vault. SandboxPay queda para las pruebas automáticas.",
+   "prueba": "Unitarias de Webpay (8), W01–W04 contra un doble del contrato y P18 manual en E2",
+   "estado": "Integrado",
+   "siguiente": "Ejecutar P18 con internet en E2"
+  }
+ ],
+ "versiones": [
+  {
+   "version": "v3.0",
+   "descripcion": "Línea base: entrega de la Semana 16 tal como está en el repositorio.",
+   "commit": "52b1460 (origin/main, carpeta «Semana 16»)",
+   "fecha": "2026-11-23",
+   "carpeta": "Semana 16"
+  },
+  {
+   "version": "v3.1",
+   "descripcion": "Versión final: correcciones de las incidencias INC01 a INC05.",
+   "commit": "Pendiente: se identifica por la huella del código hasta que se suba al repositorio",
+   "fecha": "2026-11-29",
+   "carpeta": "Semana 17 Evaluacion 3"
+  }
+ ],
+ "cambios_protocolo": [
+  [
+   "1.0",
+   "2026-11-29",
+   "Versión inicial (P01–P17), definida antes de la primera ejecución (RUN01).",
+   "—"
+  ],
+  [
+   "1.1",
+   "2026-11-29",
+   "Se agrega P18/CA18 por el incremento I07 (Webpay Plus). No cambia criterios ni pruebas existentes.",
+   "Ninguna: P01–P17 no dependen del cambio; P18 se ejecuta por primera vez."
+  ],
+  [
+   "1.2",
+   "2026-11-29",
+   "Se agregan P19–P22 (CA19–CA22) para llevar al frontend los flujos no críticos que solo tenían pruebas automatizadas de API. No cambia criterios existentes.",
+   "P19–P22 se ejecutan sobre v3.0 (RUN03) para tener su línea base y luego sobre v3.1."
+  ]
+ ],
+ "regla": "Una prueba distinta (Pxx) se cuenta como aprobada en una versión solo si quedó aprobada en todas sus ejecuciones y en ambos viewports de esa versión. Si en alguna quedó fallida, cuenta como fallida (si alternó, se informa además como intermitente). Si alguna quedó bloqueada y ninguna fallida, cuenta como bloqueada. Las ejecuciones de versiones distintas no se suman.",
+ "rendimiento_objetivos": [
+  {
+   "escenario": "Catálogo anónimo",
+   "objetivo_p95_ms": 500,
+   "errores_max": "0 %"
+  },
+  {
+   "escenario": "Mis pedidos (GraphQL, 3 subsistemas)",
+   "objetivo_p95_ms": 800,
+   "errores_max": "0 %"
+  },
+  {
+   "escenario": "Crear y cancelar pedido",
+   "objetivo_p95_ms": 1000,
+   "errores_max": "0 %"
+  }
+ ]
+}

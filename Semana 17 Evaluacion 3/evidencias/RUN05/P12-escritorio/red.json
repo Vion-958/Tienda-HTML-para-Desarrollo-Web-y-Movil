@@ -1,0 +1,345 @@
+[
+  {
+    "hora": "2026-11-29T19:23:41-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "cb6d6bb6a4ef43cda93e8d1cd17cd928",
+    "cabeceras_respuesta": {
+      "x-request-id": "cb6d6bb6a4ef43cda93e8d1cd17cd928",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "cb6d6bb6a4ef43cda93e8d1cd17cd928"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:23:41-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "d88eb94e76b9439b9e2d64c3fdbe97a4",
+    "cabeceras_respuesta": {
+      "x-request-id": "d88eb94e76b9439b9e2d64c3fdbe97a4",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "d88eb94e76b9439b9e2d64c3fdbe97a4"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:23:41-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 200,
+    "x_request_id": "b2823c007cd04f70aa4073b4aa7a5a54",
+    "cabeceras_respuesta": {
+      "x-request-id": "b2823c007cd04f70aa4073b4aa7a5a54",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "username": "r05eper",
+      "password": "[oculto]"
+    },
+    "respuesta": {
+      "user_id": "USR-0A305A",
+      "username": "r05eper",
+      "roles": [
+        "user"
+      ],
+      "expires_in": 1799
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:23:41-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "fa6099c820c9497fabee1d54b2a2e4eb",
+    "cabeceras_respuesta": {
+      "x-request-id": "fa6099c820c9497fabee1d54b2a2e4eb",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-0A305A",
+        "nombre": "Cliente r05eper",
+        "email": "r05eper@example.com",
+        "telefono": "+56922223333",
+        "direccion": "Av. Prueba 100",
+        "comuna": "Santiago"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:23:41-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/graphql",
+    "estado": 200,
+    "x_request_id": "1359f073675345dd98b96384567e706a",
+    "cabeceras_respuesta": {
+      "x-request-id": "1359f073675345dd98b96384567e706a",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "query": "query { misPedidos(tamano: 20) { total pedidos { id estado entrega comuna total creado metodoPago\n    items { nombre cantidad productoId producto { imagen } }\n    pago { id estado metodo } } } }",
+      "variables": {}
+    },
+    "respuesta": {
+      "data": {
+        "misPedidos": {
+          "total": 0,
+          "pedidos": []
+        }
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:23:41-03:00",
+    "origen": "navegador",
+    "metodo": "PUT",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "64d9fa1f79de4cb48e570b743ee0d335",
+    "cabeceras_respuesta": {
+      "x-request-id": "64d9fa1f79de4cb48e570b743ee0d335",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "nombre": "Cliente r05eper",
+      "email": "r05eper@example.com",
+      "telefono": "+56977776666",
+      "comuna": "Ñuñoa",
+      "direccion": "Los Aromos 45, depto 12"
+    },
+    "respuesta": {
+      "client": {
+        "user_id": "USR-0A305A",
+        "nombre": "Cliente r05eper",
+        "email": "r05eper@example.com",
+        "telefono": "+56977776666",
+        "direccion": "Los Aromos 45, depto 12",
+        "comuna": "Ñuñoa"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:23:42-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "d82d392a6efc42878731d1b45e788056",
+    "cabeceras_respuesta": {
+      "x-request-id": "d82d392a6efc42878731d1b45e788056",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-0A305A",
+      "username": "r05eper",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:23:42-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "e860c2a651ef457caa34cf33504ceb80",
+    "cabeceras_respuesta": {
+      "x-request-id": "e860c2a651ef457caa34cf33504ceb80",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-0A305A",
+      "username": "r05eper",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:23:42-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "92be692f2f1342abbf555c9596c93eab",
+    "cabeceras_respuesta": {
+      "x-request-id": "92be692f2f1342abbf555c9596c93eab",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-0A305A",
+        "nombre": "Cliente r05eper",
+        "email": "r05eper@example.com",
+        "telefono": "+56977776666",
+        "direccion": "Los Aromos 45, depto 12",
+        "comuna": "Ñuñoa"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:23:42-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/graphql",
+    "estado": 200,
+    "x_request_id": "03ddedc143b9420fa1fcd169629dbfc7",
+    "cabeceras_respuesta": {
+      "x-request-id": "03ddedc143b9420fa1fcd169629dbfc7",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "query": "query { misPedidos(tamano: 20) { total pedidos { id estado entrega comuna total creado metodoPago\n    items { nombre cantidad productoId producto { imagen } }\n    pago { id estado metodo } } } }",
+      "variables": {}
+    },
+    "respuesta": {
+      "data": {
+        "misPedidos": {
+          "total": 0,
+          "pedidos": []
+        }
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:23:42-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "1b7d75796b134adca018e83c0252c119",
+    "cabeceras_respuesta": {
+      "x-request-id": "1b7d75796b134adca018e83c0252c119",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "1b7d75796b134adca018e83c0252c119"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:23:42-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "99e7996520bd459796ba80b85ffcb31f",
+    "cabeceras_respuesta": {
+      "x-request-id": "99e7996520bd459796ba80b85ffcb31f",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "99e7996520bd459796ba80b85ffcb31f"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:23:42-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 200,
+    "x_request_id": "dfc4cec331f74d2c832bb43cbb66b1e8",
+    "cabeceras_respuesta": {
+      "x-request-id": "dfc4cec331f74d2c832bb43cbb66b1e8",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "username": "r05eper",
+      "password": "[oculto]"
+    },
+    "respuesta": {
+      "user_id": "USR-0A305A",
+      "username": "r05eper",
+      "roles": [
+        "user"
+      ],
+      "expires_in": 1799
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:23:42-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "805dd6b18f0b45ad87cfb7ee286af97c",
+    "cabeceras_respuesta": {
+      "x-request-id": "805dd6b18f0b45ad87cfb7ee286af97c",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-0A305A",
+        "nombre": "Cliente r05eper",
+        "email": "r05eper@example.com",
+        "telefono": "+56977776666",
+        "direccion": "Los Aromos 45, depto 12",
+        "comuna": "Ñuñoa"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:23:42-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/graphql",
+    "estado": 200,
+    "x_request_id": "d5b55e9f86ca4637abaad29f59324841",
+    "cabeceras_respuesta": {
+      "x-request-id": "d5b55e9f86ca4637abaad29f59324841",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "query": "query { misPedidos(tamano: 20) { total pedidos { id estado entrega comuna total creado metodoPago\n    items { nombre cantidad productoId producto { imagen } }\n    pago { id estado metodo } } } }",
+      "variables": {}
+    },
+    "respuesta": {
+      "data": {
+        "misPedidos": {
+          "total": 0,
+          "pedidos": []
+        }
+      }
+    },
+    "error": null
+  }
+]
