@@ -1,0 +1,82 @@
+{
+  "prueba": "P05",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA05",
+  "inicio": "2026-11-29T19:24:34-03:00",
+  "fin": "2026-11-29T19:24:38-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: mensaje de catálogo no disponible y ningún producto comprable mientras inventory está detenido; tras levantarlo, productos de la API. Contrato: GET /api/products 503 y luego 200.",
+  "observado": "Se cumplieron las 6 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "el catálogo termina de cargar",
+      "esperado": "estado distinto de «Cargando…»",
+      "observado": "estado distinto de «Cargando…»",
+      "ok": true
+    },
+    {
+      "criterio": "GET /api/products informa la caída",
+      "esperado": "503",
+      "observado": "503",
+      "ok": true
+    },
+    {
+      "criterio": "la interfaz informa que el catálogo no está disponible",
+      "esperado": "mensaje de no disponible",
+      "observado": "No pudimos cargar el catálogo en este momento. Intenta de nuevo en unos minutos.",
+      "ok": true
+    },
+    {
+      "criterio": "no hay productos comprables",
+      "esperado": "0",
+      "observado": "0 botones «Agregar» activos",
+      "ok": true
+    },
+    {
+      "criterio": "catálogo recuperado",
+      "esperado": "«Mostrando N de M producto(s)»",
+      "observado": "«Mostrando N de M producto(s)»",
+      "ok": true
+    },
+    {
+      "criterio": "GET /api/products vuelve a 200",
+      "esperado": "200",
+      "observado": "200",
+      "ok": true
+    }
+  ],
+  "notas": [
+    "2026-11-29T19:24:34-03:00 preparación del fallo: inventory detenido",
+    "2026-11-29T19:24:36-03:00 inventory levantado de nuevo"
+  ],
+  "evidencias": [
+    "RUN05-E148",
+    "RUN05-E149",
+    "RUN05-E150",
+    "RUN05-E151",
+    "RUN05-E152"
+  ],
+  "x_request_ids": [
+    "02d58c39ff7a438ab94487c4a5043b76",
+    "4e4f5f3095174a9a9c40bbbcb2c8074e",
+    "ab1e546e80054b6cb1dcfa5460df2088",
+    "e0dbc49c4fa249c68e3cd9584bb4e35f"
+  ],
+  "referencias": [
+    "4e4f5f3095174a9a9c40bbbcb2c8074e"
+  ],
+  "motivo": ""
+}

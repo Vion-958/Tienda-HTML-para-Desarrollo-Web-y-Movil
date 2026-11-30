@@ -1,0 +1,128 @@
+{
+  "prueba": "P21",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA21",
+  "inicio": "2026-11-29T19:22:48-03:00",
+  "fin": "2026-11-29T19:22:54-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: mensajes de agregado, actualizado y eliminado. Contrato: 401/403 sin rol. Datos: producto con 1 imagen, precio editado, activo = 0.",
+  "observado": "Se cumplieron las 8 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como ernesto",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "producto agregado",
+      "esperado": "«Producto agregado: …»",
+      "observado": "«Producto agregado: …»",
+      "ok": true
+    },
+    {
+      "criterio": "inventory guarda el producto con su imagen",
+      "esperado": "precio 7900, stock 12, 1 imagen",
+      "observado": "((7900, 12), 1)",
+      "ok": true
+    },
+    {
+      "criterio": "visible para un visitante",
+      "esperado": "Bombones prueba RUN04 movil",
+      "observado": "Bombones prueba RUN04 movil",
+      "ok": true
+    },
+    {
+      "criterio": "un visitante no puede crear productos",
+      "esperado": "401 o 403",
+      "observado": "401",
+      "ok": true
+    },
+    {
+      "criterio": "producto actualizado",
+      "esperado": "«Producto actualizado»",
+      "observado": "«Producto actualizado»",
+      "ok": true
+    },
+    {
+      "criterio": "producto eliminado",
+      "esperado": "«Producto eliminado»",
+      "observado": "«Producto eliminado»",
+      "ok": true
+    },
+    {
+      "criterio": "precio editado y baja lógica",
+      "esperado": "precio 8200, activo 0",
+      "observado": "[{'precio': 8200, 'activo': 0}]",
+      "ok": true
+    }
+  ],
+  "notas": [
+    "no se pudo leer una respuesta: TargetClosedError"
+  ],
+  "evidencias": [
+    "RUN04-E231",
+    "RUN04-E232",
+    "RUN04-E233",
+    "RUN04-E234",
+    "RUN04-E235"
+  ],
+  "x_request_ids": [
+    "165c577573df4e21808ad419106652ac",
+    "23ea6a47282141c58111e6e4e1d6e4e4",
+    "2780dd3318ff4689a48b848030b5fbb7",
+    "4f10e557a8b348e3aa7090dd14e5e4a8",
+    "4f8039fca79249a08e330cf077c80fd9",
+    "56d43781c9d44e3a9499a8618b66d7c4",
+    "6645242a4a6f4ab2a16b9282b44bb517",
+    "6b3a4ddedaed4143bcb32cad25525ea5",
+    "726f69cb9224406b8a08e5323790becc",
+    "80b0938ea9d840baa5f870a011d6b104",
+    "8700d8a4bcac49cb8119391a59124b53",
+    "9d0329548cb04633a3ce2c608fd2268a",
+    "9fce7479ca324f569487da16ea9bc181",
+    "a0e6e752b975423f9c25d557eb6ddfce",
+    "af087a5c66014862947a9661dff65401",
+    "bd41b9b900fe4c4aae342323cce9aabf",
+    "bd48cd668a764137b357778f24db6661",
+    "ccedb91724954599922ad090f6c5a4e2",
+    "cdf001dee87941d09d6e99355354dae7",
+    "dfd66505674845be82a6c10fcf085bd1",
+    "efcb6a8f7a2f48199aef3c930942a48c",
+    "febbeddc16494bc2a1477686e3150b31"
+  ],
+  "referencias": [
+    "23ea6a47282141c58111e6e4e1d6e4e4",
+    "726f69cb9224406b8a08e5323790becc",
+    "8700d8a4bcac49cb8119391a59124b53",
+    "9fce7479ca324f569487da16ea9bc181",
+    "PAY-00F321B362E8",
+    "PAY-10B7E7BA63B8",
+    "PAY-16418B93589A",
+    "PAY-466C2D1EDC18",
+    "PAY-677B820B87DD",
+    "PAY-6BCAF69A0658",
+    "PAY-6D537AC68D0C",
+    "PAY-7EC5BD947FA5",
+    "PAY-93CF5DF6518D",
+    "PAY-AD0066A7F928",
+    "PAY-C92C35A29CF2",
+    "PAY-F7B1863CB910",
+    "af087a5c66014862947a9661dff65401",
+    "bd48cd668a764137b357778f24db6661"
+  ],
+  "motivo": ""
+}

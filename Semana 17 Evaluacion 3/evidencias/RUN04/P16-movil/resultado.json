@@ -1,0 +1,100 @@
+{
+  "prueba": "P16",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA16",
+  "inicio": "2026-11-29T19:22:24-03:00",
+  "fin": "2026-11-29T19:22:28-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: mensaje comprensible y el valor escrito se conserva; luego «Datos guardados.». Contrato: 503 y luego 200.",
+  "observado": "Se cumplieron las 8 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r04mper",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "Mis datos cargado",
+      "esperado": "correo precargado",
+      "observado": "correo precargado",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje de error",
+      "esperado": "mensaje visible",
+      "observado": "mensaje visible",
+      "ok": true
+    },
+    {
+      "criterio": "PUT /api/clients/me responde 503",
+      "esperado": "503",
+      "observado": "503",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje comprensible",
+      "esperado": "explica que no se pudo guardar",
+      "observado": "El servicio clients no está disponible",
+      "ok": true
+    },
+    {
+      "criterio": "lo escrito se conserva",
+      "esperado": "+56955554444",
+      "observado": "+56955554444",
+      "ok": true
+    },
+    {
+      "criterio": "guardar funciona al volver clients",
+      "esperado": "Datos guardados.",
+      "observado": "Datos guardados.",
+      "ok": true
+    },
+    {
+      "criterio": "clients guarda el teléfono",
+      "esperado": "+56955554444",
+      "observado": "+56955554444",
+      "ok": true
+    }
+  ],
+  "notas": [
+    "2026-11-29T19:22:24-03:00 preparación del fallo: clients detenido",
+    "2026-11-29T19:22:26-03:00 clients levantado de nuevo"
+  ],
+  "evidencias": [
+    "RUN04-E205",
+    "RUN04-E206",
+    "RUN04-E207",
+    "RUN04-E208",
+    "RUN04-E209",
+    "RUN04-E210"
+  ],
+  "x_request_ids": [
+    "20e92a76d17b4e76a9fe02a4d62b93c0",
+    "44aa0640b6fc4bb990c3fe86be978c3c",
+    "68ad5aa25def484fa55f731e78b26cf8",
+    "743d4a55fc784ea4a24cf84ed0777441",
+    "9b2085942117443aba11b50ed35e9a81",
+    "d9511b00f806435396081526e1492ce3",
+    "efba5dab696f4a2d93e9e1705d4eab1b"
+  ],
+  "referencias": [
+    "44aa0640b6fc4bb990c3fe86be978c3c",
+    "743d4a55fc784ea4a24cf84ed0777441",
+    "efba5dab696f4a2d93e9e1705d4eab1b"
+  ],
+  "motivo": ""
+}

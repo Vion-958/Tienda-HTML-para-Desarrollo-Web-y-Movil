@@ -1,0 +1,35 @@
+[
+  {
+    "hora": "2026-11-29T19:23:15-03:00",
+    "descripcion": "Pagos del pedido",
+    "consulta": "SELECT id, estado, monto FROM payments.pagos WHERE pedido_id = %s ORDER BY creado",
+    "parametros": [
+      1007
+    ],
+    "filas": [
+      {
+        "id": "PAY-A91C80A814BE",
+        "estado": "rechazado",
+        "monto": 18500
+      },
+      {
+        "id": "PAY-46C3E890F72C",
+        "estado": "aprobado",
+        "monto": 18500
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T19:23:15-03:00",
+    "descripcion": "Pedido",
+    "consulta": "SELECT estado FROM orders.pedidos WHERE id = %s",
+    "parametros": [
+      1007
+    ],
+    "filas": [
+      {
+        "estado": "pagado"
+      }
+    ]
+  }
+]

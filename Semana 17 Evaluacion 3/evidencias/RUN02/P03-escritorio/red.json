@@ -1,0 +1,982 @@
+[
+  {
+    "hora": "2026-11-29T18:58:07-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "4cb9d46b7eb64ebf9539014006a5021a",
+    "cabeceras_respuesta": {
+      "x-request-id": "4cb9d46b7eb64ebf9539014006a5021a",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "4cb9d46b7eb64ebf9539014006a5021a"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:07-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "b7a36c0a7bad40c18cae1f7acbd76616",
+    "cabeceras_respuesta": {
+      "x-request-id": "b7a36c0a7bad40c18cae1f7acbd76616",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "b7a36c0a7bad40c18cae1f7acbd76616"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:07-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 200,
+    "x_request_id": "889af4eac20e4c82973b7a21e3ce1a99",
+    "cabeceras_respuesta": {
+      "x-request-id": "889af4eac20e4c82973b7a21e3ce1a99",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "username": "r02ecli",
+      "password": "[oculto]"
+    },
+    "respuesta": {
+      "user_id": "USR-CCBC4D",
+      "username": "r02ecli",
+      "roles": [
+        "user"
+      ],
+      "expires_in": 1799
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:07-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "3a0bd753045442ac860abb6fbd8eb77d",
+    "cabeceras_respuesta": {
+      "x-request-id": "3a0bd753045442ac860abb6fbd8eb77d",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-CCBC4D",
+        "nombre": "Cliente r02ecli",
+        "email": "r02ecli@example.com",
+        "telefono": "+56922223333",
+        "direccion": "Av. Prueba 100",
+        "comuna": "Providencia"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:07-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/graphql",
+    "estado": 200,
+    "x_request_id": "115538e1a1b74158a4f69184601a690d",
+    "cabeceras_respuesta": {
+      "x-request-id": "115538e1a1b74158a4f69184601a690d",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "query": "query { misPedidos(tamano: 20) { total pedidos { id estado entrega comuna total creado metodoPago\n    items { nombre cantidad productoId producto { imagen } }\n    pago { id estado metodo } } } }",
+      "variables": {}
+    },
+    "respuesta": null,
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:07-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "f7fb7d927a904906adc8f172897bedbf",
+    "cabeceras_respuesta": {
+      "x-request-id": "f7fb7d927a904906adc8f172897bedbf",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-CCBC4D",
+      "username": "r02ecli",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:07-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/products/choco-6",
+    "estado": 200,
+    "x_request_id": "b0bc7ceac5f340db83c20e864bef36b9",
+    "cabeceras_respuesta": {
+      "x-request-id": "b0bc7ceac5f340db83c20e864bef36b9",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "product": {
+        "id": "choco-6",
+        "nombre": "Torta red velvet",
+        "descripcion": "Bizcocho aterciopelado con relleno de queso crema y toque de cacao.",
+        "precio": 18500,
+        "categoria": "De leche",
+        "stock": 19,
+        "disponible": true,
+        "tags": [
+          "cumpleaños",
+          "para compartir"
+        ],
+        "imagen": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop",
+        "imagenes": [
+          "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop"
+        ],
+        "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+        "alergenos": [
+          "gluten",
+          "huevo",
+          "lácteos"
+        ]
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:07-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/products?tamano=50",
+    "estado": 200,
+    "x_request_id": "54e3d5fdc29e4177aa284bde02f8f35a",
+    "cabeceras_respuesta": {
+      "x-request-id": "54e3d5fdc29e4177aa284bde02f8f35a",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "products": [
+        {
+          "id": "choco-1",
+          "nombre": "Torta tres leches de chocolate",
+          "descripcion": "Bizcocho húmedo bañado en tres leches con cobertura de chocolate.",
+          "precio": 15800,
+          "categoria": "De leche",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "cumpleaños",
+            "para compartir"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-2",
+          "nombre": "Torta frutos del bosque",
+          "descripcion": "Bizcocho de vainilla, crema chantilly y frutos rojos frescos.",
+          "precio": 16600,
+          "categoria": "De leche",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "frutal",
+            "para compartir"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-3",
+          "nombre": "Torta de cumpleaños",
+          "descripcion": "Personalizable con mensaje y color a elección.",
+          "precio": 17900,
+          "categoria": "De leche",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "cumpleaños",
+            "para compartir",
+            "personalizable"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-4",
+          "nombre": "Caja de cupcakes surtidos",
+          "descripcion": "Chocolate, red velvet y limón. Caja de 3 unidades.",
+          "precio": 6500,
+          "categoria": "Postres",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "para regalar"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, mantequilla, azúcar, chocolate",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-5",
+          "nombre": "Brownie de chocolate 70%",
+          "descripcion": "Chocolate 70% cacao con nueces tostadas.",
+          "precio": 4200,
+          "categoria": "Amargo",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "con nueces",
+            "individual",
+            "intenso"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "chocolate 70% cacao, azúcar, manteca de cacao",
+          "alergenos": [
+            "lácteos",
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-6",
+          "nombre": "Torta red velvet",
+          "descripcion": "Bizcocho aterciopelado con relleno de queso crema y toque de cacao.",
+          "precio": 18500,
+          "categoria": "De leche",
+          "stock": 19,
+          "disponible": true,
+          "tags": [
+            "cumpleaños",
+            "para compartir"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-7",
+          "nombre": "Alfajores bañados en chocolate",
+          "descripcion": "Alfajores artesanales rellenos de manjar, bañados en chocolate con leche.",
+          "precio": 5200,
+          "categoria": "De leche",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "para regalar"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-8",
+          "nombre": "Barra chocolate amargo 85%",
+          "descripcion": "Chocolate 85% cacao de origen único, intenso y sin relleno.",
+          "precio": 4800,
+          "categoria": "Amargo",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "intenso"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "chocolate 70% cacao, azúcar, manteca de cacao",
+          "alergenos": [
+            "lácteos",
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-9",
+          "nombre": "Trufas de chocolate amargo",
+          "descripcion": "Trufas artesanales con ganache 70% cacao y cobertura amarga.",
+          "precio": 6900,
+          "categoria": "Amargo",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "intenso",
+            "para regalar"
+          ],
+          "imagen": "img/servicio-cocteles.jpg",
+          "imagenes": [
+            "img/servicio-cocteles.jpg"
+          ],
+          "ingredientes": "chocolate 70% cacao, azúcar, manteca de cacao",
+          "alergenos": [
+            "lácteos",
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-10",
+          "nombre": "Torta vegana de chocolate",
+          "descripcion": "Bizcocho 100% plant-based con ganache vegano, sin huevo ni lácteos.",
+          "precio": 19900,
+          "categoria": "Vegana",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "para compartir",
+            "sin huevo",
+            "sin lácteos"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina sin gluten, bebida vegetal, aceite, cacao, azúcar de coco",
+          "alergenos": [
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-11",
+          "nombre": "Brownie vegano sin gluten",
+          "descripcion": "Brownie húmedo con harina de almendras, sin gluten, huevo ni lácteos.",
+          "precio": 4700,
+          "categoria": "Vegana",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "sin gluten",
+            "sin huevo",
+            "sin lácteos"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina sin gluten, bebida vegetal, aceite, cacao, azúcar de coco",
+          "alergenos": []
+        },
+        {
+          "id": "choco-12",
+          "nombre": "Chocolate sin azúcar con stevia",
+          "descripcion": "Barra de chocolate endulzada con stevia, ideal para un consumo más consciente.",
+          "precio": 5500,
+          "categoria": "Sin azúcar",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "chocolate 70% cacao, stevia, eritritol",
+          "alergenos": [
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-13",
+          "nombre": "Bombones sin azúcar surtidos",
+          "descripcion": "Caja de bombones rellenos endulzados con maltitol, sin azúcar añadida.",
+          "precio": 7200,
+          "categoria": "Sin azúcar",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "para regalar"
+          ],
+          "imagen": "img/servicio-cocteles.jpg",
+          "imagenes": [
+            "img/servicio-cocteles.jpg"
+          ],
+          "ingredientes": "chocolate 70% cacao, stevia, eritritol",
+          "alergenos": [
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-14",
+          "nombre": "Caja por mayor 50 chocolates",
+          "descripcion": "Caja al por mayor con 50 chocolates surtidos, ideal para eventos y revendedores.",
+          "precio": 45000,
+          "categoria": "Por mayor",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "eventos",
+            "para regalar"
+          ],
+          "imagen": "img/servicio-regalos.png",
+          "imagenes": [
+            "img/servicio-regalos.png"
+          ],
+          "ingredientes": "",
+          "alergenos": []
+        },
+        {
+          "id": "choco-15",
+          "nombre": "Pack por mayor 100 mini brownies",
+          "descripcion": "Pack al por mayor de 100 mini brownies individuales, precio especial por volumen.",
+          "precio": 62000,
+          "categoria": "Por mayor",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "eventos",
+            "para compartir"
+          ],
+          "imagen": "img/servicio-regalos.png",
+          "imagenes": [
+            "img/servicio-regalos.png"
+          ],
+          "ingredientes": "",
+          "alergenos": []
+        }
+      ],
+      "total": 15,
+      "pagina": 1,
+      "tamano": 50
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:08-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "8f6fe038e956411881ded5f2c48a7f2b",
+    "cabeceras_respuesta": {
+      "x-request-id": "8f6fe038e956411881ded5f2c48a7f2b",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-CCBC4D",
+      "username": "r02ecli",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:08-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "8454e49010984375822f50b1158ad7c8",
+    "cabeceras_respuesta": {
+      "x-request-id": "8454e49010984375822f50b1158ad7c8",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-CCBC4D",
+      "username": "r02ecli",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:08-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "35a41228729f41eba6fae0b67637f01c",
+    "cabeceras_respuesta": {
+      "x-request-id": "35a41228729f41eba6fae0b67637f01c",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-CCBC4D",
+        "nombre": "Cliente r02ecli",
+        "email": "r02ecli@example.com",
+        "telefono": "+56922223333",
+        "direccion": "Av. Prueba 100",
+        "comuna": "Providencia"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:08-03:00",
+    "origen": "navegador",
+    "metodo": "PUT",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "84e238ea19dc41a3822b7e41e6d12391",
+    "cabeceras_respuesta": {
+      "x-request-id": "84e238ea19dc41a3822b7e41e6d12391",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "nombre": "Cliente r02ecli",
+      "email": "r02ecli@example.com",
+      "telefono": "+56922223333",
+      "direccion": "Av. Prueba 100",
+      "comuna": "Providencia"
+    },
+    "respuesta": {
+      "client": {
+        "user_id": "USR-CCBC4D",
+        "nombre": "Cliente r02ecli",
+        "email": "r02ecli@example.com",
+        "telefono": "+56922223333",
+        "direccion": "Av. Prueba 100",
+        "comuna": "Providencia"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:08-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/orders",
+    "estado": 201,
+    "x_request_id": "ccb07300aa5a4a11879618630ff96e66",
+    "cabeceras_respuesta": {
+      "x-request-id": "ccb07300aa5a4a11879618630ff96e66",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "items": [
+        {
+          "producto_id": "choco-6",
+          "cantidad": 1
+        }
+      ],
+      "entrega": "retiro",
+      "direccion": "",
+      "comuna": "",
+      "metodo_pago": "tarjeta",
+      "nota": ""
+    },
+    "respuesta": {
+      "order": {
+        "id": 1007,
+        "user_id": "USR-CCBC4D",
+        "estado": "pendiente_pago",
+        "entrega": "retiro",
+        "direccion": "",
+        "comuna": "",
+        "nota": "",
+        "metodo_pago": "tarjeta",
+        "subtotal": 18500,
+        "costo_envio": 0,
+        "total": 18500,
+        "pago_id": null,
+        "creado": "2026-11-29 21:58:08",
+        "actualizado": "2026-11-29 21:58:08",
+        "items": [
+          {
+            "producto_id": "choco-6",
+            "nombre": "Torta red velvet",
+            "precio_unitario": 18500,
+            "cantidad": 1
+          }
+        ]
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:08-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/payments",
+    "estado": 201,
+    "x_request_id": "7521c83cbb574f1cbcf4d20fa0142d45",
+    "cabeceras_respuesta": {
+      "x-request-id": "7521c83cbb574f1cbcf4d20fa0142d45",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "pedido_id": 1007
+    },
+    "respuesta": null,
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:08-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "a4d043c702594ec29fe5307ea6a851d3",
+    "cabeceras_respuesta": {
+      "x-request-id": "a4d043c702594ec29fe5307ea6a851d3",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-CCBC4D",
+      "username": "r02ecli",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:08-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "dd44a7df962e45809f010f7d1f1c2232",
+    "cabeceras_respuesta": {
+      "x-request-id": "dd44a7df962e45809f010f7d1f1c2232",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-CCBC4D",
+      "username": "r02ecli",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:08-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "561c1f038d644b3381618aba847d0959",
+    "cabeceras_respuesta": {
+      "x-request-id": "561c1f038d644b3381618aba847d0959",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-CCBC4D",
+        "nombre": "Cliente r02ecli",
+        "email": "r02ecli@example.com",
+        "telefono": "+56922223333",
+        "direccion": "Av. Prueba 100",
+        "comuna": "Providencia"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:08-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/graphql",
+    "estado": 200,
+    "x_request_id": "f919603e2f22425697631020e113d9d2",
+    "cabeceras_respuesta": {
+      "x-request-id": "f919603e2f22425697631020e113d9d2",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "query": "query { misPedidos(tamano: 20) { total pedidos { id estado entrega comuna total creado metodoPago\n    items { nombre cantidad productoId producto { imagen } }\n    pago { id estado metodo } } } }",
+      "variables": {}
+    },
+    "respuesta": {
+      "data": {
+        "misPedidos": {
+          "total": 2,
+          "pedidos": [
+            {
+              "id": 1007,
+              "estado": "pendiente_pago",
+              "entrega": "retiro",
+              "comuna": "",
+              "total": 18500,
+              "creado": "2026-11-29 21:58:08",
+              "metodoPago": "tarjeta",
+              "items": [
+                {
+                  "nombre": "Torta red velvet",
+                  "cantidad": 1,
+                  "productoId": "choco-6",
+                  "producto": {
+                    "imagen": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop"
+                  }
+                }
+              ],
+              "pago": {
+                "id": "PAY-66DF01108069",
+                "estado": "rechazado",
+                "metodo": "tarjeta"
+              }
+            },
+            {
+              "id": 1004,
+              "estado": "pagado",
+              "entrega": "retiro",
+              "comuna": "",
+              "total": 18500,
+              "creado": "2026-11-29 21:57:59",
+              "metodoPago": "tarjeta",
+              "items": [
+                {
+                  "nombre": "Torta red velvet",
+                  "cantidad": 1,
+                  "productoId": "choco-6",
+                  "producto": {
+                    "imagen": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop"
+                  }
+                }
+              ],
+              "pago": {
+                "id": "PAY-DBD9E78BD2D5",
+                "estado": "aprobado",
+                "metodo": "tarjeta"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:09-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/payments",
+    "estado": 201,
+    "x_request_id": "a721fd0e0ec5493eb296072351831e91",
+    "cabeceras_respuesta": {
+      "x-request-id": "a721fd0e0ec5493eb296072351831e91",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "pedido_id": 1007
+    },
+    "respuesta": null,
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:09-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "659d6f1c10dc4aa49ada9ff33a6012d5",
+    "cabeceras_respuesta": {
+      "x-request-id": "659d6f1c10dc4aa49ada9ff33a6012d5",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-CCBC4D",
+      "username": "r02ecli",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:09-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "5160da55dd814b56b3d86edcb0ac5d07",
+    "cabeceras_respuesta": {
+      "x-request-id": "5160da55dd814b56b3d86edcb0ac5d07",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-CCBC4D",
+      "username": "r02ecli",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:09-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "8a02ce89ec1f41459d84f05bd76116cf",
+    "cabeceras_respuesta": {
+      "x-request-id": "8a02ce89ec1f41459d84f05bd76116cf",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-CCBC4D",
+        "nombre": "Cliente r02ecli",
+        "email": "r02ecli@example.com",
+        "telefono": "+56922223333",
+        "direccion": "Av. Prueba 100",
+        "comuna": "Providencia"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:58:09-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/graphql",
+    "estado": 200,
+    "x_request_id": "3832da244a8d40d5bb49a920ee69b819",
+    "cabeceras_respuesta": {
+      "x-request-id": "3832da244a8d40d5bb49a920ee69b819",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "query": "query { misPedidos(tamano: 20) { total pedidos { id estado entrega comuna total creado metodoPago\n    items { nombre cantidad productoId producto { imagen } }\n    pago { id estado metodo } } } }",
+      "variables": {}
+    },
+    "respuesta": {
+      "data": {
+        "misPedidos": {
+          "total": 2,
+          "pedidos": [
+            {
+              "id": 1007,
+              "estado": "pagado",
+              "entrega": "retiro",
+              "comuna": "",
+              "total": 18500,
+              "creado": "2026-11-29 21:58:08",
+              "metodoPago": "tarjeta",
+              "items": [
+                {
+                  "nombre": "Torta red velvet",
+                  "cantidad": 1,
+                  "productoId": "choco-6",
+                  "producto": {
+                    "imagen": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop"
+                  }
+                }
+              ],
+              "pago": {
+                "id": "PAY-DA6BD532E766",
+                "estado": "aprobado",
+                "metodo": "tarjeta"
+              }
+            },
+            {
+              "id": 1004,
+              "estado": "pagado",
+              "entrega": "retiro",
+              "comuna": "",
+              "total": 18500,
+              "creado": "2026-11-29 21:57:59",
+              "metodoPago": "tarjeta",
+              "items": [
+                {
+                  "nombre": "Torta red velvet",
+                  "cantidad": 1,
+                  "productoId": "choco-6",
+                  "producto": {
+                    "imagen": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop"
+                  }
+                }
+              ],
+              "pago": {
+                "id": "PAY-DBD9E78BD2D5",
+                "estado": "aprobado",
+                "metodo": "tarjeta"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "error": null
+  }
+]

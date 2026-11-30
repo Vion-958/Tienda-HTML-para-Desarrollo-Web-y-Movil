@@ -1,0 +1,74 @@
+{
+  "prueba": "P15",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA15",
+  "inicio": "2026-11-29T18:58:45-03:00",
+  "fin": "2026-11-29T18:58:47-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: sin secciones de admin. Contrato: 403. Datos: 1003 sin cambios.",
+  "observado": "Se cumplieron las 5 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como ana",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "sin secciones de administración",
+      "esperado": "ocultas",
+      "observado": "ocultas",
+      "ok": true
+    },
+    {
+      "criterio": "GET /api/admin/orders: 403",
+      "esperado": "403",
+      "observado": "403",
+      "ok": true
+    },
+    {
+      "criterio": "PATCH estado de 1003: 403",
+      "esperado": "403",
+      "observado": "403",
+      "ok": true
+    },
+    {
+      "criterio": "1003 sin cambios",
+      "esperado": "[{'estado': 'pendiente_pago', 'actualizado': '2026-11-29 21:57:54'}]",
+      "observado": "[{'estado': 'pendiente_pago', 'actualizado': '2026-11-29 21:57:54'}]",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN02-E080",
+    "RUN02-E081",
+    "RUN02-E082",
+    "RUN02-E083",
+    "RUN02-E084"
+  ],
+  "x_request_ids": [
+    "01ae89642fe940f9a7036312cb297dd3",
+    "229e1ef16e30444eb7613344832bc7ed",
+    "40ad363a6b8e47b5bc9770e162dfe9ae",
+    "78ee342075f242c2aca278a41a2da505",
+    "f2a0a208978f4b33b5c77a8e7d3a34d0",
+    "f4605c48f3004d3b9b97ede5d7fb347d",
+    "fc36aaedfb9c48e2bd4508e4122f6b7b"
+  ],
+  "referencias": [
+    "229e1ef16e30444eb7613344832bc7ed",
+    "78ee342075f242c2aca278a41a2da505",
+    "fc36aaedfb9c48e2bd4508e4122f6b7b"
+  ],
+  "motivo": ""
+}

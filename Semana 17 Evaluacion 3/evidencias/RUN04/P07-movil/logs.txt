@@ -1,0 +1,53 @@
+[gateway] 2026-11-29 19:20:46,202 gateway rid=9ac59f124c294389bfcc275673d784c5 pide validacion de la sesion a Auth Service (POST /introspect)
+[auth] 2026-11-29 19:20:46,204 auth rid=9ac59f124c294389bfcc275673d784c5 Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 19:20:46,205 auth rid=9ac59f124c294389bfcc275673d784c5 BD postgres auth: SELECT sesiones (1 filas)
+[auth] 2026-11-29 19:20:46,205 auth rid=9ac59f124c294389bfcc275673d784c5 autorizacion: sesion valida usuario=ana (USR-001) roles=user
+[auth] 2026-11-29 19:20:46,206 auth rid=9ac59f124c294389bfcc275673d784c5 caller=gateway POST /introspect -> 200 3ms
+[gateway] 2026-11-29 19:20:46,207 gateway rid=9ac59f124c294389bfcc275673d784c5 Auth Service: sesion valida user=USR-001 roles=user
+[gateway] 2026-11-29 19:20:46,207 gateway rid=9ac59f124c294389bfcc275673d784c5 enruta a orders POST /orders/1001/cancel con la credencial token_orders de Vault secret/gateway v1
+[orders] 2026-11-29 19:20:46,209 orders rid=9ac59f124c294389bfcc275673d784c5 Vault secret/orders v1: credencial de gateway verificada -> permitido
+[orders] 2026-11-29 19:20:46,210 orders rid=9ac59f124c294389bfcc275673d784c5 BD postgres orders: SELECT pedidos (1 filas)
+[orders] 2026-11-29 19:20:46,211 orders rid=9ac59f124c294389bfcc275673d784c5 caller=gateway POST /orders/1001/cancel -> 409 2ms
+[gateway] 2026-11-29 19:20:46,212 gateway rid=9ac59f124c294389bfcc275673d784c5 user=USR-001 ruta=S10 POST /api/orders/1001/cancel -> 409 5ms
+[auth] 2026-11-29 19:21:57,435 auth rid=f8a463a221a04394a21b3a2ed8f02b28 Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 19:21:57,437 auth rid=f8a463a221a04394a21b3a2ed8f02b28 BD postgres auth: SELECT usuarios (1 filas)
+[auth] 2026-11-29 19:21:57,474 auth rid=f8a463a221a04394a21b3a2ed8f02b28 BD postgres auth: DELETE sesiones (0 filas)
+[auth] 2026-11-29 19:21:57,475 auth rid=f8a463a221a04394a21b3a2ed8f02b28 BD postgres auth: INSERT sesiones (1 filas)
+[auth] 2026-11-29 19:21:57,477 auth rid=f8a463a221a04394a21b3a2ed8f02b28 autenticacion: usuario ana (USR-001) inicio sesion, roles=user
+[auth] 2026-11-29 19:21:57,478 auth rid=f8a463a221a04394a21b3a2ed8f02b28 caller=gateway POST /login -> 200 44ms
+[gateway] 2026-11-29 19:21:57,479 gateway rid=f8a463a221a04394a21b3a2ed8f02b28 login ok user=USR-001
+[gateway] 2026-11-29 19:21:57,486 gateway rid=165c053543954dc2bc4e870d99e5194c pide validacion de la sesion a Auth Service (POST /introspect)
+[gateway] 2026-11-29 19:21:57,487 gateway rid=f38a478f6fb340c0bc3a3206d60919d2 pide validacion de la sesion a Auth Service (POST /introspect)
+[auth] 2026-11-29 19:21:57,492 auth rid=f38a478f6fb340c0bc3a3206d60919d2 Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 19:21:57,492 auth rid=165c053543954dc2bc4e870d99e5194c Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 19:21:57,493 auth rid=f38a478f6fb340c0bc3a3206d60919d2 BD postgres auth: SELECT sesiones (1 filas)
+[auth] 2026-11-29 19:21:57,493 auth rid=f38a478f6fb340c0bc3a3206d60919d2 autorizacion: sesion valida usuario=ana (USR-001) roles=user
+[auth] 2026-11-29 19:21:57,493 auth rid=f38a478f6fb340c0bc3a3206d60919d2 caller=gateway POST /introspect -> 200 2ms
+[gateway] 2026-11-29 19:21:57,494 gateway rid=f38a478f6fb340c0bc3a3206d60919d2 Auth Service: sesion valida user=USR-001 roles=user
+[gateway] 2026-11-29 19:21:57,495 gateway rid=f38a478f6fb340c0bc3a3206d60919d2 enruta a clients GET /clients/me con la credencial token_clients de Vault secret/gateway v1
+[auth] 2026-11-29 19:21:57,496 auth rid=165c053543954dc2bc4e870d99e5194c BD postgres auth: SELECT sesiones (1 filas)
+[auth] 2026-11-29 19:21:57,496 auth rid=165c053543954dc2bc4e870d99e5194c autorizacion: sesion valida usuario=ana (USR-001) roles=user
+[auth] 2026-11-29 19:21:57,496 auth rid=165c053543954dc2bc4e870d99e5194c caller=gateway POST /introspect -> 200 8ms
+[gateway] 2026-11-29 19:21:57,497 gateway rid=165c053543954dc2bc4e870d99e5194c Auth Service: sesion valida user=USR-001 roles=user
+[gateway] 2026-11-29 19:21:57,497 gateway rid=165c053543954dc2bc4e870d99e5194c enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+[clients] 2026-11-29 19:21:57,497 clients rid=f38a478f6fb340c0bc3a3206d60919d2 Vault secret/clients v1: credencial de gateway verificada -> permitido
+[clients] 2026-11-29 19:21:57,498 clients rid=f38a478f6fb340c0bc3a3206d60919d2 BD postgres clients: SELECT clientes (1 filas)
+[clients] 2026-11-29 19:21:57,498 clients rid=f38a478f6fb340c0bc3a3206d60919d2 caller=gateway GET /clients/me -> 200 2ms
+[graphql] 2026-11-29 19:21:57,499 graphql rid=165c053543954dc2bc4e870d99e5194c Vault secret/graphql v1: credencial de gateway verificada -> permitido
+[gateway] 2026-11-29 19:21:57,500 gateway rid=f38a478f6fb340c0bc3a3206d60919d2 user=USR-001 ruta=S13 GET /api/clients/me -> 200 6ms
+[orders] 2026-11-29 19:21:57,510 orders rid=165c053543954dc2bc4e870d99e5194c Vault secret/orders v1: credencial de graphql verificada -> permitido
+[orders] 2026-11-29 19:21:57,512 orders rid=165c053543954dc2bc4e870d99e5194c BD postgres orders: SELECT pedidos (1 filas)
+[orders] 2026-11-29 19:21:57,512 orders rid=165c053543954dc2bc4e870d99e5194c BD postgres orders: SELECT pedidos (2 filas)
+[orders] 2026-11-29 19:21:57,512 orders rid=165c053543954dc2bc4e870d99e5194c BD postgres orders: SELECT pedido_items (1 filas)
+[orders] 2026-11-29 19:21:57,513 orders rid=165c053543954dc2bc4e870d99e5194c BD postgres orders: SELECT pedido_items (1 filas)
+[orders] 2026-11-29 19:21:57,513 orders rid=165c053543954dc2bc4e870d99e5194c caller=graphql GET /orders -> 200 3ms
+[payments] 2026-11-29 19:21:57,517 payments rid=165c053543954dc2bc4e870d99e5194c Vault secret/payments v1: credencial de graphql verificada -> permitido
+[inventory] 2026-11-29 19:21:57,519 inventory rid=165c053543954dc2bc4e870d99e5194c Vault secret/inventory v1: credencial de graphql verificada -> permitido
+[payments] 2026-11-29 19:21:57,520 payments rid=165c053543954dc2bc4e870d99e5194c BD postgres payments: SELECT pagos (1 filas)
+[payments] 2026-11-29 19:21:57,521 payments rid=165c053543954dc2bc4e870d99e5194c caller=graphql GET /internal/payments -> 200 3ms
+[inventory] 2026-11-29 19:21:57,523 inventory rid=165c053543954dc2bc4e870d99e5194c BD postgres inventory: SELECT productos (2 filas)
+[inventory] 2026-11-29 19:21:57,524 inventory rid=165c053543954dc2bc4e870d99e5194c BD postgres inventory: SELECT producto_tags (4 filas)
+[inventory] 2026-11-29 19:21:57,527 inventory rid=165c053543954dc2bc4e870d99e5194c BD postgres inventory: SELECT imagenes (2 filas)
+[inventory] 2026-11-29 19:21:57,527 inventory rid=165c053543954dc2bc4e870d99e5194c caller=graphql GET /internal/products -> 200 10ms
+[graphql] 2026-11-29 19:21:57,529 graphql rid=165c053543954dc2bc4e870d99e5194c caller=gateway POST /graphql -> 200 30ms
+[gateway] 2026-11-29 19:21:57,532 gateway rid=165c053543954dc2bc4e870d99e5194c user=USR-001 ruta=S19 POST /api/graphql -> 200 35ms

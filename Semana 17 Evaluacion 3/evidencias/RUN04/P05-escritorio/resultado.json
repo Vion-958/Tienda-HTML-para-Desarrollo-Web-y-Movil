@@ -1,0 +1,78 @@
+{
+  "prueba": "P05",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA05",
+  "inicio": "2026-11-29T19:20:33-03:00",
+  "fin": "2026-11-29T19:20:36-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: mensaje de catálogo no disponible y ningún producto comprable mientras inventory está detenido; tras levantarlo, productos de la API. Contrato: GET /api/products 503 y luego 200.",
+  "observado": "Se cumplieron las 6 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "el catálogo termina de cargar",
+      "esperado": "estado distinto de «Cargando…»",
+      "observado": "estado distinto de «Cargando…»",
+      "ok": true
+    },
+    {
+      "criterio": "GET /api/products informa la caída",
+      "esperado": "503",
+      "observado": "503",
+      "ok": true
+    },
+    {
+      "criterio": "la interfaz informa que el catálogo no está disponible",
+      "esperado": "mensaje de no disponible",
+      "observado": "No pudimos cargar el catálogo en este momento. Intenta de nuevo en unos minutos.",
+      "ok": true
+    },
+    {
+      "criterio": "no hay productos comprables",
+      "esperado": "0",
+      "observado": "0 botones «Agregar» activos",
+      "ok": true
+    },
+    {
+      "criterio": "catálogo recuperado",
+      "esperado": "«Mostrando N de M producto(s)»",
+      "observado": "«Mostrando N de M producto(s)»",
+      "ok": true
+    },
+    {
+      "criterio": "GET /api/products vuelve a 200",
+      "esperado": "200",
+      "observado": "200",
+      "ok": true
+    }
+  ],
+  "notas": [
+    "2026-11-29T19:20:33-03:00 preparación del fallo: inventory detenido",
+    "2026-11-29T19:20:34-03:00 inventory levantado de nuevo"
+  ],
+  "evidencias": [
+    "RUN04-E028",
+    "RUN04-E029",
+    "RUN04-E030",
+    "RUN04-E031",
+    "RUN04-E032"
+  ],
+  "x_request_ids": [
+    "29cb44a51a184aec8fe6e537e2ee1f06",
+    "6f9066f9e71d4b6e860c83c037be2758",
+    "87d1e296f6784f299acd1f892481e32c",
+    "f298346b013343bbbd96861a98921ad8"
+  ],
+  "referencias": [
+    "87d1e296f6784f299acd1f892481e32c"
+  ],
+  "motivo": ""
+}

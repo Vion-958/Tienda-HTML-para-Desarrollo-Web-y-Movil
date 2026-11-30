@@ -1,0 +1,50 @@
+[
+  {
+    "hora": "2026-11-29T18:59:13-03:00",
+    "descripcion": "Pedidos visibles de USR-16F2C8",
+    "consulta": "SELECT count(*) AS n FROM orders.pedidos WHERE user_id = %s AND estado NOT IN ('creando', 'fallido')",
+    "parametros": [
+      "USR-16F2C8"
+    ],
+    "filas": [
+      {
+        "n": 2
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T18:59:13-03:00",
+    "descripcion": "Reservas activas de choco-5 antes",
+    "consulta": "SELECT count(*) AS n FROM inventory.reservas WHERE producto_id = 'choco-5' AND estado <> 'liberada'",
+    "parametros": [],
+    "filas": [
+      {
+        "n": 3
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T18:59:14-03:00",
+    "descripcion": "Pedidos visibles de USR-16F2C8",
+    "consulta": "SELECT count(*) AS n FROM orders.pedidos WHERE user_id = %s AND estado NOT IN ('creando', 'fallido')",
+    "parametros": [
+      "USR-16F2C8"
+    ],
+    "filas": [
+      {
+        "n": 4
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T18:59:14-03:00",
+    "descripcion": "Reservas activas de choco-5 después",
+    "consulta": "SELECT count(*) AS n FROM inventory.reservas WHERE producto_id = 'choco-5' AND estado <> 'liberada'",
+    "parametros": [],
+    "filas": [
+      {
+        "n": 5
+      }
+    ]
+  }
+]

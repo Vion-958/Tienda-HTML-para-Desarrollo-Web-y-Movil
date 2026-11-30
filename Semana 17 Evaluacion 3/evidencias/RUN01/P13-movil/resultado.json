@@ -1,0 +1,82 @@
+{
+  "prueba": "P13",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA13",
+  "inicio": "2026-11-29T18:57:28-03:00",
+  "fin": "2026-11-29T18:57:30-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: mensaje de correo en uso. Contrato: 409. Datos: fila del usuario de prueba sin cambios.",
+  "observado": "Se cumplieron las 6 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r01mper",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "Mis datos cargado",
+      "esperado": "correo precargado",
+      "observado": "correo precargado",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje de error",
+      "esperado": "mensaje distinto de «Datos guardados.»",
+      "observado": "mensaje distinto de «Datos guardados.»",
+      "ok": true
+    },
+    {
+      "criterio": "PUT /api/clients/me responde 409",
+      "esperado": "409",
+      "observado": "409",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje comprensible",
+      "esperado": "menciona el correo",
+      "observado": "Ese correo ya está registrado",
+      "ok": true
+    },
+    {
+      "criterio": "perfil sin cambios",
+      "esperado": "{'nombre': 'Cliente r01mper', 'email': 'r01mper@example.com', 'telefono': '+56977776666', 'direccion': 'Los Aromos 45, depto 12', 'comuna': 'Ñuñoa'}",
+      "observado": "{'nombre': 'Cliente r01mper', 'email': 'r01mper@example.com', 'telefono': '+56977776666', 'direccion': 'Los Aromos 45, depto 12', 'comuna': 'Ñuñoa'}",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN01-E167",
+    "RUN01-E168",
+    "RUN01-E169",
+    "RUN01-E170",
+    "RUN01-E171"
+  ],
+  "x_request_ids": [
+    "0f88c34d4be94d84843fc1d782c5f485",
+    "85c617ef13334258b9c663f48dd9e24c",
+    "c9cd18e5ac354118934cb5ac18f4bc63",
+    "d5637321e57e4b82bb1d11ea97ced28f",
+    "f45f815628fb4c379630981b435de405",
+    "fb4226790ee04b2bae22f1a259d5f125"
+  ],
+  "referencias": [
+    "0f88c34d4be94d84843fc1d782c5f485",
+    "fb4226790ee04b2bae22f1a259d5f125"
+  ],
+  "motivo": ""
+}

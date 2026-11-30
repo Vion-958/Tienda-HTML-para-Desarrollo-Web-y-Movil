@@ -1,0 +1,96 @@
+{
+  "prueba": "P16",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA16",
+  "inicio": "2026-11-29T18:56:22-03:00",
+  "fin": "2026-11-29T18:56:25-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: mensaje comprensible y el valor escrito se conserva; luego «Datos guardados.». Contrato: 503 y luego 200.",
+  "observado": "Se cumplieron las 8 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r01eper",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "Mis datos cargado",
+      "esperado": "correo precargado",
+      "observado": "correo precargado",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje de error",
+      "esperado": "mensaje visible",
+      "observado": "mensaje visible",
+      "ok": true
+    },
+    {
+      "criterio": "PUT /api/clients/me responde 503",
+      "esperado": "503",
+      "observado": "503",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje comprensible",
+      "esperado": "explica que no se pudo guardar",
+      "observado": "El servicio clients no está disponible",
+      "ok": true
+    },
+    {
+      "criterio": "lo escrito se conserva",
+      "esperado": "+56955554444",
+      "observado": "+56955554444",
+      "ok": true
+    },
+    {
+      "criterio": "guardar funciona al volver clients",
+      "esperado": "Datos guardados.",
+      "observado": "Datos guardados.",
+      "ok": true
+    },
+    {
+      "criterio": "clients guarda el teléfono",
+      "esperado": "+56955554444",
+      "observado": "+56955554444",
+      "ok": true
+    }
+  ],
+  "notas": [
+    "2026-11-29T18:56:23-03:00 preparación del fallo: clients detenido",
+    "2026-11-29T18:56:24-03:00 clients levantado de nuevo"
+  ],
+  "evidencias": [
+    "RUN01-E085",
+    "RUN01-E086",
+    "RUN01-E087",
+    "RUN01-E088",
+    "RUN01-E089",
+    "RUN01-E090"
+  ],
+  "x_request_ids": [
+    "5efcd9a49920422ca8749e763e770a48",
+    "837c399a4d2f4fb19223d0b8d59722d1",
+    "97c332b5718449709efe6e7c21c16a1f",
+    "b6d0d5721746426990038251a19c4242",
+    "ca3f1253bccb46c384bef3816cbfd581",
+    "dab68069131e4a9fb68204e013ed325a",
+    "df2bd68da4c04ab9b7c749b43d231ef7"
+  ],
+  "referencias": [
+    "837c399a4d2f4fb19223d0b8d59722d1",
+    "dab68069131e4a9fb68204e013ed325a",
+    "df2bd68da4c04ab9b7c749b43d231ef7"
+  ],
+  "motivo": ""
+}

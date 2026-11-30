@@ -1,0 +1,38 @@
+[
+  {
+    "hora": "2026-11-29T19:21:16-03:00",
+    "descripcion": "Solicitudes en clients",
+    "consulta": "SELECT id, tipo, email, estado FROM clients.solicitudes WHERE id IN (%s, %s) ORDER BY id",
+    "parametros": [
+      2,
+      3
+    ],
+    "filas": [
+      {
+        "id": 2,
+        "tipo": "cotizacion",
+        "email": "cotiza@example.com",
+        "estado": "nueva"
+      },
+      {
+        "id": 3,
+        "tipo": "contacto",
+        "email": "contacto@example.com",
+        "estado": "nueva"
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T19:21:17-03:00",
+    "descripcion": "Estado de la cotización",
+    "consulta": "SELECT estado FROM clients.solicitudes WHERE id = %s",
+    "parametros": [
+      2
+    ],
+    "filas": [
+      {
+        "estado": "respondida"
+      }
+    ]
+  }
+]

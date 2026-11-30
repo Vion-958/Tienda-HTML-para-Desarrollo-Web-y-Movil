@@ -1,0 +1,741 @@
+[
+  {
+    "hora": "2026-11-29T19:20:36-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "bd494aaf1fa2465fbf1c2a55af43bfbe",
+    "cabeceras_respuesta": {
+      "x-request-id": "bd494aaf1fa2465fbf1c2a55af43bfbe",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "bd494aaf1fa2465fbf1c2a55af43bfbe"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:20:36-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "ede18e54a32b4131b7f5c7e9fdefefbe",
+    "cabeceras_respuesta": {
+      "x-request-id": "ede18e54a32b4131b7f5c7e9fdefefbe",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "ede18e54a32b4131b7f5c7e9fdefefbe"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:20:36-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 200,
+    "x_request_id": "ccba31dcf19b4d1ea614bcd263d470e8",
+    "cabeceras_respuesta": {
+      "x-request-id": "ccba31dcf19b4d1ea614bcd263d470e8",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "username": "r04ecli",
+      "password": "[oculto]"
+    },
+    "respuesta": {
+      "user_id": "USR-DDC442",
+      "username": "r04ecli",
+      "roles": [
+        "user"
+      ],
+      "expires_in": 1799
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:20:36-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "0667a2126e9647a2a9e5f98e37500734",
+    "cabeceras_respuesta": {
+      "x-request-id": "0667a2126e9647a2a9e5f98e37500734",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-DDC442",
+        "nombre": "Cliente r04ecli",
+        "email": "r04ecli@example.com",
+        "telefono": "+56922223333",
+        "direccion": "Av. Prueba 100",
+        "comuna": "Providencia"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:20:37-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "0af6bfe437ab419894fd4f17dccdce26",
+    "cabeceras_respuesta": {
+      "x-request-id": "0af6bfe437ab419894fd4f17dccdce26",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-DDC442",
+      "username": "r04ecli",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:20:37-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/products/choco-7",
+    "estado": 200,
+    "x_request_id": "8d0386e9ac344e519ca266f453ccc89d",
+    "cabeceras_respuesta": {
+      "x-request-id": "8d0386e9ac344e519ca266f453ccc89d",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "product": {
+        "id": "choco-7",
+        "nombre": "Alfajores bañados en chocolate",
+        "descripcion": "Alfajores artesanales rellenos de manjar, bañados en chocolate con leche.",
+        "precio": 5200,
+        "categoria": "De leche",
+        "stock": 20,
+        "disponible": true,
+        "tags": [
+          "individual",
+          "para regalar"
+        ],
+        "imagen": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop",
+        "imagenes": [
+          "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop"
+        ],
+        "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+        "alergenos": [
+          "gluten",
+          "huevo",
+          "lácteos"
+        ]
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:20:37-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/products?tamano=50",
+    "estado": 200,
+    "x_request_id": "a758069e0fbe4e3bbd8ccc092f5abee7",
+    "cabeceras_respuesta": {
+      "x-request-id": "a758069e0fbe4e3bbd8ccc092f5abee7",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "products": [
+        {
+          "id": "choco-1",
+          "nombre": "Torta tres leches de chocolate",
+          "descripcion": "Bizcocho húmedo bañado en tres leches con cobertura de chocolate.",
+          "precio": 15800,
+          "categoria": "De leche",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "cumpleaños",
+            "para compartir"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-2",
+          "nombre": "Torta frutos del bosque",
+          "descripcion": "Bizcocho de vainilla, crema chantilly y frutos rojos frescos.",
+          "precio": 16600,
+          "categoria": "De leche",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "frutal",
+            "para compartir"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-3",
+          "nombre": "Torta de cumpleaños",
+          "descripcion": "Personalizable con mensaje y color a elección.",
+          "precio": 17900,
+          "categoria": "De leche",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "cumpleaños",
+            "para compartir",
+            "personalizable"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-4",
+          "nombre": "Caja de cupcakes surtidos",
+          "descripcion": "Chocolate, red velvet y limón. Caja de 3 unidades.",
+          "precio": 6500,
+          "categoria": "Postres",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "para regalar"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, mantequilla, azúcar, chocolate",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-5",
+          "nombre": "Brownie de chocolate 70%",
+          "descripcion": "Chocolate 70% cacao con nueces tostadas.",
+          "precio": 4200,
+          "categoria": "Amargo",
+          "stock": 19,
+          "disponible": true,
+          "tags": [
+            "con nueces",
+            "individual",
+            "intenso"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "chocolate 70% cacao, azúcar, manteca de cacao",
+          "alergenos": [
+            "lácteos",
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-6",
+          "nombre": "Torta red velvet",
+          "descripcion": "Bizcocho aterciopelado con relleno de queso crema y toque de cacao.",
+          "precio": 18500,
+          "categoria": "De leche",
+          "stock": 18,
+          "disponible": true,
+          "tags": [
+            "cumpleaños",
+            "para compartir"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-7",
+          "nombre": "Alfajores bañados en chocolate",
+          "descripcion": "Alfajores artesanales rellenos de manjar, bañados en chocolate con leche.",
+          "precio": 5200,
+          "categoria": "De leche",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "para regalar"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina, huevo, leche, mantequilla, azúcar, chocolate de leche",
+          "alergenos": [
+            "gluten",
+            "huevo",
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-8",
+          "nombre": "Barra chocolate amargo 85%",
+          "descripcion": "Chocolate 85% cacao de origen único, intenso y sin relleno.",
+          "precio": 4800,
+          "categoria": "Amargo",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "intenso"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "chocolate 70% cacao, azúcar, manteca de cacao",
+          "alergenos": [
+            "lácteos",
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-9",
+          "nombre": "Trufas de chocolate amargo",
+          "descripcion": "Trufas artesanales con ganache 70% cacao y cobertura amarga.",
+          "precio": 6900,
+          "categoria": "Amargo",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "intenso",
+            "para regalar"
+          ],
+          "imagen": "img/servicio-cocteles.jpg",
+          "imagenes": [
+            "img/servicio-cocteles.jpg"
+          ],
+          "ingredientes": "chocolate 70% cacao, azúcar, manteca de cacao",
+          "alergenos": [
+            "lácteos",
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-10",
+          "nombre": "Torta vegana de chocolate",
+          "descripcion": "Bizcocho 100% plant-based con ganache vegano, sin huevo ni lácteos.",
+          "precio": 19900,
+          "categoria": "Vegana",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "para compartir",
+            "sin huevo",
+            "sin lácteos"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina sin gluten, bebida vegetal, aceite, cacao, azúcar de coco",
+          "alergenos": [
+            "soya"
+          ]
+        },
+        {
+          "id": "choco-11",
+          "nombre": "Brownie vegano sin gluten",
+          "descripcion": "Brownie húmedo con harina de almendras, sin gluten, huevo ni lácteos.",
+          "precio": 4700,
+          "categoria": "Vegana",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual",
+            "sin gluten",
+            "sin huevo",
+            "sin lácteos"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "harina sin gluten, bebida vegetal, aceite, cacao, azúcar de coco",
+          "alergenos": []
+        },
+        {
+          "id": "choco-12",
+          "nombre": "Chocolate sin azúcar con stevia",
+          "descripcion": "Barra de chocolate endulzada con stevia, ideal para un consumo más consciente.",
+          "precio": 5500,
+          "categoria": "Sin azúcar",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "individual"
+          ],
+          "imagen": "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop",
+          "imagenes": [
+            "https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=500&auto=format&fit=crop"
+          ],
+          "ingredientes": "chocolate 70% cacao, stevia, eritritol",
+          "alergenos": [
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-13",
+          "nombre": "Bombones sin azúcar surtidos",
+          "descripcion": "Caja de bombones rellenos endulzados con maltitol, sin azúcar añadida.",
+          "precio": 7200,
+          "categoria": "Sin azúcar",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "para regalar"
+          ],
+          "imagen": "img/servicio-cocteles.jpg",
+          "imagenes": [
+            "img/servicio-cocteles.jpg"
+          ],
+          "ingredientes": "chocolate 70% cacao, stevia, eritritol",
+          "alergenos": [
+            "lácteos"
+          ]
+        },
+        {
+          "id": "choco-14",
+          "nombre": "Caja por mayor 50 chocolates",
+          "descripcion": "Caja al por mayor con 50 chocolates surtidos, ideal para eventos y revendedores.",
+          "precio": 45000,
+          "categoria": "Por mayor",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "eventos",
+            "para regalar"
+          ],
+          "imagen": "img/servicio-regalos.png",
+          "imagenes": [
+            "img/servicio-regalos.png"
+          ],
+          "ingredientes": "",
+          "alergenos": []
+        },
+        {
+          "id": "choco-15",
+          "nombre": "Pack por mayor 100 mini brownies",
+          "descripcion": "Pack al por mayor de 100 mini brownies individuales, precio especial por volumen.",
+          "precio": 62000,
+          "categoria": "Por mayor",
+          "stock": 20,
+          "disponible": true,
+          "tags": [
+            "eventos",
+            "para compartir"
+          ],
+          "imagen": "img/servicio-regalos.png",
+          "imagenes": [
+            "img/servicio-regalos.png"
+          ],
+          "ingredientes": "",
+          "alergenos": []
+        }
+      ],
+      "total": 15,
+      "pagina": 1,
+      "tamano": 50
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:20:37-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "f279d83a1626444e9187b2bb8d9f8c04",
+    "cabeceras_respuesta": {
+      "x-request-id": "f279d83a1626444e9187b2bb8d9f8c04",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-DDC442",
+      "username": "r04ecli",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:20:37-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 200,
+    "x_request_id": "e73affb3ac4a4e4e9e073b3d693178ac",
+    "cabeceras_respuesta": {
+      "x-request-id": "e73affb3ac4a4e4e9e073b3d693178ac",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "user_id": "USR-DDC442",
+      "username": "r04ecli",
+      "roles": [
+        "user"
+      ],
+      "expires_in": null
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:20:37-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "efbe3f509aba426bb8cf120c3d7869d4",
+    "cabeceras_respuesta": {
+      "x-request-id": "efbe3f509aba426bb8cf120c3d7869d4",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-DDC442",
+        "nombre": "Cliente r04ecli",
+        "email": "r04ecli@example.com",
+        "telefono": "+56922223333",
+        "direccion": "Av. Prueba 100",
+        "comuna": "Providencia"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:20:38-03:00",
+    "origen": "navegador",
+    "metodo": "PUT",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "11a68ae733e241b6a39d4c2cfe039766",
+    "cabeceras_respuesta": {
+      "x-request-id": "11a68ae733e241b6a39d4c2cfe039766",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "nombre": "Cliente r04ecli",
+      "email": "r04ecli@example.com",
+      "telefono": "+56922223333",
+      "direccion": "Av. Prueba 100",
+      "comuna": "Providencia"
+    },
+    "respuesta": {
+      "client": {
+        "user_id": "USR-DDC442",
+        "nombre": "Cliente r04ecli",
+        "email": "r04ecli@example.com",
+        "telefono": "+56922223333",
+        "direccion": "Av. Prueba 100",
+        "comuna": "Providencia"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:20:38-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/orders",
+    "estado": 503,
+    "x_request_id": "f726d714f93a4e94a316aff0e7a3c00e",
+    "cabeceras_respuesta": {
+      "x-request-id": "f726d714f93a4e94a316aff0e7a3c00e",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "items": [
+        {
+          "producto_id": "choco-7",
+          "cantidad": 1
+        }
+      ],
+      "entrega": "retiro",
+      "direccion": "",
+      "comuna": "",
+      "metodo_pago": "transferencia",
+      "nota": ""
+    },
+    "respuesta": {
+      "detail": "No pudimos verificar el stock. Intenta de nuevo en unos minutos."
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:20:38-03:00",
+    "origen": "navegador",
+    "metodo": "PUT",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "58f9d184ea654b69b9c7972b7c1d2c8e",
+    "cabeceras_respuesta": {
+      "x-request-id": "58f9d184ea654b69b9c7972b7c1d2c8e",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "nombre": "Cliente r04ecli",
+      "email": "r04ecli@example.com",
+      "telefono": "+56922223333",
+      "direccion": "Av. Prueba 100",
+      "comuna": "Providencia"
+    },
+    "respuesta": {
+      "client": {
+        "user_id": "USR-DDC442",
+        "nombre": "Cliente r04ecli",
+        "email": "r04ecli@example.com",
+        "telefono": "+56922223333",
+        "direccion": "Av. Prueba 100",
+        "comuna": "Providencia"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:20:39-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/orders",
+    "estado": 201,
+    "x_request_id": "58a7b5800f664e7a880ed0542bdfcfb1",
+    "cabeceras_respuesta": {
+      "x-request-id": "58a7b5800f664e7a880ed0542bdfcfb1",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "items": [
+        {
+          "producto_id": "choco-7",
+          "cantidad": 1
+        }
+      ],
+      "entrega": "retiro",
+      "direccion": "",
+      "comuna": "",
+      "metodo_pago": "transferencia",
+      "nota": ""
+    },
+    "respuesta": {
+      "order": {
+        "id": 1010,
+        "user_id": "USR-DDC442",
+        "estado": "pendiente_pago",
+        "entrega": "retiro",
+        "direccion": "",
+        "comuna": "",
+        "nota": "",
+        "metodo_pago": "transferencia",
+        "subtotal": 5200,
+        "costo_envio": 0,
+        "total": 5200,
+        "pago_id": null,
+        "creado": "2026-11-29 22:20:38",
+        "actualizado": "2026-11-29 22:20:38",
+        "items": [
+          {
+            "producto_id": "choco-7",
+            "nombre": "Alfajores bañados en chocolate",
+            "precio_unitario": 5200,
+            "cantidad": 1
+          }
+        ]
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T19:20:39-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/payments",
+    "estado": 201,
+    "x_request_id": "43747ebf53c245f3a78882cec97eff40",
+    "cabeceras_respuesta": {
+      "x-request-id": "43747ebf53c245f3a78882cec97eff40",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "pedido_id": 1010
+    },
+    "respuesta": {
+      "payment": {
+        "id": "PAY-6BCAF69A0658",
+        "pedido_id": 1010,
+        "monto": 5200,
+        "metodo": "transferencia",
+        "estado": "pendiente",
+        "creado": "2026-11-29 22:20:39",
+        "actualizado": "2026-11-29 22:20:39"
+      },
+      "instrucciones": {
+        "banco": "Banco de Prueba",
+        "tipo": "Cuenta corriente",
+        "numero": "00-000-00000-0",
+        "rut": "76.000.000-0",
+        "titular": "ChocoMania SpA (ficticio)",
+        "monto": 5200,
+        "referencia": "PAY-6BCAF69A0658"
+      }
+    },
+    "error": null
+  }
+]

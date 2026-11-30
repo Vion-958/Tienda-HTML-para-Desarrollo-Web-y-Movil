@@ -1,0 +1,82 @@
+{
+  "prueba": "P05",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA05",
+  "inicio": "2026-11-29T18:57:02-03:00",
+  "fin": "2026-11-29T18:57:06-03:00",
+  "estado": "fallida",
+  "esperado": "Interfaz: mensaje de catálogo no disponible y ningún producto comprable mientras inventory está detenido; tras levantarlo, productos de la API. Contrato: GET /api/products 503 y luego 200.",
+  "observado": "la interfaz informa que el catálogo no está disponible: esperado mensaje de no disponible, observado Mostrando 6 de 15 producto(s); no hay productos comprables: esperado 0, observado 6 botones «Agregar» activos",
+  "verificaciones": [
+    {
+      "criterio": "el catálogo termina de cargar",
+      "esperado": "estado distinto de «Cargando…»",
+      "observado": "estado distinto de «Cargando…»",
+      "ok": true
+    },
+    {
+      "criterio": "GET /api/products informa la caída",
+      "esperado": "503",
+      "observado": "503",
+      "ok": true
+    },
+    {
+      "criterio": "la interfaz informa que el catálogo no está disponible",
+      "esperado": "mensaje de no disponible",
+      "observado": "Mostrando 6 de 15 producto(s)",
+      "ok": false
+    },
+    {
+      "criterio": "no hay productos comprables",
+      "esperado": "0",
+      "observado": "6 botones «Agregar» activos",
+      "ok": false
+    },
+    {
+      "criterio": "catálogo recuperado",
+      "esperado": "«Mostrando N de M producto(s)»",
+      "observado": "«Mostrando N de M producto(s)»",
+      "ok": true
+    },
+    {
+      "criterio": "GET /api/products vuelve a 200",
+      "esperado": "200",
+      "observado": "200",
+      "ok": true
+    }
+  ],
+  "notas": [
+    "2026-11-29T18:57:02-03:00 preparación del fallo: inventory detenido",
+    "2026-11-29T18:57:04-03:00 inventory levantado de nuevo"
+  ],
+  "evidencias": [
+    "RUN01-E126",
+    "RUN01-E127",
+    "RUN01-E128",
+    "RUN01-E129",
+    "RUN01-E130"
+  ],
+  "x_request_ids": [
+    "1e86d4bc33b44ae0b0865d5f471dd056",
+    "36f2f16e451145a9a2d8cf310f94b73d",
+    "4cb3bd75298d4ccfa3f2f9fa17f4d627",
+    "8c5620d9d4d44670b0beacffbc549f0a"
+  ],
+  "referencias": [
+    "4cb3bd75298d4ccfa3f2f9fa17f4d627"
+  ],
+  "motivo": ""
+}

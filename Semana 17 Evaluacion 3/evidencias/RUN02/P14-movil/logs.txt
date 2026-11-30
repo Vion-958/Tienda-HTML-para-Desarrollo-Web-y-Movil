@@ -1,0 +1,40 @@
+[auth] 2026-11-29 18:59:45,207 auth rid=e00599d65f7d409f83b5d8cf251fdd93 Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 18:59:45,208 auth rid=e00599d65f7d409f83b5d8cf251fdd93 BD postgres auth: SELECT usuarios (1 filas)
+[auth] 2026-11-29 18:59:45,245 auth rid=e00599d65f7d409f83b5d8cf251fdd93 BD postgres auth: DELETE sesiones (0 filas)
+[auth] 2026-11-29 18:59:45,245 auth rid=e00599d65f7d409f83b5d8cf251fdd93 BD postgres auth: INSERT sesiones (1 filas)
+[auth] 2026-11-29 18:59:45,247 auth rid=e00599d65f7d409f83b5d8cf251fdd93 autenticacion: usuario r02mper (USR-D6F82E) inicio sesion, roles=user
+[auth] 2026-11-29 18:59:45,247 auth rid=e00599d65f7d409f83b5d8cf251fdd93 caller=gateway POST /login -> 200 44ms
+[gateway] 2026-11-29 18:59:45,249 gateway rid=e00599d65f7d409f83b5d8cf251fdd93 login ok user=USR-D6F82E
+[gateway] 2026-11-29 18:59:45,262 gateway rid=28dc55703aac44838cff572fa3d860bb pide validacion de la sesion a Auth Service (POST /introspect)
+[gateway] 2026-11-29 18:59:45,263 gateway rid=a710d0f008854e22b3e119457e3ad830 pide validacion de la sesion a Auth Service (POST /introspect)
+[auth] 2026-11-29 18:59:45,269 auth rid=28dc55703aac44838cff572fa3d860bb Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 18:59:45,270 auth rid=a710d0f008854e22b3e119457e3ad830 Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 18:59:45,271 auth rid=a710d0f008854e22b3e119457e3ad830 BD postgres auth: SELECT sesiones (1 filas)
+[auth] 2026-11-29 18:59:45,271 auth rid=a710d0f008854e22b3e119457e3ad830 autorizacion: sesion valida usuario=r02mper (USR-D6F82E) roles=user
+[auth] 2026-11-29 18:59:45,272 auth rid=28dc55703aac44838cff572fa3d860bb BD postgres auth: SELECT sesiones (1 filas)
+[auth] 2026-11-29 18:59:45,272 auth rid=28dc55703aac44838cff572fa3d860bb autorizacion: sesion valida usuario=r02mper (USR-D6F82E) roles=user
+[auth] 2026-11-29 18:59:45,272 auth rid=a710d0f008854e22b3e119457e3ad830 caller=gateway POST /introspect -> 200 4ms
+[auth] 2026-11-29 18:59:45,273 auth rid=28dc55703aac44838cff572fa3d860bb caller=gateway POST /introspect -> 200 4ms
+[gateway] 2026-11-29 18:59:45,274 gateway rid=28dc55703aac44838cff572fa3d860bb Auth Service: sesion valida user=USR-D6F82E roles=user
+[gateway] 2026-11-29 18:59:45,274 gateway rid=a710d0f008854e22b3e119457e3ad830 Auth Service: sesion valida user=USR-D6F82E roles=user
+[gateway] 2026-11-29 18:59:45,274 gateway rid=28dc55703aac44838cff572fa3d860bb enruta a graphql POST /graphql con la credencial token_graphql de Vault secret/gateway v1
+[gateway] 2026-11-29 18:59:45,275 gateway rid=a710d0f008854e22b3e119457e3ad830 enruta a clients GET /clients/me con la credencial token_clients de Vault secret/gateway v1
+[clients] 2026-11-29 18:59:45,277 clients rid=a710d0f008854e22b3e119457e3ad830 Vault secret/clients v1: credencial de gateway verificada -> permitido
+[graphql] 2026-11-29 18:59:45,277 graphql rid=28dc55703aac44838cff572fa3d860bb Vault secret/graphql v1: credencial de gateway verificada -> permitido
+[clients] 2026-11-29 18:59:45,278 clients rid=a710d0f008854e22b3e119457e3ad830 BD postgres clients: SELECT clientes (1 filas)
+[clients] 2026-11-29 18:59:45,278 clients rid=a710d0f008854e22b3e119457e3ad830 caller=gateway GET /clients/me -> 200 2ms
+[gateway] 2026-11-29 18:59:45,279 gateway rid=a710d0f008854e22b3e119457e3ad830 user=USR-D6F82E ruta=S13 GET /api/clients/me -> 200 5ms
+[orders] 2026-11-29 18:59:45,287 orders rid=28dc55703aac44838cff572fa3d860bb Vault secret/orders v1: credencial de graphql verificada -> permitido
+[orders] 2026-11-29 18:59:45,288 orders rid=28dc55703aac44838cff572fa3d860bb BD postgres orders: SELECT pedidos (1 filas)
+[orders] 2026-11-29 18:59:45,288 orders rid=28dc55703aac44838cff572fa3d860bb BD postgres orders: SELECT pedidos (0 filas)
+[orders] 2026-11-29 18:59:45,289 orders rid=28dc55703aac44838cff572fa3d860bb caller=graphql GET /orders -> 200 3ms
+[graphql] 2026-11-29 18:59:45,292 graphql rid=28dc55703aac44838cff572fa3d860bb caller=gateway POST /graphql -> 200 15ms
+[gateway] 2026-11-29 18:59:45,293 gateway rid=28dc55703aac44838cff572fa3d860bb user=USR-D6F82E ruta=S19 POST /api/graphql -> 200 19ms
+[gateway] 2026-11-29 18:59:46,235 gateway rid=f0b31a31457f4f85817e48a5c72bd076 pide validacion de la sesion a Auth Service (POST /introspect)
+[auth] 2026-11-29 18:59:46,237 auth rid=f0b31a31457f4f85817e48a5c72bd076 Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 18:59:46,238 auth rid=f0b31a31457f4f85817e48a5c72bd076 BD postgres auth: SELECT sesiones (0 filas)
+[auth] 2026-11-29 18:59:46,239 auth rid=f0b31a31457f4f85817e48a5c72bd076 autorizacion: token de sesion invalido o vencido -> active=false
+[auth] 2026-11-29 18:59:46,239 auth rid=f0b31a31457f4f85817e48a5c72bd076 caller=gateway POST /introspect -> 200 2ms
+[gateway] 2026-11-29 18:59:46,240 gateway rid=f0b31a31457f4f85817e48a5c72bd076 Auth Service: sesion no valida
+[gateway] 2026-11-29 18:59:46,240 gateway rid=f0b31a31457f4f85817e48a5c72bd076 ruta S14 requiere sesion -> 401 sin llamar al backend
+[gateway] 2026-11-29 18:59:48,389 gateway rid=42be41a57cea470bbf6ec71e3e5f116e ruta S13 requiere sesion -> 401 sin llamar al backend

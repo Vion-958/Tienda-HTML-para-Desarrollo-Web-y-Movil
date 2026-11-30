@@ -1,0 +1,95 @@
+{
+  "prueba": "P14",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA14",
+  "inicio": "2026-11-29T19:25:02-03:00",
+  "fin": "2026-11-29T19:25:07-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: pide iniciar sesión. Contrato: 401. Datos: teléfono sin cambios.",
+  "observado": "Se cumplieron las 7 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r05mper",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "Mis datos cargado",
+      "esperado": "correo precargado",
+      "observado": "correo precargado",
+      "ok": true
+    },
+    {
+      "criterio": "PUT /api/clients/me responde 401",
+      "esperado": "401",
+      "observado": "401",
+      "ok": true
+    },
+    {
+      "criterio": "la cuenta pide iniciar sesión",
+      "esperado": "formulario de inicio de sesión visible",
+      "observado": "formulario visible=True; mensaje='Tu sesión expiró. Vuelve a iniciar sesión.'",
+      "ok": true
+    },
+    {
+      "criterio": "datos sin cambios",
+      "esperado": "{'nombre': 'Cliente r05mper', 'email': 'r05mper@example.com', 'telefono': '+56977776666', 'direccion': 'Los Aromos 45, depto 12', 'comuna': 'Ñuñoa'}",
+      "observado": "{'nombre': 'Cliente r05mper', 'email': 'r05mper@example.com', 'telefono': '+56977776666', 'direccion': 'Los Aromos 45, depto 12', 'comuna': 'Ñuñoa'}",
+      "ok": true
+    },
+    {
+      "criterio": "sin sesión se pide iniciar sesión",
+      "esperado": "#loginSection visible",
+      "observado": "#loginSection visible",
+      "ok": true
+    },
+    {
+      "criterio": "GET /api/clients/me sin sesión: 401",
+      "esperado": "401",
+      "observado": "401",
+      "ok": true
+    }
+  ],
+  "notas": [
+    "preparación del fallo: sesiones del usuario vencidas en la base (expira = 0)"
+  ],
+  "evidencias": [
+    "RUN05-E194",
+    "RUN05-E195",
+    "RUN05-E196",
+    "RUN05-E197",
+    "RUN05-E198",
+    "RUN05-E199"
+  ],
+  "x_request_ids": [
+    "1389b4f4ba73469c9ccd0730c06efdbf",
+    "197998de01c647c591ae932a662a1211",
+    "341f5191c2674c089c1f58dfa00f3bd0",
+    "52c0c5d98a8447aba637a2405a531792",
+    "58e0e771e5234ad2983a4ca3dfe1e7cb",
+    "77e2e40ec09e4d5d8eae19ce1e99bd7b",
+    "848ae005005f4cd4bad254ac64f8deb7",
+    "9816c283cc1541028ec90eef437edbf5",
+    "a8bd3d366c4d4994936864318ea7ac27"
+  ],
+  "referencias": [
+    "1389b4f4ba73469c9ccd0730c06efdbf",
+    "197998de01c647c591ae932a662a1211",
+    "a8bd3d366c4d4994936864318ea7ac27"
+  ],
+  "motivo": ""
+}

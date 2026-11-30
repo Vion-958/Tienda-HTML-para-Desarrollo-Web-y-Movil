@@ -1,0 +1,88 @@
+[
+  {
+    "hora": "2026-11-29T19:21:59-03:00",
+    "descripcion": "Stock de choco-2 (con el pedido pendiente)",
+    "consulta": "SELECT stock FROM inventory.productos WHERE id = %s",
+    "parametros": [
+      "choco-2"
+    ],
+    "filas": [
+      {
+        "stock": 18
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T19:22:01-03:00",
+    "descripcion": "Pedido",
+    "consulta": "SELECT estado FROM orders.pedidos WHERE id = %s",
+    "parametros": [
+      1020
+    ],
+    "filas": [
+      {
+        "estado": "cancelado"
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T19:22:01-03:00",
+    "descripcion": "Eventos del pedido",
+    "consulta": "SELECT estado_anterior, estado_nuevo, actor FROM orders.pedido_eventos WHERE pedido_id = %s ORDER BY id",
+    "parametros": [
+      1020
+    ],
+    "filas": [
+      {
+        "estado_anterior": null,
+        "estado_nuevo": "pendiente_pago",
+        "actor": "USR-4C3BC4"
+      },
+      {
+        "estado_anterior": "pendiente_pago",
+        "estado_nuevo": "cancelado",
+        "actor": "USR-4C3BC4"
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T19:22:01-03:00",
+    "descripcion": "Reserva",
+    "consulta": "SELECT estado, cantidad FROM inventory.reservas WHERE pedido_id = %s",
+    "parametros": [
+      1020
+    ],
+    "filas": [
+      {
+        "estado": "liberada",
+        "cantidad": 2
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T19:22:01-03:00",
+    "descripcion": "Pagos",
+    "consulta": "SELECT estado FROM payments.pagos WHERE pedido_id = %s",
+    "parametros": [
+      1020
+    ],
+    "filas": [
+      {
+        "estado": "anulado"
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T19:22:01-03:00",
+    "descripcion": "Stock de choco-2 (después)",
+    "consulta": "SELECT stock FROM inventory.productos WHERE id = %s",
+    "parametros": [
+      "choco-2"
+    ],
+    "filas": [
+      {
+        "stock": 20
+      }
+    ]
+  }
+]

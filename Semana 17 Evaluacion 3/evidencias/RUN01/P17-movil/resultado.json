@@ -1,0 +1,122 @@
+{
+  "prueba": "P17",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA17",
+  "inicio": "2026-11-29T18:57:41-03:00",
+  "fin": "2026-11-29T18:57:50-03:00",
+  "estado": "fallida",
+  "esperado": "Ancho del documento ≤ ancho del viewport y acción principal visible en cada pantalla, en ambos viewports.",
+  "observado": "Mi cuenta: pedidos y datos: sin desplazamiento horizontal de la página: esperado ancho del documento <= 412 px, observado 654 px",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como ana",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "Inicio: sin desplazamiento horizontal de la página",
+      "esperado": "ancho del documento <= 412 px",
+      "observado": "412 px",
+      "ok": true
+    },
+    {
+      "criterio": "Catálogo: sin desplazamiento horizontal de la página",
+      "esperado": "ancho del documento <= 412 px",
+      "observado": "412 px",
+      "ok": true
+    },
+    {
+      "criterio": "Catálogo: acción principal visible y usable",
+      "esperado": "#productGrid button[data-add-id]",
+      "observado": "visible",
+      "ok": true
+    },
+    {
+      "criterio": "Detalle de producto: sin desplazamiento horizontal de la página",
+      "esperado": "ancho del documento <= 412 px",
+      "observado": "412 px",
+      "ok": true
+    },
+    {
+      "criterio": "Detalle de producto: acción principal visible y usable",
+      "esperado": "text=Agregar al carrito",
+      "observado": "visible",
+      "ok": true
+    },
+    {
+      "criterio": "Carrito con sesión: sin desplazamiento horizontal de la página",
+      "esperado": "ancho del documento <= 412 px",
+      "observado": "412 px",
+      "ok": true
+    },
+    {
+      "criterio": "Carrito con sesión: acción principal visible y usable",
+      "esperado": "#confirmarBtn",
+      "observado": "visible",
+      "ok": true
+    },
+    {
+      "criterio": "Mi cuenta: pedidos y datos: sin desplazamiento horizontal de la página",
+      "esperado": "ancho del documento <= 412 px",
+      "observado": "654 px",
+      "ok": false
+    },
+    {
+      "criterio": "Mi cuenta: pedidos y datos: acción principal visible y usable",
+      "esperado": "#ordersTable tbody tr",
+      "observado": "visible",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN01-E189",
+    "RUN01-E190",
+    "RUN01-E191",
+    "RUN01-E192",
+    "RUN01-E193",
+    "RUN01-E194",
+    "RUN01-E195",
+    "RUN01-E196"
+  ],
+  "x_request_ids": [
+    "02039bb3c9b8426f8f2c90d920a87598",
+    "059bf77a91554b34ad9ded7a8d20b712",
+    "128cd9407da4470ca7628ffbfac16a15",
+    "1ed5448731cb434da69c7e08ffd41e77",
+    "25ddccb6c9d348c7908127343ee86376",
+    "30f9cf617ade423686ff3b7a6cfac100",
+    "32498d01b5ca4beebbd8001628ecea0a",
+    "42d0f42509884121b444b56a68843abd",
+    "50101563b51543f2bbca0f2415520d4e",
+    "560028f03bb34bb6b6e29e31179a9221",
+    "63af290f6da2412ea7cc5a172e18f7c1",
+    "64470033e5d2460bb5b828718666db3f",
+    "6ac76a367a454e898dbe54e92031747b",
+    "73cecac178b84b9e97356bebbff96663",
+    "91ffb5e485274fa88e09d53a0beed209",
+    "947419b4c40f455cbbf7185d64155ce5",
+    "a22a41c5e0954af28663485d692bf277",
+    "b78bc4de82aa4ab89f80ddae317664a0",
+    "b86cac2e6e1543539f9f786cf24ccea1",
+    "cd1b7327498e4ef48cd11dc7f2ec254b"
+  ],
+  "referencias": [
+    "42d0f42509884121b444b56a68843abd"
+  ],
+  "motivo": ""
+}

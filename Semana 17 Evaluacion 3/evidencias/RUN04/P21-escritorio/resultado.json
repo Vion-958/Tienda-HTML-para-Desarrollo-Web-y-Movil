@@ -1,0 +1,116 @@
+{
+  "prueba": "P21",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA21",
+  "inicio": "2026-11-29T19:21:22-03:00",
+  "fin": "2026-11-29T19:21:29-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: mensajes de agregado, actualizado y eliminado. Contrato: 401/403 sin rol. Datos: producto con 1 imagen, precio editado, activo = 0.",
+  "observado": "Se cumplieron las 8 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como ernesto",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "producto agregado",
+      "esperado": "«Producto agregado: …»",
+      "observado": "«Producto agregado: …»",
+      "ok": true
+    },
+    {
+      "criterio": "inventory guarda el producto con su imagen",
+      "esperado": "precio 7900, stock 12, 1 imagen",
+      "observado": "((7900, 12), 1)",
+      "ok": true
+    },
+    {
+      "criterio": "visible para un visitante",
+      "esperado": "Bombones prueba RUN04 escritorio",
+      "observado": "Bombones prueba RUN04 escritorio",
+      "ok": true
+    },
+    {
+      "criterio": "un visitante no puede crear productos",
+      "esperado": "401 o 403",
+      "observado": "401",
+      "ok": true
+    },
+    {
+      "criterio": "producto actualizado",
+      "esperado": "«Producto actualizado»",
+      "observado": "«Producto actualizado»",
+      "ok": true
+    },
+    {
+      "criterio": "producto eliminado",
+      "esperado": "«Producto eliminado»",
+      "observado": "«Producto eliminado»",
+      "ok": true
+    },
+    {
+      "criterio": "precio editado y baja lógica",
+      "esperado": "precio 8200, activo 0",
+      "observado": "[{'precio': 8200, 'activo': 0}]",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN04-E111",
+    "RUN04-E112",
+    "RUN04-E113",
+    "RUN04-E114",
+    "RUN04-E115"
+  ],
+  "x_request_ids": [
+    "10e0893e83a948b0ae8c776a9b4d313e",
+    "15b772abc79c4f4287f50a6a3af11bf4",
+    "2a15c010828048ec84999a5ad9a3da6e",
+    "4e45141847ee4610813abe5196d6d4ee",
+    "56fa13fe1d1e42c68760a4eceed025ee",
+    "6717826209b04bff8dd8141a4ab394bc",
+    "675f8ed354654a52bab2a13e34d70714",
+    "77e71aced49542dc8426681a6a428c59",
+    "7adf86dbe8c1409081a10814515470e3",
+    "8093c77164d9460aba74f558c1e2583a",
+    "8efccd6815fc4e44bb22c004039b679b",
+    "934dd049c1fa46dc8dca2b321bd08286",
+    "a3e0c760e2be42edb09dbc2a4b37187d",
+    "b26a3851152c42daa98c464475fca242",
+    "c59d9caf26044fbe9e0d525879a1a226",
+    "d200789d7c274cadb4b4bf2661a5754a",
+    "df17e31edd454ccab47c8c92eac94394",
+    "e47abddaf97a4af1ab76a87e2cc19aca",
+    "f196da34265046cc84566fc800b20717",
+    "f2302913b6e645589d47d32f5641965c",
+    "fe1fa8e52dfd47d590dd797b0444db7b",
+    "febbeddc16494bc2a1477686e3150b31"
+  ],
+  "referencias": [
+    "4e45141847ee4610813abe5196d6d4ee",
+    "6717826209b04bff8dd8141a4ab394bc",
+    "8093c77164d9460aba74f558c1e2583a",
+    "934dd049c1fa46dc8dca2b321bd08286",
+    "PAY-466C2D1EDC18",
+    "PAY-677B820B87DD",
+    "PAY-6BCAF69A0658",
+    "PAY-6D537AC68D0C",
+    "PAY-93CF5DF6518D",
+    "PAY-AD0066A7F928",
+    "a3e0c760e2be42edb09dbc2a4b37187d",
+    "f2302913b6e645589d47d32f5641965c"
+  ],
+  "motivo": ""
+}

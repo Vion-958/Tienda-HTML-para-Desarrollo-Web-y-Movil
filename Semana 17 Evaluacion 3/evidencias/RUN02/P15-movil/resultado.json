@@ -1,0 +1,78 @@
+{
+  "prueba": "P15",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA15",
+  "inicio": "2026-11-29T18:59:49-03:00",
+  "fin": "2026-11-29T18:59:51-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: sin secciones de admin. Contrato: 403. Datos: 1003 sin cambios.",
+  "observado": "Se cumplieron las 5 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como ana",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "sin secciones de administración",
+      "esperado": "ocultas",
+      "observado": "ocultas",
+      "ok": true
+    },
+    {
+      "criterio": "GET /api/admin/orders: 403",
+      "esperado": "403",
+      "observado": "403",
+      "ok": true
+    },
+    {
+      "criterio": "PATCH estado de 1003: 403",
+      "esperado": "403",
+      "observado": "403",
+      "ok": true
+    },
+    {
+      "criterio": "1003 sin cambios",
+      "esperado": "[{'estado': 'pendiente_pago', 'actualizado': '2026-11-29 21:57:54'}]",
+      "observado": "[{'estado': 'pendiente_pago', 'actualizado': '2026-11-29 21:57:54'}]",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN02-E178",
+    "RUN02-E179",
+    "RUN02-E180",
+    "RUN02-E181",
+    "RUN02-E182"
+  ],
+  "x_request_ids": [
+    "18edd6e719fe416685364d8473749ec4",
+    "4f0643588e0545e781672cb56fc09b03",
+    "7fd074096c03479487e6c2fbf9c2d88c",
+    "8fd136de196d47c9a713935c6f3391b4",
+    "904932e5dcc94a859f84767cbe841606",
+    "d9de2fe66eb348be8ca25bda8df25d6a",
+    "e7bced23566748668dd7d9287cf0c30f"
+  ],
+  "referencias": [
+    "18edd6e719fe416685364d8473749ec4",
+    "7fd074096c03479487e6c2fbf9c2d88c",
+    "8fd136de196d47c9a713935c6f3391b4"
+  ],
+  "motivo": ""
+}

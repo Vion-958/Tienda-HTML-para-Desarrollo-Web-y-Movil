@@ -1,0 +1,117 @@
+[
+  {
+    "hora": "2026-11-29T18:55:55-03:00",
+    "descripcion": "Pedidos visibles de USR-CFC193",
+    "consulta": "SELECT count(*) AS n FROM orders.pedidos WHERE user_id = %s AND estado NOT IN ('creando', 'fallido')",
+    "parametros": [
+      "USR-CFC193"
+    ],
+    "filas": [
+      {
+        "n": 4
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T18:55:55-03:00",
+    "descripcion": "Stock de choco-7 (antes)",
+    "consulta": "SELECT stock FROM inventory.productos WHERE id = %s",
+    "parametros": [
+      "choco-7"
+    ],
+    "filas": [
+      {
+        "stock": 20
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T18:55:56-03:00",
+    "descripcion": "Pedidos visibles de USR-CFC193",
+    "consulta": "SELECT count(*) AS n FROM orders.pedidos WHERE user_id = %s AND estado NOT IN ('creando', 'fallido')",
+    "parametros": [
+      "USR-CFC193"
+    ],
+    "filas": [
+      {
+        "n": 4
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T18:55:56-03:00",
+    "descripcion": "Pedidos visibles de USR-CFC193",
+    "consulta": "SELECT count(*) AS n FROM orders.pedidos WHERE user_id = %s AND estado NOT IN ('creando', 'fallido')",
+    "parametros": [
+      "USR-CFC193"
+    ],
+    "filas": [
+      {
+        "n": 4
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T18:55:56-03:00",
+    "descripcion": "Reservas de pedidos fallidos",
+    "consulta": "SELECT count(*) AS n FROM inventory.reservas r JOIN orders.pedidos o ON o.id = r.pedido_id WHERE o.estado = 'fallido' AND r.estado <> 'liberada'",
+    "parametros": [],
+    "filas": [
+      {
+        "n": 0
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T18:55:57-03:00",
+    "descripcion": "Pedidos visibles de USR-CFC193",
+    "consulta": "SELECT count(*) AS n FROM orders.pedidos WHERE user_id = %s AND estado NOT IN ('creando', 'fallido')",
+    "parametros": [
+      "USR-CFC193"
+    ],
+    "filas": [
+      {
+        "n": 5
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T18:55:57-03:00",
+    "descripcion": "Pedidos visibles de USR-CFC193",
+    "consulta": "SELECT count(*) AS n FROM orders.pedidos WHERE user_id = %s AND estado NOT IN ('creando', 'fallido')",
+    "parametros": [
+      "USR-CFC193"
+    ],
+    "filas": [
+      {
+        "n": 5
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T18:55:57-03:00",
+    "descripcion": "Stock de choco-7 (después)",
+    "consulta": "SELECT stock FROM inventory.productos WHERE id = %s",
+    "parametros": [
+      "choco-7"
+    ],
+    "filas": [
+      {
+        "stock": 19
+      }
+    ]
+  },
+  {
+    "hora": "2026-11-29T18:55:57-03:00",
+    "descripcion": "Stock de choco-7 (control)",
+    "consulta": "SELECT stock FROM inventory.productos WHERE id = %s",
+    "parametros": [
+      "choco-7"
+    ],
+    "filas": [
+      {
+        "stock": 19
+      }
+    ]
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "prueba": "P10",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA10",
+  "inicio": "2026-11-29T19:20:47-03:00",
+  "fin": "2026-11-29T19:20:51-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: pedidos visibles y aviso de datos incompletos; luego, pagos visibles sin aviso. Contrato: GraphQL 200 con errors y luego sin errors.",
+  "observado": "Se cumplieron las 7 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como ana",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "Mis pedidos cargado",
+      "esperado": "filas visibles",
+      "observado": "filas visibles",
+      "ok": true
+    },
+    {
+      "criterio": "GraphQL entrega datos parciales con errors",
+      "esperado": "200 con errors",
+      "observado": "(200, 2)",
+      "ok": true
+    },
+    {
+      "criterio": "la interfaz advierte datos incompletos",
+      "esperado": "aviso visible",
+      "observado": "Algunos datos no se pudieron cargar (pago o imágenes). Se muestran los disponibles.",
+      "ok": true
+    },
+    {
+      "criterio": "los pedidos se siguen mostrando",
+      "esperado": ">= 1 fila",
+      "observado": "2",
+      "ok": true
+    },
+    {
+      "criterio": "pagos visibles otra vez",
+      "esperado": "«Aprobado» en #1001",
+      "observado": "«Aprobado» en #1001",
+      "ok": true
+    },
+    {
+      "criterio": "sin aviso tras recuperarse",
+      "esperado": "sin aviso",
+      "observado": "sin aviso",
+      "ok": true
+    }
+  ],
+  "notas": [
+    "2026-11-29T19:20:48-03:00 preparación del fallo: payments detenido",
+    "2026-11-29T19:20:49-03:00 payments levantado de nuevo"
+  ],
+  "evidencias": [
+    "RUN04-E055",
+    "RUN04-E056",
+    "RUN04-E057",
+    "RUN04-E058",
+    "RUN04-E059"
+  ],
+  "x_request_ids": [
+    "07b8854837a44fdfa2942e6a872a9f9b",
+    "311c1f1a252349f7b3aaf003370c2743",
+    "4c74c7b82f944bf5889be098e7ad9d1f",
+    "52d28154cb3543deab3e2d7e0688d560",
+    "5563945a7291409f83e4daf727817474",
+    "5f62f887fa1c4bedb7c7cf20028cd979",
+    "7450e9c54cfb4d65a234c4079e5b2f61",
+    "752a4fcdaac14347b3c321dfda39e628",
+    "b1ef5a9f81434d1a8857b1e536d3a67e",
+    "b8c172d2e72444ccaafc5e52f727baf5",
+    "ced089e006de40878030e61e53315082",
+    "ea0d8e6b7f914798b131e603c61b2763",
+    "ebb09336b76242cdbf166c8dc5743489"
+  ],
+  "referencias": [
+    "311c1f1a252349f7b3aaf003370c2743",
+    "5563945a7291409f83e4daf727817474",
+    "ebb09336b76242cdbf166c8dc5743489"
+  ],
+  "motivo": ""
+}

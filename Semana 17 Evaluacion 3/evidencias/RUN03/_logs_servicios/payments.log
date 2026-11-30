@@ -1,0 +1,92 @@
+2026-11-29 19:18:13,551 payments rid=- Vault: leido secret/payments v1 (cache de 30 s)
+2026-11-29 19:18:13,639 payments rid=- BD postgres payments: lista (postgresql://127.0.0.1:5433/postgres, esquema payments)
+INFO:     Started server process [13759]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9104 (Press CTRL+C to quit)
+2026-11-29 19:18:20,893 payments rid=5b57646a81754f9f9475b6d59311d4f6 Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:18:20,908 payments rid=58c93dbae95f45f29214e627f94d4c4c Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:18:20,916 payments rid=5b57646a81754f9f9475b6d59311d4f6 BD postgres payments: SELECT pagos (1 filas)
+2026-11-29 19:18:20,924 payments rid=5b57646a81754f9f9475b6d59311d4f6 caller=graphql GET /internal/payments -> 200 41ms
+2026-11-29 19:18:20,925 payments rid=58c93dbae95f45f29214e627f94d4c4c BD postgres payments: SELECT pagos (2 filas)
+2026-11-29 19:18:20,925 payments rid=58c93dbae95f45f29214e627f94d4c4c caller=graphql GET /internal/payments -> 200 22ms
+2026-11-29 19:18:24,005 payments rid=3f15514cf4b9400d908188944f931de8 Vault secret/payments v1: credencial de gateway verificada -> permitido
+2026-11-29 19:18:24,012 payments rid=3f15514cf4b9400d908188944f931de8 BD postgres payments: SELECT pagos (0 filas)
+2026-11-29 19:18:24,013 payments rid=3f15514cf4b9400d908188944f931de8 BD postgres payments: INSERT pagos (1 filas)
+2026-11-29 19:18:24,014 payments rid=3f15514cf4b9400d908188944f931de8 pago iniciado id=PAY-D5B352DD7FDF pedido=1004 metodo=transferencia
+2026-11-29 19:18:24,015 payments rid=3f15514cf4b9400d908188944f931de8 BD postgres payments: SELECT pagos (1 filas)
+2026-11-29 19:18:24,015 payments rid=3f15514cf4b9400d908188944f931de8 caller=gateway POST /payments -> 201 12ms
+2026-11-29 19:18:24,645 payments rid=4fde4d01b34148e38988b2ced3651d4b Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:18:24,658 payments rid=4fde4d01b34148e38988b2ced3651d4b BD postgres payments: SELECT pagos (1 filas)
+2026-11-29 19:18:24,659 payments rid=4fde4d01b34148e38988b2ced3651d4b caller=graphql GET /internal/payments -> 200 17ms
+2026-11-29 19:18:24,683 payments rid=243550e434704b4abc1dab6a741f2a79 Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:18:24,695 payments rid=243550e434704b4abc1dab6a741f2a79 BD postgres payments: SELECT pagos (3 filas)
+2026-11-29 19:18:24,697 payments rid=243550e434704b4abc1dab6a741f2a79 caller=graphql GET /internal/payments -> 200 17ms
+2026-11-29 19:18:24,880 payments rid=324a13f4ca454d41ad5a2d1cee0a5fbc Vault secret/payments v1: credencial de gateway verificada -> permitido
+2026-11-29 19:18:24,894 payments rid=324a13f4ca454d41ad5a2d1cee0a5fbc BD postgres payments: SELECT pagos (1 filas)
+2026-11-29 19:18:24,955 payments rid=324a13f4ca454d41ad5a2d1cee0a5fbc BD postgres payments: SELECT pagos (1 filas)
+2026-11-29 19:18:24,955 payments rid=324a13f4ca454d41ad5a2d1cee0a5fbc BD postgres payments: UPDATE pagos (1 filas)
+2026-11-29 19:18:24,979 payments rid=324a13f4ca454d41ad5a2d1cee0a5fbc BD postgres payments: UPDATE pagos (1 filas)
+2026-11-29 19:18:24,980 payments transferencia confirmada pago=PAY-D5B352DD7FDF por=USR-003
+2026-11-29 19:18:24,981 payments rid=324a13f4ca454d41ad5a2d1cee0a5fbc BD postgres payments: SELECT pagos (1 filas)
+2026-11-29 19:18:24,982 payments rid=324a13f4ca454d41ad5a2d1cee0a5fbc caller=gateway POST /admin/payments/PAY-D5B352DD7FDF/confirmar -> 200 114ms
+2026-11-29 19:18:25,029 payments rid=372b96d1420544ecbfa8ecc0b7463956 Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:18:25,032 payments rid=372b96d1420544ecbfa8ecc0b7463956 BD postgres payments: SELECT pagos (1 filas)
+2026-11-29 19:18:25,033 payments rid=372b96d1420544ecbfa8ecc0b7463956 caller=graphql GET /internal/payments -> 200 5ms
+2026-11-29 19:18:25,046 payments rid=b235446cc0de4e01beaf2b5eddff24ae Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:18:25,047 payments rid=b235446cc0de4e01beaf2b5eddff24ae BD postgres payments: SELECT pagos (3 filas)
+2026-11-29 19:18:25,048 payments rid=b235446cc0de4e01beaf2b5eddff24ae caller=graphql GET /internal/payments -> 200 3ms
+2026-11-29 19:18:25,202 payments rid=4fb6efb186b04cc39ccb45a320157027 Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:18:25,205 payments rid=4fb6efb186b04cc39ccb45a320157027 BD postgres payments: SELECT pagos (3 filas)
+2026-11-29 19:18:25,205 payments rid=4fb6efb186b04cc39ccb45a320157027 caller=graphql GET /internal/payments -> 200 4ms
+2026-11-29 19:18:27,245 payments rid=845c30e60ffe4e92a139c9eb97d88c1e Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:18:27,261 payments rid=0fc43ed2a0ca40499709bd1904881190 Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:18:27,263 payments rid=845c30e60ffe4e92a139c9eb97d88c1e BD postgres payments: SELECT pagos (3 filas)
+2026-11-29 19:18:27,263 payments rid=845c30e60ffe4e92a139c9eb97d88c1e caller=graphql GET /internal/payments -> 200 18ms
+2026-11-29 19:18:27,266 payments rid=0fc43ed2a0ca40499709bd1904881190 BD postgres payments: SELECT pagos (1 filas)
+2026-11-29 19:18:27,266 payments rid=0fc43ed2a0ca40499709bd1904881190 caller=graphql GET /internal/payments -> 200 8ms
+2026-11-29 19:19:20,238 payments rid=84eb99f6974246169b77495a161a2d2b Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:19:20,238 payments rid=495d7ba5428145afb5aa159776b85ccf Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:19:20,240 payments rid=84eb99f6974246169b77495a161a2d2b BD postgres payments: SELECT pagos (1 filas)
+2026-11-29 19:19:20,240 payments rid=495d7ba5428145afb5aa159776b85ccf BD postgres payments: SELECT pagos (3 filas)
+2026-11-29 19:19:20,240 payments rid=84eb99f6974246169b77495a161a2d2b caller=graphql GET /internal/payments -> 200 30ms
+2026-11-29 19:19:20,241 payments rid=495d7ba5428145afb5aa159776b85ccf caller=graphql GET /internal/payments -> 200 29ms
+2026-11-29 19:19:23,936 payments rid=4d3c30455e9643cca41ec4a6fe6cb52f Vault secret/payments v1: credencial de gateway verificada -> permitido
+2026-11-29 19:19:23,941 payments rid=4d3c30455e9643cca41ec4a6fe6cb52f BD postgres payments: SELECT pagos (0 filas)
+2026-11-29 19:19:23,942 payments rid=4d3c30455e9643cca41ec4a6fe6cb52f BD postgres payments: INSERT pagos (1 filas)
+2026-11-29 19:19:23,943 payments rid=4d3c30455e9643cca41ec4a6fe6cb52f pago iniciado id=PAY-664F51160F3A pedido=1005 metodo=transferencia
+2026-11-29 19:19:23,944 payments rid=4d3c30455e9643cca41ec4a6fe6cb52f BD postgres payments: SELECT pagos (1 filas)
+2026-11-29 19:19:23,944 payments rid=4d3c30455e9643cca41ec4a6fe6cb52f caller=gateway POST /payments -> 201 9ms
+2026-11-29 19:19:24,316 payments rid=1bc44596cd224432970e336be84f5992 Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:19:24,320 payments rid=1bc44596cd224432970e336be84f5992 BD postgres payments: SELECT pagos (1 filas)
+2026-11-29 19:19:24,320 payments rid=85b4888c119e4ed99670965af29ab1a0 Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:19:24,321 payments rid=1bc44596cd224432970e336be84f5992 caller=graphql GET /internal/payments -> 200 11ms
+2026-11-29 19:19:24,323 payments rid=85b4888c119e4ed99670965af29ab1a0 BD postgres payments: SELECT pagos (4 filas)
+2026-11-29 19:19:24,324 payments rid=85b4888c119e4ed99670965af29ab1a0 caller=graphql GET /internal/payments -> 200 8ms
+2026-11-29 19:19:25,782 payments rid=a19a21f54e464cb594eca288d2ba5f2f Vault secret/payments v1: credencial de gateway verificada -> permitido
+2026-11-29 19:19:25,784 payments rid=a19a21f54e464cb594eca288d2ba5f2f BD postgres payments: SELECT pagos (1 filas)
+2026-11-29 19:19:25,789 payments rid=a19a21f54e464cb594eca288d2ba5f2f BD postgres payments: SELECT pagos (1 filas)
+2026-11-29 19:19:25,789 payments rid=a19a21f54e464cb594eca288d2ba5f2f BD postgres payments: UPDATE pagos (1 filas)
+2026-11-29 19:19:25,807 payments rid=a19a21f54e464cb594eca288d2ba5f2f BD postgres payments: UPDATE pagos (1 filas)
+2026-11-29 19:19:25,807 payments transferencia confirmada pago=PAY-664F51160F3A por=USR-003
+2026-11-29 19:19:25,808 payments rid=a19a21f54e464cb594eca288d2ba5f2f BD postgres payments: SELECT pagos (1 filas)
+2026-11-29 19:19:25,808 payments rid=a19a21f54e464cb594eca288d2ba5f2f caller=gateway POST /admin/payments/PAY-664F51160F3A/confirmar -> 200 27ms
+2026-11-29 19:19:25,870 payments rid=c54af37b8cb74526b7046384e8cdb7ce Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:19:25,872 payments rid=0c75c9e72d954e07968a62b40bbcac5c Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:19:25,877 payments rid=0c75c9e72d954e07968a62b40bbcac5c BD postgres payments: SELECT pagos (1 filas)
+2026-11-29 19:19:25,877 payments rid=c54af37b8cb74526b7046384e8cdb7ce BD postgres payments: SELECT pagos (4 filas)
+2026-11-29 19:19:25,877 payments rid=0c75c9e72d954e07968a62b40bbcac5c caller=graphql GET /internal/payments -> 200 6ms
+2026-11-29 19:19:25,878 payments rid=c54af37b8cb74526b7046384e8cdb7ce caller=graphql GET /internal/payments -> 200 9ms
+2026-11-29 19:19:27,422 payments rid=8702e20fd1dc40e8b7e35008a15c27c6 Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:19:27,423 payments rid=8702e20fd1dc40e8b7e35008a15c27c6 BD postgres payments: SELECT pagos (4 filas)
+2026-11-29 19:19:27,424 payments rid=8702e20fd1dc40e8b7e35008a15c27c6 caller=graphql GET /internal/payments -> 200 3ms
+2026-11-29 19:19:29,653 payments rid=0ccbc6cbf9c246c098a1dcb5cd4bddf1 Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:19:29,660 payments rid=0ccbc6cbf9c246c098a1dcb5cd4bddf1 BD postgres payments: SELECT pagos (4 filas)
+2026-11-29 19:19:29,660 payments rid=0ccbc6cbf9c246c098a1dcb5cd4bddf1 caller=graphql GET /internal/payments -> 200 8ms
+2026-11-29 19:19:29,666 payments rid=66c57be7ae364778b9eeef9728948fd8 Vault secret/payments v1: credencial de graphql verificada -> permitido
+2026-11-29 19:19:29,666 payments rid=66c57be7ae364778b9eeef9728948fd8 BD postgres payments: SELECT pagos (1 filas)
+2026-11-29 19:19:29,667 payments rid=66c57be7ae364778b9eeef9728948fd8 caller=graphql GET /internal/payments -> 200 2ms
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [13759]

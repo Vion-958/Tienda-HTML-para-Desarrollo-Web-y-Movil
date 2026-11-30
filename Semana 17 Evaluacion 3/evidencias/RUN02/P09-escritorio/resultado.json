@@ -1,0 +1,84 @@
+{
+  "prueba": "P09",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA09",
+  "inicio": "2026-11-29T18:58:27-03:00",
+  "fin": "2026-11-29T18:58:29-03:00",
+  "estado": "aprobada",
+  "esperado": "Contrato: 404 sin datos para 1002 y pedido null en GraphQL; 409 para 1001. Datos: 1001 y 1002 sin cambios.",
+  "observado": "Se cumplieron las 6 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como ana",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "leer pedido ajeno: 404 sin datos",
+      "esperado": "404 sin order",
+      "observado": "(404, {'detail': 'Pedido no encontrado'})",
+      "ok": true
+    },
+    {
+      "criterio": "cancelar pedido ajeno: 404",
+      "esperado": "404",
+      "observado": "404",
+      "ok": true
+    },
+    {
+      "criterio": "GraphQL pedido ajeno: null",
+      "esperado": "data.pedido = null",
+      "observado": "{'data': {'pedido': None}}",
+      "ok": true
+    },
+    {
+      "criterio": "cancelar pedido pagado: 409",
+      "esperado": "409",
+      "observado": "(409, 'Este pedido ya fue pagado: no se puede cancelar desde la web. Escríbenos para gestionarlo.')",
+      "ok": true
+    },
+    {
+      "criterio": "sin cambios en la base",
+      "esperado": "[{'id': 1001, 'user_id': 'USR-001', 'estado': 'pagado', 'actualizado': '2026-11-29 21:57:54'}, {'id': 1002, 'user_id': 'USR-003', 'estado': 'pendiente_pago', 'actualizado': '2026-11-29 21:57:54'}]",
+      "observado": "[{'id': 1001, 'user_id': 'USR-001', 'estado': 'pagado', 'actualizado': '2026-11-29 21:57:54'}, {'id': 1002, 'user_id': 'USR-003', 'estado': 'pendiente_pago', 'actualizado': '2026-11-29 21:57:54'}]",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN02-E050",
+    "RUN02-E051",
+    "RUN02-E052",
+    "RUN02-E053",
+    "RUN02-E054"
+  ],
+  "x_request_ids": [
+    "120f983bce794c6dbfc37b1d1327d9d4",
+    "1660b673c9ad49dbb1ba9d3886289ec1",
+    "47b665f5dcc64e69862ea02fc4320236",
+    "51d25562cb51465a85b82c1996fab83f",
+    "5817284b91d149499526ad3f308a086c",
+    "9eabb4ea606547bab2396130884af98f",
+    "a7fa56c34589441c96bb97822de1cf76",
+    "b0b3950609f5424daff5953344662577",
+    "e5ba5b3c3f8e4039a184659479b90c41"
+  ],
+  "referencias": [
+    "120f983bce794c6dbfc37b1d1327d9d4",
+    "1660b673c9ad49dbb1ba9d3886289ec1",
+    "5817284b91d149499526ad3f308a086c",
+    "a7fa56c34589441c96bb97822de1cf76",
+    "b0b3950609f5424daff5953344662577"
+  ],
+  "motivo": ""
+}

@@ -1,0 +1,106 @@
+{
+  "prueba": "P12",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA12",
+  "inicio": "2026-11-29T18:59:38-03:00",
+  "fin": "2026-11-29T18:59:42-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: «Datos guardados.» y valores nuevos tras recargar y en la sesión nueva. Contrato: PUT /api/clients/me 200. Datos: fila de clients actualizada.",
+  "observado": "Se cumplieron las 8 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r02mper",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "Mis datos cargado",
+      "esperado": "correo precargado",
+      "observado": "correo precargado",
+      "ok": true
+    },
+    {
+      "criterio": "«Datos guardados.»",
+      "esperado": "Datos guardados.",
+      "observado": "Datos guardados.",
+      "ok": true
+    },
+    {
+      "criterio": "persiste al recargar",
+      "esperado": "Ñuñoa",
+      "observado": "Ñuñoa",
+      "ok": true
+    },
+    {
+      "criterio": "sesión iniciada como r02mper",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "Mis datos cargado",
+      "esperado": "correo precargado",
+      "observado": "correo precargado",
+      "ok": true
+    },
+    {
+      "criterio": "persiste en una sesión nueva",
+      "esperado": "{'pTelefono': '+56977776666', 'pDireccion': 'Los Aromos 45, depto 12', 'pComuna': 'Ñuñoa'}",
+      "observado": "{'pTelefono': '+56977776666', 'pDireccion': 'Los Aromos 45, depto 12', 'pComuna': 'Ñuñoa'}",
+      "ok": true
+    },
+    {
+      "criterio": "clients guarda los valores",
+      "esperado": "{'pTelefono': '+56977776666', 'pDireccion': 'Los Aromos 45, depto 12', 'pComuna': 'Ñuñoa'}",
+      "observado": "{'pTelefono': '+56977776666', 'pDireccion': 'Los Aromos 45, depto 12', 'pComuna': 'Ñuñoa'}",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN02-E161",
+    "RUN02-E162",
+    "RUN02-E163",
+    "RUN02-E164",
+    "RUN02-E165",
+    "RUN02-E166"
+  ],
+  "x_request_ids": [
+    "04e3ad19cf704db59b8685ca31edffd6",
+    "3654000a1f7648968abda25386db5652",
+    "3c32f5a707c84a16ab119c1aa4322a1e",
+    "43abafd111274250a3620b2d9a73833c",
+    "79f9345719c04feaa262a8b36b49e85e",
+    "8369a5b82e3c4305854edd5c9f07d35b",
+    "86a89420fe4142119f9e85ca1096a10a",
+    "995112d9ea654aea9c9f970f83ab3d0f",
+    "9ea5cb51a5c24283ae62324d3b20a963",
+    "ba0eb08ec78d4eb6a30f1dd3d57432d7",
+    "d8b8a5bff80b49978bbeeec3d6cc9fed",
+    "d9d4e5d9a9a7466d8b78881a0ac83069",
+    "e44bd286241749fc9c1216d806ebff6e",
+    "f92624d954f24adc8899669ca4299ecc",
+    "fce878489a5747f3b88003ec06ef2520"
+  ],
+  "referencias": [
+    "79f9345719c04feaa262a8b36b49e85e",
+    "995112d9ea654aea9c9f970f83ab3d0f",
+    "9ea5cb51a5c24283ae62324d3b20a963",
+    "e44bd286241749fc9c1216d806ebff6e"
+  ],
+  "motivo": ""
+}

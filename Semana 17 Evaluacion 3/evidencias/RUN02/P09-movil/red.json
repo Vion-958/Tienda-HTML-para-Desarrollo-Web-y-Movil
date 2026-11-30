@@ -1,0 +1,229 @@
+[
+  {
+    "hora": "2026-11-29T18:59:30-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "e5b09c2a32ce413090e0dc921d489e4b",
+    "cabeceras_respuesta": {
+      "x-request-id": "e5b09c2a32ce413090e0dc921d489e4b",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "e5b09c2a32ce413090e0dc921d489e4b"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:59:30-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/auth/me",
+    "estado": 401,
+    "x_request_id": "0a62d2f0ab5f4db5a20b3faf813e95a7",
+    "cabeceras_respuesta": {
+      "x-request-id": "0a62d2f0ab5f4db5a20b3faf813e95a7",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Sesión requerida",
+      "request_id": "0a62d2f0ab5f4db5a20b3faf813e95a7"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:59:30-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 200,
+    "x_request_id": "8838d07f424a46d8ab7d05a90ed508ff",
+    "cabeceras_respuesta": {
+      "x-request-id": "8838d07f424a46d8ab7d05a90ed508ff",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "username": "ana",
+      "password": "[oculto]"
+    },
+    "respuesta": {
+      "user_id": "USR-001",
+      "username": "ana",
+      "roles": [
+        "user"
+      ],
+      "expires_in": 1799
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:59:30-03:00",
+    "origen": "navegador",
+    "metodo": "GET",
+    "ruta": "/api/clients/me",
+    "estado": 200,
+    "x_request_id": "10a57051ab9d4ccf937874126ce0f608",
+    "cabeceras_respuesta": {
+      "x-request-id": "10a57051ab9d4ccf937874126ce0f608",
+      "content-type": "application/json"
+    },
+    "enviado": null,
+    "respuesta": {
+      "client": {
+        "user_id": "USR-001",
+        "nombre": "Ana Perez",
+        "email": "ana@example.com",
+        "telefono": "+56911111111",
+        "direccion": "Av. Siempre Viva 742",
+        "comuna": "Providencia"
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:59:30-03:00",
+    "origen": "navegador",
+    "metodo": "POST",
+    "ruta": "/api/graphql",
+    "estado": 200,
+    "x_request_id": "4f32b85c32504086a2435ae383296dcd",
+    "cabeceras_respuesta": {
+      "x-request-id": "4f32b85c32504086a2435ae383296dcd",
+      "content-type": "application/json"
+    },
+    "enviado": {
+      "query": "query { misPedidos(tamano: 20) { total pedidos { id estado entrega comuna total creado metodoPago\n    items { nombre cantidad productoId producto { imagen } }\n    pago { id estado metodo } } } }",
+      "variables": {}
+    },
+    "respuesta": {
+      "data": {
+        "misPedidos": {
+          "total": 2,
+          "pedidos": [
+            {
+              "id": 1003,
+              "estado": "pendiente_pago",
+              "entrega": "retiro",
+              "comuna": "",
+              "total": 10400,
+              "creado": "2026-11-29 21:57:54",
+              "metodoPago": "tarjeta",
+              "items": [
+                {
+                  "nombre": "Alfajores bañados en chocolate",
+                  "cantidad": 2,
+                  "productoId": "choco-7",
+                  "producto": {
+                    "imagen": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?q=80&w=500&auto=format&fit=crop"
+                  }
+                }
+              ],
+              "pago": null
+            },
+            {
+              "id": 1001,
+              "estado": "pagado",
+              "entrega": "retiro",
+              "comuna": "",
+              "total": 15800,
+              "creado": "2026-11-29 21:57:54",
+              "metodoPago": "tarjeta",
+              "items": [
+                {
+                  "nombre": "Torta tres leches de chocolate",
+                  "cantidad": 1,
+                  "productoId": "choco-1",
+                  "producto": {
+                    "imagen": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=500&auto=format&fit=crop"
+                  }
+                }
+              ],
+              "pago": {
+                "id": "PAY-SEED-1001",
+                "estado": "aprobado",
+                "metodo": "tarjeta"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:59:30-03:00",
+    "origen": "api",
+    "metodo": "GET",
+    "ruta": "/api/orders/1002",
+    "estado": 404,
+    "x_request_id": "fbc0beea633c4ec5a85bc73aac381f06",
+    "cabeceras_respuesta": {
+      "content-type": "application/json",
+      "x-request-id": "fbc0beea633c4ec5a85bc73aac381f06"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Pedido no encontrado"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:59:30-03:00",
+    "origen": "api",
+    "metodo": "POST",
+    "ruta": "/api/orders/1002/cancel",
+    "estado": 404,
+    "x_request_id": "d621e054e63c41198b51a93161ce266c",
+    "cabeceras_respuesta": {
+      "content-type": "application/json",
+      "x-request-id": "d621e054e63c41198b51a93161ce266c"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Pedido no encontrado"
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:59:30-03:00",
+    "origen": "api",
+    "metodo": "POST",
+    "ruta": "/api/graphql",
+    "estado": 200,
+    "x_request_id": "c6595539623d4e0dae3dbd4b10784a05",
+    "cabeceras_respuesta": {
+      "content-type": "application/json",
+      "x-request-id": "c6595539623d4e0dae3dbd4b10784a05"
+    },
+    "enviado": {
+      "query": "query { pedido(id: 1002) { id estado total } }"
+    },
+    "respuesta": {
+      "data": {
+        "pedido": null
+      }
+    },
+    "error": null
+  },
+  {
+    "hora": "2026-11-29T18:59:30-03:00",
+    "origen": "api",
+    "metodo": "POST",
+    "ruta": "/api/orders/1001/cancel",
+    "estado": 409,
+    "x_request_id": "25fc9d12b8f64fa29134f53b6ee0367b",
+    "cabeceras_respuesta": {
+      "content-type": "application/json",
+      "x-request-id": "25fc9d12b8f64fa29134f53b6ee0367b"
+    },
+    "enviado": null,
+    "respuesta": {
+      "detail": "Este pedido ya fue pagado: no se puede cancelar desde la web. Escríbenos para gestionarlo."
+    },
+    "error": null
+  }
+]

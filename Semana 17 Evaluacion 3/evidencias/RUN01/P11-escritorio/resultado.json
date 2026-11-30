@@ -1,0 +1,60 @@
+{
+  "prueba": "P11",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA11",
+  "inicio": "2026-11-29T18:56:09-03:00",
+  "fin": "2026-11-29T18:56:11-03:00",
+  "estado": "aprobada",
+  "esperado": "Contrato: ambas con errors y sin data útil.",
+  "observado": "Se cumplieron las 3 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como ana",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "consulta con 12 alias rechazada",
+      "esperado": "errors y sin datos",
+      "observado": "(200, [{'message': '12 aliases found. Allowed: 10'}])",
+      "ok": true
+    },
+    {
+      "criterio": "pedidosAdmin rechazado para el rol user",
+      "esperado": "errors y sin datos",
+      "observado": "(200, [{'message': 'Se requiere el rol admin', 'locations': [{'line': 1, 'column': 9}], 'path': ['pedidosAdmin']}])",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN01-E060",
+    "RUN01-E061",
+    "RUN01-E062"
+  ],
+  "x_request_ids": [
+    "7118220136fc44abbdbbe2125840a431",
+    "7fa8c915f64348f193473c65b46b9b6f",
+    "ac288730dddb4f7196def896a425fa12",
+    "b533b32693524133af6c1810ef6e72ab",
+    "ba28f02fcf3e49e0ab6ebe169a54b433",
+    "d691d19c92594804ae79c83829fd34cc",
+    "e8fa2b32b70649c59b2c4ce4c38977b1"
+  ],
+  "referencias": [
+    "ac288730dddb4f7196def896a425fa12",
+    "d691d19c92594804ae79c83829fd34cc",
+    "e8fa2b32b70649c59b2c4ce4c38977b1"
+  ],
+  "motivo": ""
+}

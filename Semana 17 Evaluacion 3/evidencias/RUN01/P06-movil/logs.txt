@@ -1,0 +1,135 @@
+[auth] 2026-11-29 18:57:06,826 auth rid=6a7f61e2a3d54a4db97b77503b89de47 Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 18:57:06,829 auth rid=6a7f61e2a3d54a4db97b77503b89de47 BD postgres auth: SELECT usuarios (1 filas)
+[auth] 2026-11-29 18:57:06,863 auth rid=6a7f61e2a3d54a4db97b77503b89de47 BD postgres auth: DELETE sesiones (0 filas)
+[auth] 2026-11-29 18:57:06,863 auth rid=6a7f61e2a3d54a4db97b77503b89de47 BD postgres auth: INSERT sesiones (1 filas)
+[auth] 2026-11-29 18:57:06,866 auth rid=6a7f61e2a3d54a4db97b77503b89de47 autenticacion: usuario r01mcli (USR-051A51) inicio sesion, roles=user
+[auth] 2026-11-29 18:57:06,867 auth rid=6a7f61e2a3d54a4db97b77503b89de47 caller=gateway POST /login -> 200 55ms
+[gateway] 2026-11-29 18:57:06,868 gateway rid=6a7f61e2a3d54a4db97b77503b89de47 login ok user=USR-051A51
+[gateway] 2026-11-29 18:57:06,877 gateway rid=173f591bc8fb412685099691c0312101 pide validacion de la sesion a Auth Service (POST /introspect)
+[auth] 2026-11-29 18:57:06,881 auth rid=173f591bc8fb412685099691c0312101 Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 18:57:06,882 auth rid=173f591bc8fb412685099691c0312101 BD postgres auth: SELECT sesiones (1 filas)
+[auth] 2026-11-29 18:57:06,882 auth rid=173f591bc8fb412685099691c0312101 autorizacion: sesion valida usuario=r01mcli (USR-051A51) roles=user
+[auth] 2026-11-29 18:57:06,882 auth rid=173f591bc8fb412685099691c0312101 caller=gateway POST /introspect -> 200 3ms
+[gateway] 2026-11-29 18:57:06,887 gateway rid=173f591bc8fb412685099691c0312101 Auth Service: sesion valida user=USR-051A51 roles=user
+[gateway] 2026-11-29 18:57:06,888 gateway rid=173f591bc8fb412685099691c0312101 enruta a clients GET /clients/me con la credencial token_clients de Vault secret/gateway v1
+[clients] 2026-11-29 18:57:06,896 clients rid=173f591bc8fb412685099691c0312101 Vault secret/clients v1: credencial de gateway verificada -> permitido
+[clients] 2026-11-29 18:57:06,897 clients rid=173f591bc8fb412685099691c0312101 BD postgres clients: SELECT clientes (1 filas)
+[clients] 2026-11-29 18:57:06,897 clients rid=173f591bc8fb412685099691c0312101 caller=gateway GET /clients/me -> 200 4ms
+[gateway] 2026-11-29 18:57:06,898 gateway rid=173f591bc8fb412685099691c0312101 user=USR-051A51 ruta=S13 GET /api/clients/me -> 200 11ms
+[gateway] 2026-11-29 18:57:07,225 gateway rid=0ebb5555979247959054bfa57d260882 pide validacion de la sesion a Auth Service (POST /introspect)
+[gateway] 2026-11-29 18:57:07,229 gateway rid=03380cefc93a495b8d4bee97381ca3ce enruta a inventory GET /products/choco-7 con la credencial token_inventory de Vault secret/gateway v1
+[auth] 2026-11-29 18:57:07,232 auth rid=0ebb5555979247959054bfa57d260882 Vault secret/auth v1: credencial de gateway verificada -> permitido
+[gateway] 2026-11-29 18:57:07,243 gateway rid=03380cefc93a495b8d4bee97381ca3ce user=- ruta=S02 GET /api/products/choco-7 -> 200 14ms
+[auth] 2026-11-29 18:57:07,244 auth rid=0ebb5555979247959054bfa57d260882 BD postgres auth: SELECT sesiones (1 filas)
+[auth] 2026-11-29 18:57:07,244 auth rid=0ebb5555979247959054bfa57d260882 autorizacion: sesion valida usuario=r01mcli (USR-051A51) roles=user
+[auth] 2026-11-29 18:57:07,244 auth rid=0ebb5555979247959054bfa57d260882 caller=gateway POST /introspect -> 200 17ms
+[gateway] 2026-11-29 18:57:07,246 gateway rid=0ebb5555979247959054bfa57d260882 Auth Service: sesion valida user=USR-051A51 roles=user
+[gateway] 2026-11-29 18:57:07,254 gateway rid=b8c9f64ed89341b78a3d7e533614b7f2 enruta a inventory GET /products con la credencial token_inventory de Vault secret/gateway v1
+[gateway] 2026-11-29 18:57:07,263 gateway rid=b8c9f64ed89341b78a3d7e533614b7f2 user=- ruta=S01 GET /api/products -> 200 10ms
+[gateway] 2026-11-29 18:57:07,649 gateway rid=8e3566cfee534fd6af606bdca3d37218 pide validacion de la sesion a Auth Service (POST /introspect)
+[auth] 2026-11-29 18:57:07,653 auth rid=8e3566cfee534fd6af606bdca3d37218 Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 18:57:07,654 auth rid=8e3566cfee534fd6af606bdca3d37218 BD postgres auth: SELECT sesiones (1 filas)
+[auth] 2026-11-29 18:57:07,655 auth rid=8e3566cfee534fd6af606bdca3d37218 autorizacion: sesion valida usuario=r01mcli (USR-051A51) roles=user
+[auth] 2026-11-29 18:57:07,655 auth rid=8e3566cfee534fd6af606bdca3d37218 caller=gateway POST /introspect -> 200 2ms
+[gateway] 2026-11-29 18:57:07,656 gateway rid=8e3566cfee534fd6af606bdca3d37218 Auth Service: sesion valida user=USR-051A51 roles=user
+[gateway] 2026-11-29 18:57:07,664 gateway rid=a0d046d031da4b61a6eda5b302eaf5a5 pide validacion de la sesion a Auth Service (POST /introspect)
+[auth] 2026-11-29 18:57:07,666 auth rid=a0d046d031da4b61a6eda5b302eaf5a5 Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 18:57:07,667 auth rid=a0d046d031da4b61a6eda5b302eaf5a5 BD postgres auth: SELECT sesiones (1 filas)
+[auth] 2026-11-29 18:57:07,667 auth rid=a0d046d031da4b61a6eda5b302eaf5a5 autorizacion: sesion valida usuario=r01mcli (USR-051A51) roles=user
+[auth] 2026-11-29 18:57:07,667 auth rid=a0d046d031da4b61a6eda5b302eaf5a5 caller=gateway POST /introspect -> 200 2ms
+[gateway] 2026-11-29 18:57:07,668 gateway rid=a0d046d031da4b61a6eda5b302eaf5a5 Auth Service: sesion valida user=USR-051A51 roles=user
+[gateway] 2026-11-29 18:57:07,682 gateway rid=d32d1297e5be421692ed96c3f5973097 pide validacion de la sesion a Auth Service (POST /introspect)
+[auth] 2026-11-29 18:57:07,687 auth rid=d32d1297e5be421692ed96c3f5973097 Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 18:57:07,688 auth rid=d32d1297e5be421692ed96c3f5973097 BD postgres auth: SELECT sesiones (1 filas)
+[auth] 2026-11-29 18:57:07,688 auth rid=d32d1297e5be421692ed96c3f5973097 autorizacion: sesion valida usuario=r01mcli (USR-051A51) roles=user
+[auth] 2026-11-29 18:57:07,689 auth rid=d32d1297e5be421692ed96c3f5973097 caller=gateway POST /introspect -> 200 3ms
+[gateway] 2026-11-29 18:57:07,690 gateway rid=d32d1297e5be421692ed96c3f5973097 Auth Service: sesion valida user=USR-051A51 roles=user
+[gateway] 2026-11-29 18:57:07,691 gateway rid=d32d1297e5be421692ed96c3f5973097 enruta a clients GET /clients/me con la credencial token_clients de Vault secret/gateway v1
+[clients] 2026-11-29 18:57:07,693 clients rid=d32d1297e5be421692ed96c3f5973097 Vault secret/clients v1: credencial de gateway verificada -> permitido
+[clients] 2026-11-29 18:57:07,693 clients rid=d32d1297e5be421692ed96c3f5973097 BD postgres clients: SELECT clientes (1 filas)
+[gateway] 2026-11-29 18:57:07,694 gateway rid=d32d1297e5be421692ed96c3f5973097 user=USR-051A51 ruta=S13 GET /api/clients/me -> 200 4ms
+[clients] 2026-11-29 18:57:07,694 clients rid=d32d1297e5be421692ed96c3f5973097 caller=gateway GET /clients/me -> 200 1ms
+[gateway] 2026-11-29 18:57:08,057 gateway rid=0a6d21e354914b2a88622997665f64f2 pide validacion de la sesion a Auth Service (POST /introspect)
+[auth] 2026-11-29 18:57:08,060 auth rid=0a6d21e354914b2a88622997665f64f2 Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 18:57:08,062 auth rid=0a6d21e354914b2a88622997665f64f2 BD postgres auth: SELECT sesiones (1 filas)
+[auth] 2026-11-29 18:57:08,062 auth rid=0a6d21e354914b2a88622997665f64f2 autorizacion: sesion valida usuario=r01mcli (USR-051A51) roles=user
+[auth] 2026-11-29 18:57:08,063 auth rid=0a6d21e354914b2a88622997665f64f2 caller=gateway POST /introspect -> 200 3ms
+[gateway] 2026-11-29 18:57:08,064 gateway rid=0a6d21e354914b2a88622997665f64f2 Auth Service: sesion valida user=USR-051A51 roles=user
+[gateway] 2026-11-29 18:57:08,065 gateway rid=0a6d21e354914b2a88622997665f64f2 enruta a clients PUT /clients/me con la credencial token_clients de Vault secret/gateway v1
+[clients] 2026-11-29 18:57:08,070 clients rid=0a6d21e354914b2a88622997665f64f2 Vault secret/clients v1: credencial de gateway verificada -> permitido
+[clients] 2026-11-29 18:57:08,072 clients rid=0a6d21e354914b2a88622997665f64f2 BD postgres clients: SELECT clientes (0 filas)
+[clients] 2026-11-29 18:57:08,072 clients rid=0a6d21e354914b2a88622997665f64f2 BD postgres clients: INSERT clientes (1 filas)
+[clients] 2026-11-29 18:57:08,072 clients rid=0a6d21e354914b2a88622997665f64f2 BD postgres clients: SELECT clientes (1 filas)
+[clients] 2026-11-29 18:57:08,074 clients rid=0a6d21e354914b2a88622997665f64f2 caller=gateway PUT /clients/me -> 200 4ms
+[gateway] 2026-11-29 18:57:08,075 gateway rid=0a6d21e354914b2a88622997665f64f2 user=USR-051A51 ruta=S14 PUT /api/clients/me -> 200 10ms
+[gateway] 2026-11-29 18:57:08,082 gateway rid=c87de23ce3d9402b9e098e8ac34b3100 pide validacion de la sesion a Auth Service (POST /introspect)
+[auth] 2026-11-29 18:57:08,085 auth rid=c87de23ce3d9402b9e098e8ac34b3100 Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 18:57:08,086 auth rid=c87de23ce3d9402b9e098e8ac34b3100 BD postgres auth: SELECT sesiones (1 filas)
+[auth] 2026-11-29 18:57:08,086 auth rid=c87de23ce3d9402b9e098e8ac34b3100 autorizacion: sesion valida usuario=r01mcli (USR-051A51) roles=user
+[auth] 2026-11-29 18:57:08,086 auth rid=c87de23ce3d9402b9e098e8ac34b3100 caller=gateway POST /introspect -> 200 2ms
+[gateway] 2026-11-29 18:57:08,087 gateway rid=c87de23ce3d9402b9e098e8ac34b3100 Auth Service: sesion valida user=USR-051A51 roles=user
+[gateway] 2026-11-29 18:57:08,088 gateway rid=c87de23ce3d9402b9e098e8ac34b3100 enruta a orders POST /orders con la credencial token_orders de Vault secret/gateway v1
+[orders] 2026-11-29 18:57:08,091 orders rid=c87de23ce3d9402b9e098e8ac34b3100 Vault secret/orders v1: credencial de gateway verificada -> permitido
+[orders] 2026-11-29 18:57:08,092 orders rid=c87de23ce3d9402b9e098e8ac34b3100 BD postgres orders: INSERT pedidos (1 filas)
+[orders] 2026-11-29 18:57:08,093 orders rid=c87de23ce3d9402b9e098e8ac34b3100 llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+[orders] 2026-11-29 18:57:08,094 orders rid=c87de23ce3d9402b9e098e8ac34b3100 llama a inventory POST /internal/reservations/1019/release con token_inventory de Vault secret/orders v1
+[orders] 2026-11-29 18:57:08,094 orders rid=c87de23ce3d9402b9e098e8ac34b3100 no se pudo liberar stock pedido=1019
+[orders] 2026-11-29 18:57:08,095 orders rid=c87de23ce3d9402b9e098e8ac34b3100 BD postgres orders: UPDATE pedidos (1 filas)
+[orders] 2026-11-29 18:57:08,095 orders rid=c87de23ce3d9402b9e098e8ac34b3100 inventory no responde, pedido=1019 fallido
+[gateway] 2026-11-29 18:57:08,096 gateway rid=c87de23ce3d9402b9e098e8ac34b3100 user=USR-051A51 ruta=S07 POST /api/orders -> 503 9ms
+[orders] 2026-11-29 18:57:08,096 orders rid=c87de23ce3d9402b9e098e8ac34b3100 caller=gateway POST /orders -> 503 6ms
+[gateway] 2026-11-29 18:57:08,989 gateway rid=49e7d62ae48e483c91e5f2fb604210e9 pide validacion de la sesion a Auth Service (POST /introspect)
+[auth] 2026-11-29 18:57:08,993 auth rid=49e7d62ae48e483c91e5f2fb604210e9 Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 18:57:08,995 auth rid=49e7d62ae48e483c91e5f2fb604210e9 BD postgres auth: SELECT sesiones (1 filas)
+[auth] 2026-11-29 18:57:08,995 auth rid=49e7d62ae48e483c91e5f2fb604210e9 autorizacion: sesion valida usuario=r01mcli (USR-051A51) roles=user
+[auth] 2026-11-29 18:57:08,996 auth rid=49e7d62ae48e483c91e5f2fb604210e9 caller=gateway POST /introspect -> 200 5ms
+[gateway] 2026-11-29 18:57:08,997 gateway rid=49e7d62ae48e483c91e5f2fb604210e9 Auth Service: sesion valida user=USR-051A51 roles=user
+[gateway] 2026-11-29 18:57:08,998 gateway rid=49e7d62ae48e483c91e5f2fb604210e9 enruta a clients PUT /clients/me con la credencial token_clients de Vault secret/gateway v1
+[clients] 2026-11-29 18:57:09,000 clients rid=49e7d62ae48e483c91e5f2fb604210e9 Vault secret/clients v1: credencial de gateway verificada -> permitido
+[clients] 2026-11-29 18:57:09,001 clients rid=49e7d62ae48e483c91e5f2fb604210e9 BD postgres clients: SELECT clientes (0 filas)
+[clients] 2026-11-29 18:57:09,001 clients rid=49e7d62ae48e483c91e5f2fb604210e9 BD postgres clients: INSERT clientes (1 filas)
+[clients] 2026-11-29 18:57:09,001 clients rid=49e7d62ae48e483c91e5f2fb604210e9 BD postgres clients: SELECT clientes (1 filas)
+[clients] 2026-11-29 18:57:09,003 clients rid=49e7d62ae48e483c91e5f2fb604210e9 caller=gateway PUT /clients/me -> 200 3ms
+[gateway] 2026-11-29 18:57:09,004 gateway rid=49e7d62ae48e483c91e5f2fb604210e9 user=USR-051A51 ruta=S14 PUT /api/clients/me -> 200 6ms
+[gateway] 2026-11-29 18:57:09,022 gateway rid=d467e20a59e44aad995bbf50b259813f pide validacion de la sesion a Auth Service (POST /introspect)
+[auth] 2026-11-29 18:57:09,024 auth rid=d467e20a59e44aad995bbf50b259813f Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 18:57:09,025 auth rid=d467e20a59e44aad995bbf50b259813f BD postgres auth: SELECT sesiones (1 filas)
+[auth] 2026-11-29 18:57:09,025 auth rid=d467e20a59e44aad995bbf50b259813f autorizacion: sesion valida usuario=r01mcli (USR-051A51) roles=user
+[auth] 2026-11-29 18:57:09,026 auth rid=d467e20a59e44aad995bbf50b259813f caller=gateway POST /introspect -> 200 3ms
+[gateway] 2026-11-29 18:57:09,027 gateway rid=d467e20a59e44aad995bbf50b259813f Auth Service: sesion valida user=USR-051A51 roles=user
+[gateway] 2026-11-29 18:57:09,027 gateway rid=d467e20a59e44aad995bbf50b259813f enruta a orders POST /orders con la credencial token_orders de Vault secret/gateway v1
+[orders] 2026-11-29 18:57:09,030 orders rid=d467e20a59e44aad995bbf50b259813f Vault secret/orders v1: credencial de gateway verificada -> permitido
+[orders] 2026-11-29 18:57:09,031 orders rid=d467e20a59e44aad995bbf50b259813f BD postgres orders: INSERT pedidos (1 filas)
+[orders] 2026-11-29 18:57:09,032 orders rid=d467e20a59e44aad995bbf50b259813f llama a inventory POST /internal/reservations con token_inventory de Vault secret/orders v1
+[inventory] 2026-11-29 18:57:09,035 inventory rid=d467e20a59e44aad995bbf50b259813f Vault secret/inventory v1: credencial de orders verificada -> permitido
+[inventory] 2026-11-29 18:57:09,041 inventory rid=d467e20a59e44aad995bbf50b259813f BD postgres inventory: SELECT reservas (0 filas)
+[inventory] 2026-11-29 18:57:09,041 inventory rid=d467e20a59e44aad995bbf50b259813f BD postgres inventory: SELECT productos (1 filas)
+[inventory] 2026-11-29 18:57:09,042 inventory rid=d467e20a59e44aad995bbf50b259813f BD postgres inventory: UPDATE productos (1 filas)
+[inventory] 2026-11-29 18:57:09,043 inventory rid=d467e20a59e44aad995bbf50b259813f BD postgres inventory: INSERT reservas (1 filas)
+[inventory] 2026-11-29 18:57:09,043 inventory rid=d467e20a59e44aad995bbf50b259813f BD postgres inventory: SELECT reservas (1 filas)
+[inventory] 2026-11-29 18:57:09,045 inventory rid=d467e20a59e44aad995bbf50b259813f caller=orders POST /internal/reservations -> 200 12ms
+[orders] 2026-11-29 18:57:09,048 orders rid=d467e20a59e44aad995bbf50b259813f BD postgres orders: INSERT pedido_items (1 filas)
+[orders] 2026-11-29 18:57:09,048 orders rid=d467e20a59e44aad995bbf50b259813f BD postgres orders: UPDATE pedidos (1 filas)
+[orders] 2026-11-29 18:57:09,048 orders rid=d467e20a59e44aad995bbf50b259813f BD postgres orders: INSERT pedido_eventos (1 filas)
+[orders] 2026-11-29 18:57:09,049 orders rid=d467e20a59e44aad995bbf50b259813f BD postgres orders: SELECT pedidos (1 filas)
+[orders] 2026-11-29 18:57:09,049 orders rid=d467e20a59e44aad995bbf50b259813f BD postgres orders: SELECT pedido_items (1 filas)
+[orders] 2026-11-29 18:57:09,050 orders rid=d467e20a59e44aad995bbf50b259813f pedido creado id=1020 user=USR-051A51 total=5200
+[orders] 2026-11-29 18:57:09,050 orders rid=d467e20a59e44aad995bbf50b259813f caller=gateway POST /orders -> 201 22ms
+[gateway] 2026-11-29 18:57:09,052 gateway rid=d467e20a59e44aad995bbf50b259813f user=USR-051A51 ruta=S07 POST /api/orders -> 201 25ms
+[gateway] 2026-11-29 18:57:09,059 gateway rid=6f797f9a8f4c44478346a4f9f6434571 pide validacion de la sesion a Auth Service (POST /introspect)
+[auth] 2026-11-29 18:57:09,062 auth rid=6f797f9a8f4c44478346a4f9f6434571 Vault secret/auth v1: credencial de gateway verificada -> permitido
+[auth] 2026-11-29 18:57:09,063 auth rid=6f797f9a8f4c44478346a4f9f6434571 BD postgres auth: SELECT sesiones (1 filas)
+[auth] 2026-11-29 18:57:09,063 auth rid=6f797f9a8f4c44478346a4f9f6434571 autorizacion: sesion valida usuario=r01mcli (USR-051A51) roles=user
+[auth] 2026-11-29 18:57:09,064 auth rid=6f797f9a8f4c44478346a4f9f6434571 caller=gateway POST /introspect -> 200 3ms
+[gateway] 2026-11-29 18:57:09,065 gateway rid=6f797f9a8f4c44478346a4f9f6434571 Auth Service: sesion valida user=USR-051A51 roles=user
+[gateway] 2026-11-29 18:57:09,067 gateway rid=6f797f9a8f4c44478346a4f9f6434571 enruta a payments POST /payments con la credencial token_payments de Vault secret/gateway v1
+[payments] 2026-11-29 18:57:09,074 payments rid=6f797f9a8f4c44478346a4f9f6434571 Vault secret/payments v1: credencial de gateway verificada -> permitido
+[orders] 2026-11-29 18:57:09,079 orders rid=6f797f9a8f4c44478346a4f9f6434571 Vault secret/orders v1: credencial de payments verificada -> permitido
+[orders] 2026-11-29 18:57:09,080 orders rid=6f797f9a8f4c44478346a4f9f6434571 BD postgres orders: SELECT pedidos (1 filas)
+[orders] 2026-11-29 18:57:09,081 orders rid=6f797f9a8f4c44478346a4f9f6434571 caller=payments GET /internal/orders/1020 -> 200 2ms
+[payments] 2026-11-29 18:57:09,084 payments rid=6f797f9a8f4c44478346a4f9f6434571 BD postgres payments: SELECT pagos (0 filas)
+[payments] 2026-11-29 18:57:09,085 payments rid=6f797f9a8f4c44478346a4f9f6434571 BD postgres payments: INSERT pagos (1 filas)
+[payments] 2026-11-29 18:57:09,086 payments rid=6f797f9a8f4c44478346a4f9f6434571 pago iniciado id=PAY-87B785DCFD56 pedido=1020 metodo=transferencia
+[payments] 2026-11-29 18:57:09,086 payments rid=6f797f9a8f4c44478346a4f9f6434571 BD postgres payments: SELECT pagos (1 filas)
+[payments] 2026-11-29 18:57:09,087 payments rid=6f797f9a8f4c44478346a4f9f6434571 caller=gateway POST /payments -> 201 17ms
+[gateway] 2026-11-29 18:57:09,088 gateway rid=6f797f9a8f4c44478346a4f9f6434571 user=USR-051A51 ruta=S16 POST /api/payments -> 201 23ms

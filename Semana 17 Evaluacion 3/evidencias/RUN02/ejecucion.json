@@ -1,0 +1,3671 @@
+{
+  "contexto": {
+    "run": "RUN02",
+    "version": "v3.0",
+    "huella_codigo": "9e9507866b3e",
+    "commit": "52b1460 (origin/main, carpeta Semana 16)",
+    "protocolo": "1.0",
+    "inicio": "2026-11-29T18:57:57-03:00",
+    "zona_horaria": "America/Santiago",
+    "ejecutor": "validacion/ejecutar.py (automatizado), lanzado por root",
+    "navegador": "Chromium 153.0.8010.12 (Playwright)",
+    "maquina": "vm",
+    "viewports": {
+      "escritorio": "Escritorio 1366×768",
+      "movil": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+    },
+    "so": "Linux 6.18.44-fc-v880",
+    "python": "3.13.18",
+    "entorno": "E1 local: procesos de iniciar.py",
+    "secretos": "vault-local (API HTTP de Vault KV v2)",
+    "base": "PostgreSQL 16.2",
+    "pasarela": "SandboxPay local (doble de prueba)",
+    "fin": "2026-11-29T19:00:04-03:00"
+  },
+  "resultados": [
+    {
+      "prueba": "P01",
+      "viewport": "escritorio",
+      "dimensiones": {
+        "opciones": {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          }
+        },
+        "descripcion": "Escritorio 1366×768"
+      },
+      "criterio": "CA01",
+      "inicio": "2026-11-29T18:57:57-03:00",
+      "fin": "2026-11-29T18:58:02-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: «Pago aprobado» y fila «Pagado». Contrato: POST /api/orders 201 y POST /api/payments 201 con redirect_url. Datos: pedido pagado, un pago aprobado con el monto del pedido, stock −1, reserva confirmada.",
+      "observado": "Se cumplieron las 16 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02ecli",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "detalle de choco-6 cargado",
+          "esperado": "botón de cantidad visible",
+          "observado": "botón de cantidad visible",
+          "ok": true
+        },
+        {
+          "criterio": "formulario de contacto visible",
+          "esperado": "#contactPanel visible",
+          "observado": "#contactPanel visible",
+          "ok": true
+        },
+        {
+          "criterio": "perfil precargado",
+          "esperado": "correo precargado desde clients",
+          "observado": "correo precargado desde clients",
+          "ok": true
+        },
+        {
+          "criterio": "el navegador llega a SandboxPay",
+          "esperado": "URL /checkout/… de la pasarela sandbox",
+          "observado": "URL /checkout/… de la pasarela sandbox",
+          "ok": true
+        },
+        {
+          "criterio": "vuelve a Mi cuenta",
+          "esperado": "URL cuenta.php",
+          "observado": "URL cuenta.php",
+          "ok": true
+        },
+        {
+          "criterio": "POST /api/orders responde 201 con el pedido",
+          "esperado": "201 y order.id",
+          "observado": "order.id=1004",
+          "ok": true
+        },
+        {
+          "criterio": "mensaje de pago aprobado",
+          "esperado": "«Pago aprobado»",
+          "observado": "«Pago aprobado»",
+          "ok": true
+        },
+        {
+          "criterio": "fila del pedido «Pagado»",
+          "esperado": "Pagado",
+          "observado": "Pagado",
+          "ok": true
+        },
+        {
+          "criterio": "pedido pagado en orders",
+          "esperado": "estado = pagado",
+          "observado": "pagado",
+          "ok": true
+        },
+        {
+          "criterio": "un solo pago aprobado con el monto del pedido",
+          "esperado": "1 aprobado de 18500",
+          "observado": "1 aprobado(s): [18500]",
+          "ok": true
+        },
+        {
+          "criterio": "stock de choco-6 baja en 1",
+          "esperado": "19",
+          "observado": "19",
+          "ok": true
+        },
+        {
+          "criterio": "reserva confirmada",
+          "esperado": "1 reserva de 1 unidad",
+          "observado": "[{'producto_id': 'choco-6', 'cantidad': 1, 'estado': 'confirmada'}]",
+          "ok": true
+        },
+        {
+          "criterio": "persiste al recargar",
+          "esperado": "Pagado",
+          "observado": "Pagado",
+          "ok": true
+        },
+        {
+          "criterio": "sesión iniciada como r02ecli",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "persiste en una sesión nueva",
+          "esperado": "Pagado",
+          "observado": "Pagado",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E001",
+        "RUN02-E002",
+        "RUN02-E003",
+        "RUN02-E004",
+        "RUN02-E005",
+        "RUN02-E006",
+        "RUN02-E007",
+        "RUN02-E008"
+      ],
+      "x_request_ids": [
+        "13afe8e9150a42e09cc1360562a3d128",
+        "28d8cfd0dbbf4f149742a907c24efabe",
+        "33a9adf968264a1095745ed6d24228d4",
+        "38029bb22c2d4b6c94b85eabdb56728c",
+        "3836d695bb914c7a8d2c910655382c4c",
+        "41ea54f8be9045f79d8994c156c62b9d",
+        "4edd010df1364554aa063628d8e26315",
+        "5125cae1d09b435d83c1f969100aed38",
+        "56f5ffd963dc44998b9147de6e11e2e8",
+        "6985083ae6614f9090d990421f659d04",
+        "6b302e776ebc4c76beeb61e1fe7a42b2",
+        "6c0b098ec4a24d8286ebda438957d814",
+        "74e16643a9df41009a37586bc2ca604f",
+        "750dcb60d7e142c1971f0f6fc70df67f",
+        "78e0564ca28c405fabec3925202fb32a",
+        "7a80a820bb654f71a1920ba46049173b",
+        "7c38c70c83a34604b79b87fd0f9ee3ff",
+        "c33034ce01fe414da97f9c13c8a3b5ed",
+        "c394dc8002074dc6af3a917784dd7b57",
+        "cadc52dad8b1441999573c512798618a",
+        "d2d0d261582c452a960b9d5b63b2c564",
+        "d6273c19a36945bd87a099f352f53156",
+        "db52569d1d1d4a2dbdcfbdb05cca5d8e",
+        "e103e5b07639451d9e11019fbaa177e9",
+        "e194d445f6e34ad793e1fd3418163204",
+        "fa9009633ff1466a9f4b951243a5819e",
+        "fbd483c262df42a19ade59f14ec238b3",
+        "feb2e0a9b5794bcc97cb52cd277da0f2"
+      ],
+      "referencias": [
+        "5125cae1d09b435d83c1f969100aed38",
+        "6985083ae6614f9090d990421f659d04",
+        "74e16643a9df41009a37586bc2ca604f",
+        "750dcb60d7e142c1971f0f6fc70df67f",
+        "PAY-DBD9E78BD2D5",
+        "c33034ce01fe414da97f9c13c8a3b5ed",
+        "d2d0d261582c452a960b9d5b63b2c564",
+        "feb2e0a9b5794bcc97cb52cd277da0f2",
+        "pedido=1004"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P02",
+      "viewport": "escritorio",
+      "dimensiones": {
+        "opciones": {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          }
+        },
+        "descripcion": "Escritorio 1366×768"
+      },
+      "criterio": "CA02",
+      "inicio": "2026-11-29T18:58:02-03:00",
+      "fin": "2026-11-29T18:58:06-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: «No hay stock suficiente…» y carrito conservado. Contrato: POST /api/orders 409. Datos: sin pedido nuevo visible; stock igual al que dejó el otro cliente.",
+      "observado": "Se cumplieron las 10 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02ecli",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "detalle de choco-4 cargado",
+          "esperado": "botón de cantidad visible",
+          "observado": "botón de cantidad visible",
+          "ok": true
+        },
+        {
+          "criterio": "sesión iniciada como r02eotr",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "formulario de contacto visible",
+          "esperado": "#contactPanel visible",
+          "observado": "#contactPanel visible",
+          "ok": true
+        },
+        {
+          "criterio": "perfil precargado",
+          "esperado": "correo precargado desde clients",
+          "observado": "correo precargado desde clients",
+          "ok": true
+        },
+        {
+          "criterio": "mensaje de falta de stock",
+          "esperado": "«No hay stock suficiente…»",
+          "observado": "«No hay stock suficiente…»",
+          "ok": true
+        },
+        {
+          "criterio": "POST /api/orders responde 409",
+          "esperado": "409",
+          "observado": "409",
+          "ok": true
+        },
+        {
+          "criterio": "no se crea un pedido visible",
+          "esperado": "1",
+          "observado": "1",
+          "ok": true
+        },
+        {
+          "criterio": "stock sin cambios por el intento rechazado",
+          "esperado": "19",
+          "observado": "19",
+          "ok": true
+        },
+        {
+          "criterio": "el carrito se conserva",
+          "esperado": "choco-4 en el carrito",
+          "observado": "1",
+          "ok": true
+        }
+      ],
+      "notas": [
+        "carrito con 20 unidades de choco-4 (todo el stock disponible)",
+        "otro cliente creó el pedido 1005 (201) antes de la confirmación"
+      ],
+      "evidencias": [
+        "RUN02-E009",
+        "RUN02-E010",
+        "RUN02-E011",
+        "RUN02-E012",
+        "RUN02-E013"
+      ],
+      "x_request_ids": [
+        "112cbcebdc0644c2bce77da8a616e07f",
+        "14278b885dfc480f9859f3f141ed9e63",
+        "17b5dc24a39b429ab0c664d2e1d9ac0b",
+        "2f782eb8ad944cec9c4575be9169cc20",
+        "55b63144fc584afdbbad9f787d211aec",
+        "5d5cd4c932cb4f25bffdb0482bc4e9f8",
+        "8506841cb1d6494783d6db8dd4f8f28d",
+        "a3e4da17952a4eda8ef30e21781166be",
+        "ba15bc10b5f6410bb2b4e4e2d787a4f2",
+        "be32dce37e6e4dfa81c47410809f6209",
+        "cd5a1dcbb55f4021a75696b51a6f55be",
+        "d5e8a987e2c64d1b89cd707aca55b077",
+        "e221289641b84fa8a2f1bcf1cfaaf6ea",
+        "e7f8b8596d464dd88e0042858a535dda",
+        "e81203b0c8fc497f9e7aa2620138b789",
+        "f3fae47c51154fc19e222049bf155495",
+        "f8399e8421624ddeb59f5326c3e2c848",
+        "f9be87694364484f8165064b721e84d4",
+        "fb4a423e3df04e57a5c200ccd07cefd1",
+        "fc85b86589e34ac68242c567f8920edf"
+      ],
+      "referencias": [
+        "2f782eb8ad944cec9c4575be9169cc20",
+        "8506841cb1d6494783d6db8dd4f8f28d",
+        "a3e4da17952a4eda8ef30e21781166be",
+        "cd5a1dcbb55f4021a75696b51a6f55be",
+        "e221289641b84fa8a2f1bcf1cfaaf6ea",
+        "f9be87694364484f8165064b721e84d4"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P03",
+      "viewport": "escritorio",
+      "dimensiones": {
+        "opciones": {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          }
+        },
+        "descripcion": "Escritorio 1366×768"
+      },
+      "criterio": "CA03",
+      "inicio": "2026-11-29T18:58:06-03:00",
+      "fin": "2026-11-29T18:58:11-03:00",
+      "estado": "aprobada",
+      "esperado": "Tras el rechazo: «Pendiente de pago», pago «Rechazado» y botón «Pagar». Tras el reintento: «Pagado». Datos: dos pagos del pedido, uno rechazado y uno aprobado.",
+      "observado": "Se cumplieron las 15 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02ecli",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "detalle de choco-6 cargado",
+          "esperado": "botón de cantidad visible",
+          "observado": "botón de cantidad visible",
+          "ok": true
+        },
+        {
+          "criterio": "formulario de contacto visible",
+          "esperado": "#contactPanel visible",
+          "observado": "#contactPanel visible",
+          "ok": true
+        },
+        {
+          "criterio": "perfil precargado",
+          "esperado": "correo precargado desde clients",
+          "observado": "correo precargado desde clients",
+          "ok": true
+        },
+        {
+          "criterio": "el navegador llega a SandboxPay",
+          "esperado": "URL /checkout/… de la pasarela sandbox",
+          "observado": "URL /checkout/… de la pasarela sandbox",
+          "ok": true
+        },
+        {
+          "criterio": "vuelve a Mi cuenta",
+          "esperado": "URL cuenta.php",
+          "observado": "URL cuenta.php",
+          "ok": true
+        },
+        {
+          "criterio": "pedido creado",
+          "esperado": "order.id",
+          "observado": "1007",
+          "ok": true
+        },
+        {
+          "criterio": "pedido sigue pendiente",
+          "esperado": "Pendiente de pago",
+          "observado": "Pendiente de pago",
+          "ok": true
+        },
+        {
+          "criterio": "pago rechazado visible",
+          "esperado": "Rechazado",
+          "observado": "Rechazado",
+          "ok": true
+        },
+        {
+          "criterio": "botón Pagar disponible",
+          "esperado": "botón «Pagar»",
+          "observado": "botón «Pagar»",
+          "ok": true
+        },
+        {
+          "criterio": "el navegador llega a SandboxPay",
+          "esperado": "URL /checkout/… de la pasarela sandbox",
+          "observado": "URL /checkout/… de la pasarela sandbox",
+          "ok": true
+        },
+        {
+          "criterio": "vuelve a Mi cuenta",
+          "esperado": "URL cuenta.php",
+          "observado": "URL cuenta.php",
+          "ok": true
+        },
+        {
+          "criterio": "pedido pagado tras el reintento",
+          "esperado": "Pagado",
+          "observado": "Pagado",
+          "ok": true
+        },
+        {
+          "criterio": "un pago rechazado y uno aprobado",
+          "esperado": "['aprobado', 'rechazado']",
+          "observado": "['aprobado', 'rechazado']",
+          "ok": true
+        },
+        {
+          "criterio": "pedido pagado en orders",
+          "esperado": "pagado",
+          "observado": "pagado",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E014",
+        "RUN02-E015",
+        "RUN02-E016",
+        "RUN02-E017",
+        "RUN02-E018",
+        "RUN02-E019",
+        "RUN02-E020",
+        "RUN02-E021"
+      ],
+      "x_request_ids": [
+        "115538e1a1b74158a4f69184601a690d",
+        "35a41228729f41eba6fae0b67637f01c",
+        "3832da244a8d40d5bb49a920ee69b819",
+        "3a0bd753045442ac860abb6fbd8eb77d",
+        "4cb9d46b7eb64ebf9539014006a5021a",
+        "5160da55dd814b56b3d86edcb0ac5d07",
+        "54e3d5fdc29e4177aa284bde02f8f35a",
+        "561c1f038d644b3381618aba847d0959",
+        "659d6f1c10dc4aa49ada9ff33a6012d5",
+        "750dcb60d7e142c1971f0f6fc70df67f",
+        "7521c83cbb574f1cbcf4d20fa0142d45",
+        "78e0564ca28c405fabec3925202fb32a",
+        "8454e49010984375822f50b1158ad7c8",
+        "84e238ea19dc41a3822b7e41e6d12391",
+        "889af4eac20e4c82973b7a21e3ce1a99",
+        "8a02ce89ec1f41459d84f05bd76116cf",
+        "8f6fe038e956411881ded5f2c48a7f2b",
+        "a4d043c702594ec29fe5307ea6a851d3",
+        "a721fd0e0ec5493eb296072351831e91",
+        "b0bc7ceac5f340db83c20e864bef36b9",
+        "b7651029cdb14ad5aed981ab273b8af5",
+        "b7a36c0a7bad40c18cae1f7acbd76616",
+        "ccb07300aa5a4a11879618630ff96e66",
+        "dd44a7df962e45809f010f7d1f1c2232",
+        "ebb5d2ee5faf4234b7ed65cc25a4aaea",
+        "f7fb7d927a904906adc8f172897bedbf",
+        "f919603e2f22425697631020e113d9d2"
+      ],
+      "referencias": [
+        "115538e1a1b74158a4f69184601a690d",
+        "3832da244a8d40d5bb49a920ee69b819",
+        "7521c83cbb574f1cbcf4d20fa0142d45",
+        "84e238ea19dc41a3822b7e41e6d12391",
+        "PAY-66DF01108069",
+        "PAY-DA6BD532E766",
+        "PAY-DBD9E78BD2D5",
+        "a721fd0e0ec5493eb296072351831e91",
+        "ccb07300aa5a4a11879618630ff96e66",
+        "f919603e2f22425697631020e113d9d2",
+        "pedido=1007"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P04",
+      "viewport": "escritorio",
+      "dimensiones": {
+        "opciones": {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          }
+        },
+        "descripcion": "Escritorio 1366×768"
+      },
+      "criterio": "CA04",
+      "inicio": "2026-11-29T18:58:11-03:00",
+      "fin": "2026-11-29T18:58:14-03:00",
+      "estado": "fallida",
+      "esperado": "Interfaz: tras el reintento, el pedido queda registrado. Datos: un solo pedido visible y una sola reserva para ese carrito.",
+      "observado": "un solo pedido para el carrito: esperado 1, observado 2 pedido(s): [1008, 1009]; una sola reserva de stock: esperado 1, observado 2",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02ecli",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "detalle de choco-5 cargado",
+          "esperado": "botón de cantidad visible",
+          "observado": "botón de cantidad visible",
+          "ok": true
+        },
+        {
+          "criterio": "formulario de contacto visible",
+          "esperado": "#contactPanel visible",
+          "observado": "#contactPanel visible",
+          "ok": true
+        },
+        {
+          "criterio": "perfil precargado",
+          "esperado": "correo precargado desde clients",
+          "observado": "correo precargado desde clients",
+          "ok": true
+        },
+        {
+          "criterio": "el navegador informa un error tras el corte",
+          "esperado": "mensaje de error en el carrito",
+          "observado": "mensaje de error en el carrito",
+          "ok": true
+        },
+        {
+          "criterio": "el reintento termina",
+          "esperado": "«pendiente de pago»",
+          "observado": "«pendiente de pago»",
+          "ok": true
+        },
+        {
+          "criterio": "un solo pedido para el carrito",
+          "esperado": "1",
+          "observado": "2 pedido(s): [1008, 1009]",
+          "ok": false
+        },
+        {
+          "criterio": "una sola reserva de stock",
+          "esperado": "1",
+          "observado": "2",
+          "ok": false
+        }
+      ],
+      "notas": [
+        "mensaje tras el corte: No pudimos crear el pedido. Intenta de nuevo."
+      ],
+      "evidencias": [
+        "RUN02-E022",
+        "RUN02-E023",
+        "RUN02-E024",
+        "RUN02-E025",
+        "RUN02-E026",
+        "RUN02-E027"
+      ],
+      "x_request_ids": [
+        "0c47d63736dd4a05ae48e49cd1668983",
+        "2b816d34caa748699d64dfc8a6c70b29",
+        "2e910ac7fccf4a72aedefa65d7106b22",
+        "3c1ed42a98cd4cfe97f4c52054148cb3",
+        "51c2780744e0441d9726a7c7a0879272",
+        "58ff5ff8b32347a2b3023a26b6218d7c",
+        "621962a1462a4d3abd55be2f35b18ff1",
+        "71c321e5b67940a08fc48a14cb16641f",
+        "71d5b17261564949a605bc78921f67eb",
+        "811b31ed7bb947b4bf775c0aeb37cd7d",
+        "856d7a85c8f44879a600eb37b47293cc",
+        "b6a98a51094545a39b9ac97f9313f75d",
+        "ca063c05948c49ed8e8e303869c344e5",
+        "ce8c6b1d872b460b8e7eb28766d15d71",
+        "e806ec80c9514d9a94f42051be932ba8",
+        "ec216d5d7d5d4a769f988b6b0db88a44"
+      ],
+      "referencias": [
+        "3c1ed42a98cd4cfe97f4c52054148cb3",
+        "71c321e5b67940a08fc48a14cb16641f",
+        "71d5b17261564949a605bc78921f67eb",
+        "811b31ed7bb947b4bf775c0aeb37cd7d",
+        "PAY-7975B1AEFD7D",
+        "b6a98a51094545a39b9ac97f9313f75d",
+        "ce8c6b1d872b460b8e7eb28766d15d71",
+        "pedido=1008",
+        "pedido=1009"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P05",
+      "viewport": "escritorio",
+      "dimensiones": {
+        "opciones": {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          }
+        },
+        "descripcion": "Escritorio 1366×768"
+      },
+      "criterio": "CA05",
+      "inicio": "2026-11-29T18:58:14-03:00",
+      "fin": "2026-11-29T18:58:18-03:00",
+      "estado": "fallida",
+      "esperado": "Interfaz: mensaje de catálogo no disponible y ningún producto comprable mientras inventory está detenido; tras levantarlo, productos de la API. Contrato: GET /api/products 503 y luego 200.",
+      "observado": "la interfaz informa que el catálogo no está disponible: esperado mensaje de no disponible, observado Mostrando 6 de 15 producto(s); no hay productos comprables: esperado 0, observado 6 botones «Agregar» activos",
+      "verificaciones": [
+        {
+          "criterio": "el catálogo termina de cargar",
+          "esperado": "estado distinto de «Cargando…»",
+          "observado": "estado distinto de «Cargando…»",
+          "ok": true
+        },
+        {
+          "criterio": "GET /api/products informa la caída",
+          "esperado": "503",
+          "observado": "503",
+          "ok": true
+        },
+        {
+          "criterio": "la interfaz informa que el catálogo no está disponible",
+          "esperado": "mensaje de no disponible",
+          "observado": "Mostrando 6 de 15 producto(s)",
+          "ok": false
+        },
+        {
+          "criterio": "no hay productos comprables",
+          "esperado": "0",
+          "observado": "6 botones «Agregar» activos",
+          "ok": false
+        },
+        {
+          "criterio": "catálogo recuperado",
+          "esperado": "«Mostrando N de M producto(s)»",
+          "observado": "«Mostrando N de M producto(s)»",
+          "ok": true
+        },
+        {
+          "criterio": "GET /api/products vuelve a 200",
+          "esperado": "200",
+          "observado": "200",
+          "ok": true
+        }
+      ],
+      "notas": [
+        "2026-11-29T18:58:14-03:00 preparación del fallo: inventory detenido",
+        "2026-11-29T18:58:16-03:00 inventory levantado de nuevo"
+      ],
+      "evidencias": [
+        "RUN02-E028",
+        "RUN02-E029",
+        "RUN02-E030",
+        "RUN02-E031",
+        "RUN02-E032"
+      ],
+      "x_request_ids": [
+        "67f6eba17ed04cd7a19bd2e20161705b",
+        "9259c6e4c4fd412baea24c08a90412e8",
+        "b06e9c73a16a4e0187e95bb5897cc825",
+        "e9a6e586253f474698c5dfc4d98be946"
+      ],
+      "referencias": [
+        "9259c6e4c4fd412baea24c08a90412e8"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P06",
+      "viewport": "escritorio",
+      "dimensiones": {
+        "opciones": {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          }
+        },
+        "descripcion": "Escritorio 1366×768"
+      },
+      "criterio": "CA06",
+      "inicio": "2026-11-29T18:58:18-03:00",
+      "fin": "2026-11-29T18:58:22-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: mensaje comprensible y carrito intacto; luego «pendiente de pago». Contrato: 503 y luego 201. Datos: sin pedido visible ni reserva durante el fallo; un pedido tras recuperarse.",
+      "observado": "Se cumplieron las 12 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02ecli",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "detalle de choco-7 cargado",
+          "esperado": "botón de cantidad visible",
+          "observado": "botón de cantidad visible",
+          "ok": true
+        },
+        {
+          "criterio": "formulario de contacto visible",
+          "esperado": "#contactPanel visible",
+          "observado": "#contactPanel visible",
+          "ok": true
+        },
+        {
+          "criterio": "perfil precargado",
+          "esperado": "correo precargado desde clients",
+          "observado": "correo precargado desde clients",
+          "ok": true
+        },
+        {
+          "criterio": "mensaje comprensible",
+          "esperado": "mensaje sobre la verificación de stock",
+          "observado": "mensaje sobre la verificación de stock",
+          "ok": true
+        },
+        {
+          "criterio": "POST /api/orders responde 503",
+          "esperado": "503",
+          "observado": "503",
+          "ok": true
+        },
+        {
+          "criterio": "el carrito se conserva",
+          "esperado": "1",
+          "observado": "1",
+          "ok": true
+        },
+        {
+          "criterio": "sin pedido visible durante el fallo",
+          "esperado": "4",
+          "observado": "4",
+          "ok": true
+        },
+        {
+          "criterio": "sin stock apartado por el intento fallido",
+          "esperado": "0",
+          "observado": "0",
+          "ok": true
+        },
+        {
+          "criterio": "la compra se completa tras recuperar inventory",
+          "esperado": "«pendiente de pago»",
+          "observado": "«pendiente de pago»",
+          "ok": true
+        },
+        {
+          "criterio": "un pedido nuevo tras recuperarse",
+          "esperado": "5",
+          "observado": "5",
+          "ok": true
+        },
+        {
+          "criterio": "stock de choco-7 baja en 1",
+          "esperado": "19",
+          "observado": "19",
+          "ok": true
+        }
+      ],
+      "notas": [
+        "2026-11-29T18:58:19-03:00 preparación del fallo: inventory detenido",
+        "mensaje con inventory detenido: No pudimos verificar el stock. Intenta de nuevo en unos minutos.",
+        "2026-11-29T18:58:20-03:00 inventory levantado de nuevo"
+      ],
+      "evidencias": [
+        "RUN02-E033",
+        "RUN02-E034",
+        "RUN02-E035",
+        "RUN02-E036",
+        "RUN02-E037",
+        "RUN02-E038"
+      ],
+      "x_request_ids": [
+        "01f2fb07cdf9449f933e2701e3945792",
+        "0e224e0316af4a479d67d8d2a065f350",
+        "34805af3381f42faa1b8865ab9a0fbdc",
+        "36575cc7b152428fa8a9460fb53a1815",
+        "441fc6566a014b2b8d7ed195886674a6",
+        "47427e2ea13c4fae9ae9ad6d14e6accd",
+        "48c9baab79eb44a99bf3eb6c0b30d939",
+        "65c5674c628d41c9b366f97fab010cc1",
+        "7083a8a234ca4c37b71fc8b99ad52605",
+        "8640881ca9614ef9b61bd118c7062acf",
+        "a0e441970b7b47a39d24f47b4b85e11a",
+        "ad28321ac261423aba5e322a1bc197bb",
+        "d041198d290f4e919c548de779a58c7d",
+        "da727b53cd594b37a73703a3a5a070e4",
+        "e2b3520722b44d19b74ac9ae91cc8b3a"
+      ],
+      "referencias": [
+        "36575cc7b152428fa8a9460fb53a1815",
+        "48c9baab79eb44a99bf3eb6c0b30d939",
+        "7083a8a234ca4c37b71fc8b99ad52605",
+        "PAY-5CD9CDF4C6EF",
+        "ad28321ac261423aba5e322a1bc197bb",
+        "da727b53cd594b37a73703a3a5a070e4",
+        "pedido=1011"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P07",
+      "viewport": "escritorio",
+      "dimensiones": {
+        "opciones": {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          }
+        },
+        "descripcion": "Escritorio 1366×768"
+      },
+      "criterio": "CA07",
+      "inicio": "2026-11-29T18:58:22-03:00",
+      "fin": "2026-11-29T18:58:24-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: cada fila con el estado, total y pago de la base. Contrato: POST /api/graphql 200 sin errores.",
+      "observado": "Se cumplieron las 5 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como ana",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "Mis pedidos cargado",
+          "esperado": "filas visibles",
+          "observado": "filas visibles",
+          "ok": true
+        },
+        {
+          "criterio": "POST /api/graphql 200 sin errores",
+          "esperado": "200 sin errors",
+          "observado": "(200, None)",
+          "ok": true
+        },
+        {
+          "criterio": "mismos pedidos en pantalla, GraphQL y base",
+          "esperado": "[1001, 1003]",
+          "observado": "[1001, 1003]",
+          "ok": true
+        },
+        {
+          "criterio": "estado, total y pago iguales en pantalla, contrato y base",
+          "esperado": "sin diferencias",
+          "observado": "sin diferencias",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E039",
+        "RUN02-E040",
+        "RUN02-E041",
+        "RUN02-E042",
+        "RUN02-E043"
+      ],
+      "x_request_ids": [
+        "31cd4cdc5d884cf1a7a54fc436072daf",
+        "324b70a163bf4c21ae93c01f7bb7eb24",
+        "d46f1e2814dc46369a525e957cfb4760",
+        "f94981f744bc45aaadb31fc3e65e00d5",
+        "fe1c12f87f4e4c4e9efd69307a8a54c7"
+      ],
+      "referencias": [
+        "31cd4cdc5d884cf1a7a54fc436072daf",
+        "pedido=1001",
+        "pedido=1003"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P08",
+      "viewport": "escritorio",
+      "dimensiones": {
+        "opciones": {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          }
+        },
+        "descripcion": "Escritorio 1366×768"
+      },
+      "criterio": "CA08",
+      "inicio": "2026-11-29T18:58:24-03:00",
+      "fin": "2026-11-29T18:58:27-03:00",
+      "estado": "fallida",
+      "esperado": "Interfaz: «Cancelado» y pago «Anulado». Contrato: POST /api/orders/{id}/cancel 200. Datos: pedido cancelado, reserva liberada, stock devuelto, pago anulado, evento registrado.",
+      "observado": "pago anulado: esperado anulado, observado ['pendiente']",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02ecli",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "pedido pendiente visible",
+          "esperado": "Pendiente de pago",
+          "observado": "Pendiente de pago",
+          "ok": true
+        },
+        {
+          "criterio": "mensaje de cancelación",
+          "esperado": "«Pedido #1012 cancelado»",
+          "observado": "«Pedido #1012 cancelado»",
+          "ok": true
+        },
+        {
+          "criterio": "fila «Cancelado»",
+          "esperado": "Cancelado",
+          "observado": "Cancelado",
+          "ok": true
+        },
+        {
+          "criterio": "pago «Anulado»",
+          "esperado": "Anulado",
+          "observado": "Anulado",
+          "ok": true
+        },
+        {
+          "criterio": "persiste al recargar",
+          "esperado": "Cancelado",
+          "observado": "Cancelado",
+          "ok": true
+        },
+        {
+          "criterio": "pedido cancelado en orders",
+          "esperado": "cancelado",
+          "observado": "cancelado",
+          "ok": true
+        },
+        {
+          "criterio": "evento de cancelación registrado",
+          "esperado": "pendiente_pago → cancelado",
+          "observado": "[(None, 'pendiente_pago'), ('pendiente_pago', 'cancelado')]",
+          "ok": true
+        },
+        {
+          "criterio": "reserva liberada",
+          "esperado": "liberada",
+          "observado": "['liberada']",
+          "ok": true
+        },
+        {
+          "criterio": "stock devuelto",
+          "esperado": "20",
+          "observado": "20",
+          "ok": true
+        },
+        {
+          "criterio": "pago anulado",
+          "esperado": "anulado",
+          "observado": "['pendiente']",
+          "ok": false
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E044",
+        "RUN02-E045",
+        "RUN02-E046",
+        "RUN02-E047",
+        "RUN02-E048",
+        "RUN02-E049"
+      ],
+      "x_request_ids": [
+        "1afe43b9f9e048c290d3dc2056e90893",
+        "36575cc7b152428fa8a9460fb53a1815",
+        "3ea98e3f84a3419a884332f4c2bd4ea5",
+        "3fb2685675154325b1d2a1ae24ceccdc",
+        "41935adf2d6b4229bfbb7896278f5b9f",
+        "5ea04dee75db48bdb72268d7393ae659",
+        "73cc2e10db08419a84dacb7d5a49c964",
+        "750dcb60d7e142c1971f0f6fc70df67f",
+        "78e0564ca28c405fabec3925202fb32a",
+        "7eafec43e51b45a78a17192ae80d8a2b",
+        "9652a093e14144ceab967dc665c50903",
+        "9a9748ec4e8043eaafd5b33f000d1f4c",
+        "a721fd0e0ec5493eb296072351831e91",
+        "b3f291f408004c508db46f541ee4b82b",
+        "b7651029cdb14ad5aed981ab273b8af5",
+        "bd1929baefda4e879febf7837a78c17d",
+        "c9963286bfa249e3a53f405008ddb821",
+        "ce8c6b1d872b460b8e7eb28766d15d71",
+        "d0c709e210494f2d9b41754b716f4642",
+        "d81e584d86b044859297de7ac2574a13",
+        "e930622b501541a0a82558b099360532",
+        "f826d837a731464cb4a46c49ef41fb22",
+        "fe341663993843928f7edba0cf1e1223"
+      ],
+      "referencias": [
+        "3ea98e3f84a3419a884332f4c2bd4ea5",
+        "5ea04dee75db48bdb72268d7393ae659",
+        "73cc2e10db08419a84dacb7d5a49c964",
+        "PAY-5CD9CDF4C6EF",
+        "PAY-7975B1AEFD7D",
+        "PAY-DA6BD532E766",
+        "PAY-DBD9E78BD2D5",
+        "PAY-FA3778BE3324",
+        "c9963286bfa249e3a53f405008ddb821",
+        "d0c709e210494f2d9b41754b716f4642",
+        "e930622b501541a0a82558b099360532",
+        "fe341663993843928f7edba0cf1e1223",
+        "pedido=1012"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P09",
+      "viewport": "escritorio",
+      "dimensiones": {
+        "opciones": {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          }
+        },
+        "descripcion": "Escritorio 1366×768"
+      },
+      "criterio": "CA09",
+      "inicio": "2026-11-29T18:58:27-03:00",
+      "fin": "2026-11-29T18:58:29-03:00",
+      "estado": "aprobada",
+      "esperado": "Contrato: 404 sin datos para 1002 y pedido null en GraphQL; 409 para 1001. Datos: 1001 y 1002 sin cambios.",
+      "observado": "Se cumplieron las 6 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como ana",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "leer pedido ajeno: 404 sin datos",
+          "esperado": "404 sin order",
+          "observado": "(404, {'detail': 'Pedido no encontrado'})",
+          "ok": true
+        },
+        {
+          "criterio": "cancelar pedido ajeno: 404",
+          "esperado": "404",
+          "observado": "404",
+          "ok": true
+        },
+        {
+          "criterio": "GraphQL pedido ajeno: null",
+          "esperado": "data.pedido = null",
+          "observado": "{'data': {'pedido': None}}",
+          "ok": true
+        },
+        {
+          "criterio": "cancelar pedido pagado: 409",
+          "esperado": "409",
+          "observado": "(409, 'Este pedido ya fue pagado: no se puede cancelar desde la web. Escríbenos para gestionarlo.')",
+          "ok": true
+        },
+        {
+          "criterio": "sin cambios en la base",
+          "esperado": "[{'id': 1001, 'user_id': 'USR-001', 'estado': 'pagado', 'actualizado': '2026-11-29 21:57:54'}, {'id': 1002, 'user_id': 'USR-003', 'estado': 'pendiente_pago', 'actualizado': '2026-11-29 21:57:54'}]",
+          "observado": "[{'id': 1001, 'user_id': 'USR-001', 'estado': 'pagado', 'actualizado': '2026-11-29 21:57:54'}, {'id': 1002, 'user_id': 'USR-003', 'estado': 'pendiente_pago', 'actualizado': '2026-11-29 21:57:54'}]",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E050",
+        "RUN02-E051",
+        "RUN02-E052",
+        "RUN02-E053",
+        "RUN02-E054"
+      ],
+      "x_request_ids": [
+        "120f983bce794c6dbfc37b1d1327d9d4",
+        "1660b673c9ad49dbb1ba9d3886289ec1",
+        "47b665f5dcc64e69862ea02fc4320236",
+        "51d25562cb51465a85b82c1996fab83f",
+        "5817284b91d149499526ad3f308a086c",
+        "9eabb4ea606547bab2396130884af98f",
+        "a7fa56c34589441c96bb97822de1cf76",
+        "b0b3950609f5424daff5953344662577",
+        "e5ba5b3c3f8e4039a184659479b90c41"
+      ],
+      "referencias": [
+        "120f983bce794c6dbfc37b1d1327d9d4",
+        "1660b673c9ad49dbb1ba9d3886289ec1",
+        "5817284b91d149499526ad3f308a086c",
+        "a7fa56c34589441c96bb97822de1cf76",
+        "b0b3950609f5424daff5953344662577"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P10",
+      "viewport": "escritorio",
+      "dimensiones": {
+        "opciones": {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          }
+        },
+        "descripcion": "Escritorio 1366×768"
+      },
+      "criterio": "CA10",
+      "inicio": "2026-11-29T18:58:29-03:00",
+      "fin": "2026-11-29T18:58:33-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: pedidos visibles y aviso de datos incompletos; luego, pagos visibles sin aviso. Contrato: GraphQL 200 con errors y luego sin errors.",
+      "observado": "Se cumplieron las 7 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como ana",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "Mis pedidos cargado",
+          "esperado": "filas visibles",
+          "observado": "filas visibles",
+          "ok": true
+        },
+        {
+          "criterio": "GraphQL entrega datos parciales con errors",
+          "esperado": "200 con errors",
+          "observado": "(200, 2)",
+          "ok": true
+        },
+        {
+          "criterio": "la interfaz advierte datos incompletos",
+          "esperado": "aviso visible",
+          "observado": "Algunos datos no se pudieron cargar (pago o imágenes). Se muestran los disponibles.",
+          "ok": true
+        },
+        {
+          "criterio": "los pedidos se siguen mostrando",
+          "esperado": ">= 1 fila",
+          "observado": "2",
+          "ok": true
+        },
+        {
+          "criterio": "pagos visibles otra vez",
+          "esperado": "«Aprobado» en #1001",
+          "observado": "«Aprobado» en #1001",
+          "ok": true
+        },
+        {
+          "criterio": "sin aviso tras recuperarse",
+          "esperado": "sin aviso",
+          "observado": "sin aviso",
+          "ok": true
+        }
+      ],
+      "notas": [
+        "2026-11-29T18:58:30-03:00 preparación del fallo: payments detenido",
+        "2026-11-29T18:58:31-03:00 payments levantado de nuevo"
+      ],
+      "evidencias": [
+        "RUN02-E055",
+        "RUN02-E056",
+        "RUN02-E057",
+        "RUN02-E058",
+        "RUN02-E059"
+      ],
+      "x_request_ids": [
+        "12f24fdbd9e54cca8bcf54a9ce74915a",
+        "1db8e09da25248dc8e6e758bee7d4c6e",
+        "2a588f638c5141178a78a5053e5bbb15",
+        "2b81fc2f014840f5a7eb84e658693041",
+        "6264a0b6c9a1498f9797907db24f3dfc",
+        "7f03ba098f464fbba501181d36d2c249",
+        "8cb0c4e339d54972b9ac4e99bce0d5db",
+        "98f74d0ef932499b98d80d7dbd10605e",
+        "a47c7c3518c0439aa918c5de4d8d7724",
+        "b4fe1ea891f34a0d8d80f8a4df5da774",
+        "bb64cbfdb76b457ab2e7ff6ffe5d0e8d",
+        "dc764f8a36894d84be6028f71ab149a8",
+        "e2af6367e5a34163b5f725e75f9d77f2"
+      ],
+      "referencias": [
+        "2b81fc2f014840f5a7eb84e658693041",
+        "98f74d0ef932499b98d80d7dbd10605e",
+        "bb64cbfdb76b457ab2e7ff6ffe5d0e8d"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P11",
+      "viewport": "escritorio",
+      "dimensiones": {
+        "opciones": {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          }
+        },
+        "descripcion": "Escritorio 1366×768"
+      },
+      "criterio": "CA11",
+      "inicio": "2026-11-29T18:58:33-03:00",
+      "fin": "2026-11-29T18:58:35-03:00",
+      "estado": "aprobada",
+      "esperado": "Contrato: ambas con errors y sin data útil.",
+      "observado": "Se cumplieron las 3 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como ana",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "consulta con 12 alias rechazada",
+          "esperado": "errors y sin datos",
+          "observado": "(200, [{'message': '12 aliases found. Allowed: 10'}])",
+          "ok": true
+        },
+        {
+          "criterio": "pedidosAdmin rechazado para el rol user",
+          "esperado": "errors y sin datos",
+          "observado": "(200, [{'message': 'Se requiere el rol admin', 'locations': [{'line': 1, 'column': 9}], 'path': ['pedidosAdmin']}])",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E060",
+        "RUN02-E061",
+        "RUN02-E062"
+      ],
+      "x_request_ids": [
+        "2f3c9c6f941b4c58a9c8cd76284bfa38",
+        "48f2afce57614e5293ded6b18c0d6704",
+        "69bc14d47c04475d99023e9aae74077f",
+        "84640a7fd64c4407abf5683cf3f0f616",
+        "8dbf36e64dc44585826244798b2dbaf6",
+        "cf1a18d830f64d6c82756762762c3050",
+        "f09a7ddc7e934e71916c0522ac0d8b5e"
+      ],
+      "referencias": [
+        "8dbf36e64dc44585826244798b2dbaf6",
+        "cf1a18d830f64d6c82756762762c3050",
+        "f09a7ddc7e934e71916c0522ac0d8b5e"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P12",
+      "viewport": "escritorio",
+      "dimensiones": {
+        "opciones": {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          }
+        },
+        "descripcion": "Escritorio 1366×768"
+      },
+      "criterio": "CA12",
+      "inicio": "2026-11-29T18:58:35-03:00",
+      "fin": "2026-11-29T18:58:39-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: «Datos guardados.» y valores nuevos tras recargar y en la sesión nueva. Contrato: PUT /api/clients/me 200. Datos: fila de clients actualizada.",
+      "observado": "Se cumplieron las 8 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02eper",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "Mis datos cargado",
+          "esperado": "correo precargado",
+          "observado": "correo precargado",
+          "ok": true
+        },
+        {
+          "criterio": "«Datos guardados.»",
+          "esperado": "Datos guardados.",
+          "observado": "Datos guardados.",
+          "ok": true
+        },
+        {
+          "criterio": "persiste al recargar",
+          "esperado": "Ñuñoa",
+          "observado": "Ñuñoa",
+          "ok": true
+        },
+        {
+          "criterio": "sesión iniciada como r02eper",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "Mis datos cargado",
+          "esperado": "correo precargado",
+          "observado": "correo precargado",
+          "ok": true
+        },
+        {
+          "criterio": "persiste en una sesión nueva",
+          "esperado": "{'pTelefono': '+56977776666', 'pDireccion': 'Los Aromos 45, depto 12', 'pComuna': 'Ñuñoa'}",
+          "observado": "{'pTelefono': '+56977776666', 'pDireccion': 'Los Aromos 45, depto 12', 'pComuna': 'Ñuñoa'}",
+          "ok": true
+        },
+        {
+          "criterio": "clients guarda los valores",
+          "esperado": "{'pTelefono': '+56977776666', 'pDireccion': 'Los Aromos 45, depto 12', 'pComuna': 'Ñuñoa'}",
+          "observado": "{'pTelefono': '+56977776666', 'pDireccion': 'Los Aromos 45, depto 12', 'pComuna': 'Ñuñoa'}",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E063",
+        "RUN02-E064",
+        "RUN02-E065",
+        "RUN02-E066",
+        "RUN02-E067",
+        "RUN02-E068"
+      ],
+      "x_request_ids": [
+        "00912644b0eb4d088ead0f5b0c046596",
+        "08f26716705f4eec9a3026f6c74a21cc",
+        "1d1663d50dc4491d80a43b34e8e3e033",
+        "3f0c221718fe4a1ea8518e6a641abed0",
+        "3fdc05f9f01c4193a18b923cec7439f0",
+        "57d042599bf84b1d9d647337fb2d3a77",
+        "6d9294f6d83445ca998f76afeec1f5b8",
+        "850ebbf3fe0f494c81621420b0a68acc",
+        "8940c511c57c4df0889f5b031f4ab7c6",
+        "a36e15bc72cd49c19abd3e054fa50db9",
+        "a36fbc4cbe3a4fb1b5b3608fda895891",
+        "aef492d077904240a3c3906caadef400",
+        "c29f02bbae614edfb04b5db44b7b7755",
+        "e263881f7a8b45e69314fc8f91e9e4e7",
+        "fd0ca69dd71342b69daf7f9f2a0796c0"
+      ],
+      "referencias": [
+        "08f26716705f4eec9a3026f6c74a21cc",
+        "1d1663d50dc4491d80a43b34e8e3e033",
+        "aef492d077904240a3c3906caadef400",
+        "fd0ca69dd71342b69daf7f9f2a0796c0"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P13",
+      "viewport": "escritorio",
+      "dimensiones": {
+        "opciones": {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          }
+        },
+        "descripcion": "Escritorio 1366×768"
+      },
+      "criterio": "CA13",
+      "inicio": "2026-11-29T18:58:39-03:00",
+      "fin": "2026-11-29T18:58:41-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: mensaje de correo en uso. Contrato: 409. Datos: fila del usuario de prueba sin cambios.",
+      "observado": "Se cumplieron las 6 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02eper",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "Mis datos cargado",
+          "esperado": "correo precargado",
+          "observado": "correo precargado",
+          "ok": true
+        },
+        {
+          "criterio": "mensaje de error",
+          "esperado": "mensaje distinto de «Datos guardados.»",
+          "observado": "mensaje distinto de «Datos guardados.»",
+          "ok": true
+        },
+        {
+          "criterio": "PUT /api/clients/me responde 409",
+          "esperado": "409",
+          "observado": "409",
+          "ok": true
+        },
+        {
+          "criterio": "mensaje comprensible",
+          "esperado": "menciona el correo",
+          "observado": "Ese correo ya está registrado",
+          "ok": true
+        },
+        {
+          "criterio": "perfil sin cambios",
+          "esperado": "{'nombre': 'Cliente r02eper', 'email': 'r02eper@example.com', 'telefono': '+56977776666', 'direccion': 'Los Aromos 45, depto 12', 'comuna': 'Ñuñoa'}",
+          "observado": "{'nombre': 'Cliente r02eper', 'email': 'r02eper@example.com', 'telefono': '+56977776666', 'direccion': 'Los Aromos 45, depto 12', 'comuna': 'Ñuñoa'}",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E069",
+        "RUN02-E070",
+        "RUN02-E071",
+        "RUN02-E072",
+        "RUN02-E073"
+      ],
+      "x_request_ids": [
+        "3357930aa5334ab686075e55c02de734",
+        "50334db698ce407ba3d9e25ebffb2125",
+        "6ee8817c82d74bf79253ccc2d63f02a5",
+        "7abea260647147c5b17ae96da174f19d",
+        "aff67c5fffca451b87e359c3d3658811",
+        "e41c02b3642b40f39a8c5b80b6417182"
+      ],
+      "referencias": [
+        "aff67c5fffca451b87e359c3d3658811",
+        "e41c02b3642b40f39a8c5b80b6417182"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P14",
+      "viewport": "escritorio",
+      "dimensiones": {
+        "opciones": {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          }
+        },
+        "descripcion": "Escritorio 1366×768"
+      },
+      "criterio": "CA14",
+      "inicio": "2026-11-29T18:58:41-03:00",
+      "fin": "2026-11-29T18:58:45-03:00",
+      "estado": "fallida",
+      "esperado": "Interfaz: pide iniciar sesión. Contrato: 401. Datos: teléfono sin cambios.",
+      "observado": "la cuenta pide iniciar sesión: esperado formulario de inicio de sesión visible, observado formulario visible=False; mensaje='Sesión requerida'",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02eper",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "Mis datos cargado",
+          "esperado": "correo precargado",
+          "observado": "correo precargado",
+          "ok": true
+        },
+        {
+          "criterio": "PUT /api/clients/me responde 401",
+          "esperado": "401",
+          "observado": "401",
+          "ok": true
+        },
+        {
+          "criterio": "la cuenta pide iniciar sesión",
+          "esperado": "formulario de inicio de sesión visible",
+          "observado": "formulario visible=False; mensaje='Sesión requerida'",
+          "ok": false
+        },
+        {
+          "criterio": "datos sin cambios",
+          "esperado": "{'nombre': 'Cliente r02eper', 'email': 'r02eper@example.com', 'telefono': '+56977776666', 'direccion': 'Los Aromos 45, depto 12', 'comuna': 'Ñuñoa'}",
+          "observado": "{'nombre': 'Cliente r02eper', 'email': 'r02eper@example.com', 'telefono': '+56977776666', 'direccion': 'Los Aromos 45, depto 12', 'comuna': 'Ñuñoa'}",
+          "ok": true
+        },
+        {
+          "criterio": "sin sesión se pide iniciar sesión",
+          "esperado": "#loginSection visible",
+          "observado": "#loginSection visible",
+          "ok": true
+        },
+        {
+          "criterio": "GET /api/clients/me sin sesión: 401",
+          "esperado": "401",
+          "observado": "401",
+          "ok": true
+        }
+      ],
+      "notas": [
+        "preparación del fallo: sesiones del usuario vencidas en la base (expira = 0)"
+      ],
+      "evidencias": [
+        "RUN02-E074",
+        "RUN02-E075",
+        "RUN02-E076",
+        "RUN02-E077",
+        "RUN02-E078",
+        "RUN02-E079"
+      ],
+      "x_request_ids": [
+        "0760d8edc18445eaa93289b59dbc7537",
+        "30bf56347a69405cb6b5f1d559dca4b6",
+        "6b9c08d5fbc54db19dcb8672f3faaa02",
+        "794ffe671c544d119ec3301b5eda1f19",
+        "99975079d13b4ef2be29910b0759c303",
+        "b03fabbdcaaa4cc18713655040a48734",
+        "cc5b82bcc92e4e42bfc9066856a12f9b",
+        "ded646995fab4a3f85c8c0b536afa1c6",
+        "f969b1242aab4e71acaffc8771bd68e7"
+      ],
+      "referencias": [
+        "99975079d13b4ef2be29910b0759c303",
+        "b03fabbdcaaa4cc18713655040a48734",
+        "cc5b82bcc92e4e42bfc9066856a12f9b"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P15",
+      "viewport": "escritorio",
+      "dimensiones": {
+        "opciones": {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          }
+        },
+        "descripcion": "Escritorio 1366×768"
+      },
+      "criterio": "CA15",
+      "inicio": "2026-11-29T18:58:45-03:00",
+      "fin": "2026-11-29T18:58:47-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: sin secciones de admin. Contrato: 403. Datos: 1003 sin cambios.",
+      "observado": "Se cumplieron las 5 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como ana",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "sin secciones de administración",
+          "esperado": "ocultas",
+          "observado": "ocultas",
+          "ok": true
+        },
+        {
+          "criterio": "GET /api/admin/orders: 403",
+          "esperado": "403",
+          "observado": "403",
+          "ok": true
+        },
+        {
+          "criterio": "PATCH estado de 1003: 403",
+          "esperado": "403",
+          "observado": "403",
+          "ok": true
+        },
+        {
+          "criterio": "1003 sin cambios",
+          "esperado": "[{'estado': 'pendiente_pago', 'actualizado': '2026-11-29 21:57:54'}]",
+          "observado": "[{'estado': 'pendiente_pago', 'actualizado': '2026-11-29 21:57:54'}]",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E080",
+        "RUN02-E081",
+        "RUN02-E082",
+        "RUN02-E083",
+        "RUN02-E084"
+      ],
+      "x_request_ids": [
+        "01ae89642fe940f9a7036312cb297dd3",
+        "229e1ef16e30444eb7613344832bc7ed",
+        "40ad363a6b8e47b5bc9770e162dfe9ae",
+        "78ee342075f242c2aca278a41a2da505",
+        "f2a0a208978f4b33b5c77a8e7d3a34d0",
+        "f4605c48f3004d3b9b97ede5d7fb347d",
+        "fc36aaedfb9c48e2bd4508e4122f6b7b"
+      ],
+      "referencias": [
+        "229e1ef16e30444eb7613344832bc7ed",
+        "78ee342075f242c2aca278a41a2da505",
+        "fc36aaedfb9c48e2bd4508e4122f6b7b"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P16",
+      "viewport": "escritorio",
+      "dimensiones": {
+        "opciones": {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          }
+        },
+        "descripcion": "Escritorio 1366×768"
+      },
+      "criterio": "CA16",
+      "inicio": "2026-11-29T18:58:47-03:00",
+      "fin": "2026-11-29T18:58:50-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: mensaje comprensible y el valor escrito se conserva; luego «Datos guardados.». Contrato: 503 y luego 200.",
+      "observado": "Se cumplieron las 8 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02eper",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "Mis datos cargado",
+          "esperado": "correo precargado",
+          "observado": "correo precargado",
+          "ok": true
+        },
+        {
+          "criterio": "mensaje de error",
+          "esperado": "mensaje visible",
+          "observado": "mensaje visible",
+          "ok": true
+        },
+        {
+          "criterio": "PUT /api/clients/me responde 503",
+          "esperado": "503",
+          "observado": "503",
+          "ok": true
+        },
+        {
+          "criterio": "mensaje comprensible",
+          "esperado": "explica que no se pudo guardar",
+          "observado": "El servicio clients no está disponible",
+          "ok": true
+        },
+        {
+          "criterio": "lo escrito se conserva",
+          "esperado": "+56955554444",
+          "observado": "+56955554444",
+          "ok": true
+        },
+        {
+          "criterio": "guardar funciona al volver clients",
+          "esperado": "Datos guardados.",
+          "observado": "Datos guardados.",
+          "ok": true
+        },
+        {
+          "criterio": "clients guarda el teléfono",
+          "esperado": "+56955554444",
+          "observado": "+56955554444",
+          "ok": true
+        }
+      ],
+      "notas": [
+        "2026-11-29T18:58:48-03:00 preparación del fallo: clients detenido",
+        "2026-11-29T18:58:49-03:00 clients levantado de nuevo"
+      ],
+      "evidencias": [
+        "RUN02-E085",
+        "RUN02-E086",
+        "RUN02-E087",
+        "RUN02-E088",
+        "RUN02-E089",
+        "RUN02-E090"
+      ],
+      "x_request_ids": [
+        "0975c3a5a56b46c2865d04a0b493fe79",
+        "0de6a25f03764642b698c304bd6e5fda",
+        "1e997fea271743d4833d50703e354049",
+        "3837abe40ea64352b70ca9dacba1916f",
+        "63385f86b5154c3d82db3f18d8058f31",
+        "993bdaa87b7941288161eaf27cc91326",
+        "fb22c5cea1a94f9280623cade0bf56e1"
+      ],
+      "referencias": [
+        "0975c3a5a56b46c2865d04a0b493fe79",
+        "63385f86b5154c3d82db3f18d8058f31",
+        "993bdaa87b7941288161eaf27cc91326"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P17",
+      "viewport": "escritorio",
+      "dimensiones": {
+        "opciones": {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          }
+        },
+        "descripcion": "Escritorio 1366×768"
+      },
+      "criterio": "CA17",
+      "inicio": "2026-11-29T18:58:50-03:00",
+      "fin": "2026-11-29T18:58:58-03:00",
+      "estado": "aprobada",
+      "esperado": "Ancho del documento ≤ ancho del viewport y acción principal visible en cada pantalla, en ambos viewports.",
+      "observado": "Se cumplieron las 10 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como ana",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "Inicio: sin desplazamiento horizontal de la página",
+          "esperado": "ancho del documento <= 1366 px",
+          "observado": "1366 px",
+          "ok": true
+        },
+        {
+          "criterio": "Catálogo: sin desplazamiento horizontal de la página",
+          "esperado": "ancho del documento <= 1366 px",
+          "observado": "1366 px",
+          "ok": true
+        },
+        {
+          "criterio": "Catálogo: acción principal visible y usable",
+          "esperado": "#productGrid button[data-add-id]",
+          "observado": "visible",
+          "ok": true
+        },
+        {
+          "criterio": "Detalle de producto: sin desplazamiento horizontal de la página",
+          "esperado": "ancho del documento <= 1366 px",
+          "observado": "1366 px",
+          "ok": true
+        },
+        {
+          "criterio": "Detalle de producto: acción principal visible y usable",
+          "esperado": "text=Agregar al carrito",
+          "observado": "visible",
+          "ok": true
+        },
+        {
+          "criterio": "Carrito con sesión: sin desplazamiento horizontal de la página",
+          "esperado": "ancho del documento <= 1366 px",
+          "observado": "1366 px",
+          "ok": true
+        },
+        {
+          "criterio": "Carrito con sesión: acción principal visible y usable",
+          "esperado": "#confirmarBtn",
+          "observado": "visible",
+          "ok": true
+        },
+        {
+          "criterio": "Mi cuenta: pedidos y datos: sin desplazamiento horizontal de la página",
+          "esperado": "ancho del documento <= 1366 px",
+          "observado": "1366 px",
+          "ok": true
+        },
+        {
+          "criterio": "Mi cuenta: pedidos y datos: acción principal visible y usable",
+          "esperado": "#ordersTable tbody tr",
+          "observado": "visible",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E091",
+        "RUN02-E092",
+        "RUN02-E093",
+        "RUN02-E094",
+        "RUN02-E095",
+        "RUN02-E096",
+        "RUN02-E097",
+        "RUN02-E098"
+      ],
+      "x_request_ids": [
+        "0383ff1c60864189820f742b02554cfe",
+        "069e1a91783a48749a16b81d1461b719",
+        "08d1ae71cccb4918bc7813ff8fddfacd",
+        "0deedb4f7b694e61a7d48e6daaf32fd4",
+        "228c8c411d044758a2dfa56d586c1aad",
+        "2299dbad1d2a4c3aac142253ba30a211",
+        "71e5a4d96c40400f9be9dc6e72bd9bfd",
+        "791c82a8be3a48298640d71fb0d64e1d",
+        "8547482083894660b288a3910b9dc093",
+        "ab0eb2d1505b475bb3eb20a1b03ee700",
+        "ad45ab834f86443b8c4cd3d147cd76e5",
+        "c712b0f2f77e4151bc422aa078be619e",
+        "c79e660c4751441db6eb2d41589d9b0f",
+        "c89407e83e3644459d6c31f08c2ad770",
+        "ce9c6baa1e484a3faae9525d3444d055",
+        "dc743b8f459045788116ba945dd769f9",
+        "e2b1641f337841529a100ec0cd35231f",
+        "e66536aec5dd4c9f8378177cd9d91db3",
+        "ee60141c8a5c4a17a60c4aff6c64f7cd",
+        "f8514d0b21ae4d6e80446ed7a0411acd"
+      ],
+      "referencias": [
+        "71e5a4d96c40400f9be9dc6e72bd9bfd"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P01",
+      "viewport": "movil",
+      "dimensiones": {
+        "opciones": {
+          "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "device_scale_factor": 2.625,
+          "is_mobile": true,
+          "has_touch": true
+        },
+        "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+      },
+      "criterio": "CA01",
+      "inicio": "2026-11-29T18:58:58-03:00",
+      "fin": "2026-11-29T18:59:03-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: «Pago aprobado» y fila «Pagado». Contrato: POST /api/orders 201 y POST /api/payments 201 con redirect_url. Datos: pedido pagado, un pago aprobado con el monto del pedido, stock −1, reserva confirmada.",
+      "observado": "Se cumplieron las 16 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02mcli",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "detalle de choco-6 cargado",
+          "esperado": "botón de cantidad visible",
+          "observado": "botón de cantidad visible",
+          "ok": true
+        },
+        {
+          "criterio": "formulario de contacto visible",
+          "esperado": "#contactPanel visible",
+          "observado": "#contactPanel visible",
+          "ok": true
+        },
+        {
+          "criterio": "perfil precargado",
+          "esperado": "correo precargado desde clients",
+          "observado": "correo precargado desde clients",
+          "ok": true
+        },
+        {
+          "criterio": "el navegador llega a SandboxPay",
+          "esperado": "URL /checkout/… de la pasarela sandbox",
+          "observado": "URL /checkout/… de la pasarela sandbox",
+          "ok": true
+        },
+        {
+          "criterio": "vuelve a Mi cuenta",
+          "esperado": "URL cuenta.php",
+          "observado": "URL cuenta.php",
+          "ok": true
+        },
+        {
+          "criterio": "POST /api/orders responde 201 con el pedido",
+          "esperado": "201 y order.id",
+          "observado": "order.id=1013",
+          "ok": true
+        },
+        {
+          "criterio": "mensaje de pago aprobado",
+          "esperado": "«Pago aprobado»",
+          "observado": "«Pago aprobado»",
+          "ok": true
+        },
+        {
+          "criterio": "fila del pedido «Pagado»",
+          "esperado": "Pagado",
+          "observado": "Pagado",
+          "ok": true
+        },
+        {
+          "criterio": "pedido pagado en orders",
+          "esperado": "estado = pagado",
+          "observado": "pagado",
+          "ok": true
+        },
+        {
+          "criterio": "un solo pago aprobado con el monto del pedido",
+          "esperado": "1 aprobado de 18500",
+          "observado": "1 aprobado(s): [18500]",
+          "ok": true
+        },
+        {
+          "criterio": "stock de choco-6 baja en 1",
+          "esperado": "17",
+          "observado": "17",
+          "ok": true
+        },
+        {
+          "criterio": "reserva confirmada",
+          "esperado": "1 reserva de 1 unidad",
+          "observado": "[{'producto_id': 'choco-6', 'cantidad': 1, 'estado': 'confirmada'}]",
+          "ok": true
+        },
+        {
+          "criterio": "persiste al recargar",
+          "esperado": "Pagado",
+          "observado": "Pagado",
+          "ok": true
+        },
+        {
+          "criterio": "sesión iniciada como r02mcli",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "persiste en una sesión nueva",
+          "esperado": "Pagado",
+          "observado": "Pagado",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E099",
+        "RUN02-E100",
+        "RUN02-E101",
+        "RUN02-E102",
+        "RUN02-E103",
+        "RUN02-E104",
+        "RUN02-E105",
+        "RUN02-E106"
+      ],
+      "x_request_ids": [
+        "032c02f4f5464aad85dc1fef871890cb",
+        "09792cac87d1449d8db1d46e00072fc1",
+        "106771dcacae4044b9fbfa178fb54883",
+        "22f1af84ae244180a9197bef5f6b41d5",
+        "314800c04a864dc8afedee3b53c1e0a5",
+        "322bf14ef4924b5381c688f25dad914e",
+        "42a3c852559148678ea5e2b600f40cf2",
+        "4f2ea652cafb468cb6cf1c862b7f7a3d",
+        "68c258da691f4aafa868a5632ad043bd",
+        "6f436af0464a462fab227cad49573e41",
+        "7db4e206abf440fc8a9a2b404cdee98b",
+        "805e178904234ff78bd68334f00dde71",
+        "83fa9a7666c84d169bf40f8f485e3a3a",
+        "8a7648303d52473bb04f8474d3ff9611",
+        "8ef54127135944529d7ae0acc99c0fd4",
+        "a6fec83a3e39458ba46001df321f9422",
+        "b8412ef0468a450eb648dc35b8f0be5f",
+        "c1a859ad1ae549279d4621b710fdb085",
+        "d51af436c67d406699d9cb1bc380eefd",
+        "d908d5176b264825949ff267dc1595e0",
+        "e14793c967b74a76a42f94bf110046b9",
+        "e4f02b4b23f848afb68a106cb4def05a",
+        "eeb1a941811c4e67a037a81594561940",
+        "f107e1d433fc4d0c87d398fff842c823",
+        "f5ce7b76618d48fb976e724f67e8295e",
+        "fc7dcb041cac4a7bb3b5be3d6c11409f",
+        "fde003b3b6bd47daa7a4bce09df7691d",
+        "ff19ff174adb4138a649bdfa7ecf2d8c"
+      ],
+      "referencias": [
+        "22f1af84ae244180a9197bef5f6b41d5",
+        "8a7648303d52473bb04f8474d3ff9611",
+        "8ef54127135944529d7ae0acc99c0fd4",
+        "PAY-67D99AB0ED4A",
+        "d908d5176b264825949ff267dc1595e0",
+        "e14793c967b74a76a42f94bf110046b9",
+        "eeb1a941811c4e67a037a81594561940",
+        "fde003b3b6bd47daa7a4bce09df7691d",
+        "pedido=1013"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P02",
+      "viewport": "movil",
+      "dimensiones": {
+        "opciones": {
+          "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "device_scale_factor": 2.625,
+          "is_mobile": true,
+          "has_touch": true
+        },
+        "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+      },
+      "criterio": "CA02",
+      "inicio": "2026-11-29T18:59:03-03:00",
+      "fin": "2026-11-29T18:59:07-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: «No hay stock suficiente…» y carrito conservado. Contrato: POST /api/orders 409. Datos: sin pedido nuevo visible; stock igual al que dejó el otro cliente.",
+      "observado": "Se cumplieron las 10 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02mcli",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "detalle de choco-4 cargado",
+          "esperado": "botón de cantidad visible",
+          "observado": "botón de cantidad visible",
+          "ok": true
+        },
+        {
+          "criterio": "sesión iniciada como r02motr",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "formulario de contacto visible",
+          "esperado": "#contactPanel visible",
+          "observado": "#contactPanel visible",
+          "ok": true
+        },
+        {
+          "criterio": "perfil precargado",
+          "esperado": "correo precargado desde clients",
+          "observado": "correo precargado desde clients",
+          "ok": true
+        },
+        {
+          "criterio": "mensaje de falta de stock",
+          "esperado": "«No hay stock suficiente…»",
+          "observado": "«No hay stock suficiente…»",
+          "ok": true
+        },
+        {
+          "criterio": "POST /api/orders responde 409",
+          "esperado": "409",
+          "observado": "409",
+          "ok": true
+        },
+        {
+          "criterio": "no se crea un pedido visible",
+          "esperado": "1",
+          "observado": "1",
+          "ok": true
+        },
+        {
+          "criterio": "stock sin cambios por el intento rechazado",
+          "esperado": "19",
+          "observado": "19",
+          "ok": true
+        },
+        {
+          "criterio": "el carrito se conserva",
+          "esperado": "choco-4 en el carrito",
+          "observado": "1",
+          "ok": true
+        }
+      ],
+      "notas": [
+        "carrito con 20 unidades de choco-4 (todo el stock disponible)",
+        "otro cliente creó el pedido 1014 (201) antes de la confirmación"
+      ],
+      "evidencias": [
+        "RUN02-E107",
+        "RUN02-E108",
+        "RUN02-E109",
+        "RUN02-E110",
+        "RUN02-E111"
+      ],
+      "x_request_ids": [
+        "01a4f7b6d1f4495b8d5580f3959274d6",
+        "038263957a0e44d4a4fd8d2a7e7233a0",
+        "06afe6775a724459bb9bca8c8eb8303d",
+        "0a0b1c4b0ec94e9d84fa1a35dbf1ff38",
+        "18971dc392464357be4f69e11e85f6f1",
+        "20c343580c274f3582ab96657b1c96ba",
+        "238b10e9c2af4959bb81088540bdcc00",
+        "2759444de77e4483b57e5f818fd5f697",
+        "2b0b1b5df1e142b8a7befcc2a8d3fb48",
+        "3c093566b2d8437f9dd9cf9c42781e49",
+        "50fc0b0d1ef44427950335601f9ad729",
+        "510fbb861cb247d1a7b147bee2f95e1d",
+        "54295b4a3ea9421a816921d3b9848299",
+        "549c583cca124bf094ed1885ab1fc2a9",
+        "5a8e4f26eb93452ba112e6339c37e1e3",
+        "622398e93ef94e57a169536f33be106c",
+        "7db4e206abf440fc8a9a2b404cdee98b",
+        "8a7648303d52473bb04f8474d3ff9611",
+        "adedf1bf7e084abba9c1736b33e12eca",
+        "ce0eb246255f4993b18f2ab8adab211d",
+        "eb62e97a1a414be093c0aaff1a32765c",
+        "f5f96cda66c14a44b483b2498ad59e06"
+      ],
+      "referencias": [
+        "038263957a0e44d4a4fd8d2a7e7233a0",
+        "510fbb861cb247d1a7b147bee2f95e1d",
+        "5a8e4f26eb93452ba112e6339c37e1e3",
+        "622398e93ef94e57a169536f33be106c",
+        "PAY-67D99AB0ED4A",
+        "adedf1bf7e084abba9c1736b33e12eca",
+        "ce0eb246255f4993b18f2ab8adab211d"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P03",
+      "viewport": "movil",
+      "dimensiones": {
+        "opciones": {
+          "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "device_scale_factor": 2.625,
+          "is_mobile": true,
+          "has_touch": true
+        },
+        "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+      },
+      "criterio": "CA03",
+      "inicio": "2026-11-29T18:59:07-03:00",
+      "fin": "2026-11-29T18:59:12-03:00",
+      "estado": "aprobada",
+      "esperado": "Tras el rechazo: «Pendiente de pago», pago «Rechazado» y botón «Pagar». Tras el reintento: «Pagado». Datos: dos pagos del pedido, uno rechazado y uno aprobado.",
+      "observado": "Se cumplieron las 15 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02mcli",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "detalle de choco-6 cargado",
+          "esperado": "botón de cantidad visible",
+          "observado": "botón de cantidad visible",
+          "ok": true
+        },
+        {
+          "criterio": "formulario de contacto visible",
+          "esperado": "#contactPanel visible",
+          "observado": "#contactPanel visible",
+          "ok": true
+        },
+        {
+          "criterio": "perfil precargado",
+          "esperado": "correo precargado desde clients",
+          "observado": "correo precargado desde clients",
+          "ok": true
+        },
+        {
+          "criterio": "el navegador llega a SandboxPay",
+          "esperado": "URL /checkout/… de la pasarela sandbox",
+          "observado": "URL /checkout/… de la pasarela sandbox",
+          "ok": true
+        },
+        {
+          "criterio": "vuelve a Mi cuenta",
+          "esperado": "URL cuenta.php",
+          "observado": "URL cuenta.php",
+          "ok": true
+        },
+        {
+          "criterio": "pedido creado",
+          "esperado": "order.id",
+          "observado": "1016",
+          "ok": true
+        },
+        {
+          "criterio": "pedido sigue pendiente",
+          "esperado": "Pendiente de pago",
+          "observado": "Pendiente de pago",
+          "ok": true
+        },
+        {
+          "criterio": "pago rechazado visible",
+          "esperado": "Rechazado",
+          "observado": "Rechazado",
+          "ok": true
+        },
+        {
+          "criterio": "botón Pagar disponible",
+          "esperado": "botón «Pagar»",
+          "observado": "botón «Pagar»",
+          "ok": true
+        },
+        {
+          "criterio": "el navegador llega a SandboxPay",
+          "esperado": "URL /checkout/… de la pasarela sandbox",
+          "observado": "URL /checkout/… de la pasarela sandbox",
+          "ok": true
+        },
+        {
+          "criterio": "vuelve a Mi cuenta",
+          "esperado": "URL cuenta.php",
+          "observado": "URL cuenta.php",
+          "ok": true
+        },
+        {
+          "criterio": "pedido pagado tras el reintento",
+          "esperado": "Pagado",
+          "observado": "Pagado",
+          "ok": true
+        },
+        {
+          "criterio": "un pago rechazado y uno aprobado",
+          "esperado": "['aprobado', 'rechazado']",
+          "observado": "['aprobado', 'rechazado']",
+          "ok": true
+        },
+        {
+          "criterio": "pedido pagado en orders",
+          "esperado": "pagado",
+          "observado": "pagado",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E112",
+        "RUN02-E113",
+        "RUN02-E114",
+        "RUN02-E115",
+        "RUN02-E116",
+        "RUN02-E117",
+        "RUN02-E118",
+        "RUN02-E119"
+      ],
+      "x_request_ids": [
+        "0571bf8dfc164a8889475db9c0810476",
+        "2c460ad54a324448a91bea7ee14775a7",
+        "2dd2688d32a943b99c05ed1b70d6d03d",
+        "36114c7c94f241baa218f436f35b119c",
+        "430a1b0d9c704843bc9622272d10048e",
+        "43c78535f66e4de8b1759c7fc48f504e",
+        "51fa7df2ebf540ed9d1fab356f8a8b9c",
+        "5520bc51a6954f7d87de40401004b3bd",
+        "5fe8069e2c8d4553808d4bd8c7fbd640",
+        "6d1bd1d0357c41eab735f8eae9bfde4b",
+        "7b12b50f063847ff8af9f85c66a71f33",
+        "7db4e206abf440fc8a9a2b404cdee98b",
+        "7dd275bd28034da9a121e62eb569b726",
+        "80c60185eafb410bae81effbeec3177b",
+        "82888cfc3c784687a19e970374bfe106",
+        "8a7648303d52473bb04f8474d3ff9611",
+        "8b6655cf0c8f49c587e656c8c99dbfe7",
+        "8c857e1006fd41a985944eaf0cca190d",
+        "93951c80106a41ccbb269797f4be8687",
+        "9bb2bd31312f4d4785c697353d8ac5d6",
+        "a7eb846c374b48ec8da92fffc9eabce9",
+        "aac624fb7251441ab50a0dbe6a09adda",
+        "b47ac17ef63e44efa6a4126979c63452",
+        "bba3dcf208de4b0eac449645544bb0f9",
+        "d01e918009974511a12bd2d5605b89e3",
+        "d73412ad33ed4736a13088f80ef6a2bd",
+        "d77642754d584cd0b612bf2cae12edf0"
+      ],
+      "referencias": [
+        "0571bf8dfc164a8889475db9c0810476",
+        "36114c7c94f241baa218f436f35b119c",
+        "430a1b0d9c704843bc9622272d10048e",
+        "43c78535f66e4de8b1759c7fc48f504e",
+        "80c60185eafb410bae81effbeec3177b",
+        "8b6655cf0c8f49c587e656c8c99dbfe7",
+        "PAY-67D99AB0ED4A",
+        "PAY-95ACB1034A1E",
+        "PAY-CFC280F06AF4",
+        "d77642754d584cd0b612bf2cae12edf0",
+        "pedido=1016"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P04",
+      "viewport": "movil",
+      "dimensiones": {
+        "opciones": {
+          "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "device_scale_factor": 2.625,
+          "is_mobile": true,
+          "has_touch": true
+        },
+        "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+      },
+      "criterio": "CA04",
+      "inicio": "2026-11-29T18:59:12-03:00",
+      "fin": "2026-11-29T18:59:15-03:00",
+      "estado": "fallida",
+      "esperado": "Interfaz: tras el reintento, el pedido queda registrado. Datos: un solo pedido visible y una sola reserva para ese carrito.",
+      "observado": "un solo pedido para el carrito: esperado 1, observado 2 pedido(s): [1017, 1018]; una sola reserva de stock: esperado 1, observado 2",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02mcli",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "detalle de choco-5 cargado",
+          "esperado": "botón de cantidad visible",
+          "observado": "botón de cantidad visible",
+          "ok": true
+        },
+        {
+          "criterio": "formulario de contacto visible",
+          "esperado": "#contactPanel visible",
+          "observado": "#contactPanel visible",
+          "ok": true
+        },
+        {
+          "criterio": "perfil precargado",
+          "esperado": "correo precargado desde clients",
+          "observado": "correo precargado desde clients",
+          "ok": true
+        },
+        {
+          "criterio": "el navegador informa un error tras el corte",
+          "esperado": "mensaje de error en el carrito",
+          "observado": "mensaje de error en el carrito",
+          "ok": true
+        },
+        {
+          "criterio": "el reintento termina",
+          "esperado": "«pendiente de pago»",
+          "observado": "«pendiente de pago»",
+          "ok": true
+        },
+        {
+          "criterio": "un solo pedido para el carrito",
+          "esperado": "1",
+          "observado": "2 pedido(s): [1017, 1018]",
+          "ok": false
+        },
+        {
+          "criterio": "una sola reserva de stock",
+          "esperado": "1",
+          "observado": "2",
+          "ok": false
+        }
+      ],
+      "notas": [
+        "mensaje tras el corte: No pudimos crear el pedido. Intenta de nuevo."
+      ],
+      "evidencias": [
+        "RUN02-E120",
+        "RUN02-E121",
+        "RUN02-E122",
+        "RUN02-E123",
+        "RUN02-E124",
+        "RUN02-E125"
+      ],
+      "x_request_ids": [
+        "1414d8a56a844c6ab0cd55aaebd58d20",
+        "1decc8adfa284495b8434f94f9405e40",
+        "1f20b374c7794d19a6acedde752a93b5",
+        "318f4168974d4a43a4c7da494635a7f0",
+        "31b90914bcdc46c380ffc202d629831b",
+        "3a1dbb46a7df4f5b9a411c6db5919217",
+        "3e0fa3ed1c924acf936aeb74d16cb5f5",
+        "4637df6cb5fc42d39b47963cdc8d6195",
+        "4f9c7c1bc78e4b5fa7b0b17e3796960f",
+        "a0b144bc1edf4cd8bc52b226c40df024",
+        "a62274d6a8a7486cb5fa0cc12b8a61fc",
+        "ba45b7dc3ea6402296e36224876c5bb2",
+        "c2b54abe84c44b8cb27a6bba86779638",
+        "e01bb6b49569489fb2cc3a8855403174",
+        "f3bbead6ce1c41ea8a7735c3579b8f0c",
+        "f630a238bbd143f4ad5a5d4189e8820a"
+      ],
+      "referencias": [
+        "318f4168974d4a43a4c7da494635a7f0",
+        "3a1dbb46a7df4f5b9a411c6db5919217",
+        "3e0fa3ed1c924acf936aeb74d16cb5f5",
+        "4637df6cb5fc42d39b47963cdc8d6195",
+        "PAY-4E003F003E43",
+        "a0b144bc1edf4cd8bc52b226c40df024",
+        "c2b54abe84c44b8cb27a6bba86779638",
+        "pedido=1017",
+        "pedido=1018"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P05",
+      "viewport": "movil",
+      "dimensiones": {
+        "opciones": {
+          "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "device_scale_factor": 2.625,
+          "is_mobile": true,
+          "has_touch": true
+        },
+        "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+      },
+      "criterio": "CA05",
+      "inicio": "2026-11-29T18:59:15-03:00",
+      "fin": "2026-11-29T18:59:20-03:00",
+      "estado": "fallida",
+      "esperado": "Interfaz: mensaje de catálogo no disponible y ningún producto comprable mientras inventory está detenido; tras levantarlo, productos de la API. Contrato: GET /api/products 503 y luego 200.",
+      "observado": "la interfaz informa que el catálogo no está disponible: esperado mensaje de no disponible, observado Mostrando 6 de 15 producto(s); no hay productos comprables: esperado 0, observado 6 botones «Agregar» activos",
+      "verificaciones": [
+        {
+          "criterio": "el catálogo termina de cargar",
+          "esperado": "estado distinto de «Cargando…»",
+          "observado": "estado distinto de «Cargando…»",
+          "ok": true
+        },
+        {
+          "criterio": "GET /api/products informa la caída",
+          "esperado": "503",
+          "observado": "503",
+          "ok": true
+        },
+        {
+          "criterio": "la interfaz informa que el catálogo no está disponible",
+          "esperado": "mensaje de no disponible",
+          "observado": "Mostrando 6 de 15 producto(s)",
+          "ok": false
+        },
+        {
+          "criterio": "no hay productos comprables",
+          "esperado": "0",
+          "observado": "6 botones «Agregar» activos",
+          "ok": false
+        },
+        {
+          "criterio": "catálogo recuperado",
+          "esperado": "«Mostrando N de M producto(s)»",
+          "observado": "«Mostrando N de M producto(s)»",
+          "ok": true
+        },
+        {
+          "criterio": "GET /api/products vuelve a 200",
+          "esperado": "200",
+          "observado": "200",
+          "ok": true
+        }
+      ],
+      "notas": [
+        "2026-11-29T18:59:15-03:00 preparación del fallo: inventory detenido",
+        "2026-11-29T18:59:17-03:00 inventory levantado de nuevo"
+      ],
+      "evidencias": [
+        "RUN02-E126",
+        "RUN02-E127",
+        "RUN02-E128",
+        "RUN02-E129",
+        "RUN02-E130"
+      ],
+      "x_request_ids": [
+        "38e859471afa4e539995515caaa35ba7",
+        "55d49212228e49d38bfd9cdaca4e5b51",
+        "7d7d8e7f6a67423fb2bef7bdbf3b27bf",
+        "b56d0f695ee24caf812b8ba0b3bd3d5c"
+      ],
+      "referencias": [
+        "55d49212228e49d38bfd9cdaca4e5b51"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P06",
+      "viewport": "movil",
+      "dimensiones": {
+        "opciones": {
+          "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "device_scale_factor": 2.625,
+          "is_mobile": true,
+          "has_touch": true
+        },
+        "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+      },
+      "criterio": "CA06",
+      "inicio": "2026-11-29T18:59:20-03:00",
+      "fin": "2026-11-29T18:59:24-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: mensaje comprensible y carrito intacto; luego «pendiente de pago». Contrato: 503 y luego 201. Datos: sin pedido visible ni reserva durante el fallo; un pedido tras recuperarse.",
+      "observado": "Se cumplieron las 12 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02mcli",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "detalle de choco-7 cargado",
+          "esperado": "botón de cantidad visible",
+          "observado": "botón de cantidad visible",
+          "ok": true
+        },
+        {
+          "criterio": "formulario de contacto visible",
+          "esperado": "#contactPanel visible",
+          "observado": "#contactPanel visible",
+          "ok": true
+        },
+        {
+          "criterio": "perfil precargado",
+          "esperado": "correo precargado desde clients",
+          "observado": "correo precargado desde clients",
+          "ok": true
+        },
+        {
+          "criterio": "mensaje comprensible",
+          "esperado": "mensaje sobre la verificación de stock",
+          "observado": "mensaje sobre la verificación de stock",
+          "ok": true
+        },
+        {
+          "criterio": "POST /api/orders responde 503",
+          "esperado": "503",
+          "observado": "503",
+          "ok": true
+        },
+        {
+          "criterio": "el carrito se conserva",
+          "esperado": "1",
+          "observado": "1",
+          "ok": true
+        },
+        {
+          "criterio": "sin pedido visible durante el fallo",
+          "esperado": "4",
+          "observado": "4",
+          "ok": true
+        },
+        {
+          "criterio": "sin stock apartado por el intento fallido",
+          "esperado": "0",
+          "observado": "0",
+          "ok": true
+        },
+        {
+          "criterio": "la compra se completa tras recuperar inventory",
+          "esperado": "«pendiente de pago»",
+          "observado": "«pendiente de pago»",
+          "ok": true
+        },
+        {
+          "criterio": "un pedido nuevo tras recuperarse",
+          "esperado": "5",
+          "observado": "5",
+          "ok": true
+        },
+        {
+          "criterio": "stock de choco-7 baja en 1",
+          "esperado": "18",
+          "observado": "18",
+          "ok": true
+        }
+      ],
+      "notas": [
+        "2026-11-29T18:59:21-03:00 preparación del fallo: inventory detenido",
+        "mensaje con inventory detenido: No pudimos verificar el stock. Intenta de nuevo en unos minutos.",
+        "2026-11-29T18:59:22-03:00 inventory levantado de nuevo"
+      ],
+      "evidencias": [
+        "RUN02-E131",
+        "RUN02-E132",
+        "RUN02-E133",
+        "RUN02-E134",
+        "RUN02-E135",
+        "RUN02-E136"
+      ],
+      "x_request_ids": [
+        "11fea22698ec4298a5456a3e7bb810f0",
+        "1b7b56176312468e93647c812e57f486",
+        "2547fbba272f4f0690903b7cbccf48b3",
+        "70cfe1d2e9f141c8bf23613f8bbf9796",
+        "74bf0fddeb204588bd682674af2e2e77",
+        "85d6a2e9844a429a84960ac9ef760734",
+        "98b522e81ea747708bf1c1095d760542",
+        "a994ef931dad44cb890388435d3c3b40",
+        "afd4f092d99d4044965de427caf063ac",
+        "c18dedfa42ea4e72846bf984f639307b",
+        "d8169d58ea0649b6ac2b2127efd4b686",
+        "e71a867446d344dc830014fe8547eeff",
+        "f6e9eafa4b4c4e0080585a585bbd0517",
+        "fbff1b85c4fe4a9da403c3c04ce6a954",
+        "fcb19f625e694ca29c9ecb07b7a7ea59"
+      ],
+      "referencias": [
+        "PAY-C8B90072D157",
+        "c18dedfa42ea4e72846bf984f639307b",
+        "e71a867446d344dc830014fe8547eeff",
+        "f6e9eafa4b4c4e0080585a585bbd0517",
+        "fbff1b85c4fe4a9da403c3c04ce6a954",
+        "fcb19f625e694ca29c9ecb07b7a7ea59",
+        "pedido=1020"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P07",
+      "viewport": "movil",
+      "dimensiones": {
+        "opciones": {
+          "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "device_scale_factor": 2.625,
+          "is_mobile": true,
+          "has_touch": true
+        },
+        "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+      },
+      "criterio": "CA07",
+      "inicio": "2026-11-29T18:59:24-03:00",
+      "fin": "2026-11-29T18:59:26-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: cada fila con el estado, total y pago de la base. Contrato: POST /api/graphql 200 sin errores.",
+      "observado": "Se cumplieron las 5 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como ana",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "Mis pedidos cargado",
+          "esperado": "filas visibles",
+          "observado": "filas visibles",
+          "ok": true
+        },
+        {
+          "criterio": "POST /api/graphql 200 sin errores",
+          "esperado": "200 sin errors",
+          "observado": "(200, None)",
+          "ok": true
+        },
+        {
+          "criterio": "mismos pedidos en pantalla, GraphQL y base",
+          "esperado": "[1001, 1003]",
+          "observado": "[1001, 1003]",
+          "ok": true
+        },
+        {
+          "criterio": "estado, total y pago iguales en pantalla, contrato y base",
+          "esperado": "sin diferencias",
+          "observado": "sin diferencias",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E137",
+        "RUN02-E138",
+        "RUN02-E139",
+        "RUN02-E140",
+        "RUN02-E141"
+      ],
+      "x_request_ids": [
+        "38e17398cb764a7db23a102885c06e56",
+        "4eed6061c88a4ed4b55a757c349cc4a1",
+        "66731a2a4d8a48f4a4747375a12fb27b",
+        "a832674db0914cd8a85c88da8ed6b51e",
+        "b0b3950609f5424daff5953344662577",
+        "ce05fd9d368f473ab3a81534b5cce722"
+      ],
+      "referencias": [
+        "66731a2a4d8a48f4a4747375a12fb27b",
+        "pedido=1001",
+        "pedido=1003"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P08",
+      "viewport": "movil",
+      "dimensiones": {
+        "opciones": {
+          "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "device_scale_factor": 2.625,
+          "is_mobile": true,
+          "has_touch": true
+        },
+        "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+      },
+      "criterio": "CA08",
+      "inicio": "2026-11-29T18:59:26-03:00",
+      "fin": "2026-11-29T18:59:30-03:00",
+      "estado": "fallida",
+      "esperado": "Interfaz: «Cancelado» y pago «Anulado». Contrato: POST /api/orders/{id}/cancel 200. Datos: pedido cancelado, reserva liberada, stock devuelto, pago anulado, evento registrado.",
+      "observado": "pago anulado: esperado anulado, observado ['pendiente']",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02mcli",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "pedido pendiente visible",
+          "esperado": "Pendiente de pago",
+          "observado": "Pendiente de pago",
+          "ok": true
+        },
+        {
+          "criterio": "mensaje de cancelación",
+          "esperado": "«Pedido #1021 cancelado»",
+          "observado": "«Pedido #1021 cancelado»",
+          "ok": true
+        },
+        {
+          "criterio": "fila «Cancelado»",
+          "esperado": "Cancelado",
+          "observado": "Cancelado",
+          "ok": true
+        },
+        {
+          "criterio": "pago «Anulado»",
+          "esperado": "Anulado",
+          "observado": "Anulado",
+          "ok": true
+        },
+        {
+          "criterio": "persiste al recargar",
+          "esperado": "Cancelado",
+          "observado": "Cancelado",
+          "ok": true
+        },
+        {
+          "criterio": "pedido cancelado en orders",
+          "esperado": "cancelado",
+          "observado": "cancelado",
+          "ok": true
+        },
+        {
+          "criterio": "evento de cancelación registrado",
+          "esperado": "pendiente_pago → cancelado",
+          "observado": "[(None, 'pendiente_pago'), ('pendiente_pago', 'cancelado')]",
+          "ok": true
+        },
+        {
+          "criterio": "reserva liberada",
+          "esperado": "liberada",
+          "observado": "['liberada']",
+          "ok": true
+        },
+        {
+          "criterio": "stock devuelto",
+          "esperado": "20",
+          "observado": "20",
+          "ok": true
+        },
+        {
+          "criterio": "pago anulado",
+          "esperado": "anulado",
+          "observado": "['pendiente']",
+          "ok": false
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E142",
+        "RUN02-E143",
+        "RUN02-E144",
+        "RUN02-E145",
+        "RUN02-E146",
+        "RUN02-E147"
+      ],
+      "x_request_ids": [
+        "0571bf8dfc164a8889475db9c0810476",
+        "1292ab2d20024f59994c961c8223c49d",
+        "267aa2fdb6e5427593c53ac7e48ba0f0",
+        "318f4168974d4a43a4c7da494635a7f0",
+        "483145b8fe46475399ef6ef8666e321c",
+        "4e6ba5a5507e4a7a8f2c2113f9a75e3d",
+        "65a89c3962074934804247dc8764c773",
+        "73ae551e048b42029d1f9bedf84deca6",
+        "7a9ee91009b0455aa990dc37da24322f",
+        "7db4e206abf440fc8a9a2b404cdee98b",
+        "8a7648303d52473bb04f8474d3ff9611",
+        "8c857e1006fd41a985944eaf0cca190d",
+        "90dabe4b491244c7a78e7d0f577ddf36",
+        "92245e4fc9c6468aaf630b23eb3c2f64",
+        "9499ef41845f46e48b024723f397e5e7",
+        "9b6132a42d4c4c2cb6b9368b031b2370",
+        "9dbffdb5244940e4876d298cb398e23a",
+        "9f5a3b7ab11541b38ba90a47a444805b",
+        "b635b56658314fa7a29da135332f0d2b",
+        "c18dedfa42ea4e72846bf984f639307b",
+        "d0483536cf5948218bde514e1caeed67",
+        "f6a9bd680386431d9bba0dc770d790db",
+        "f7e52ed603604c1bb5ea04885b849d5a"
+      ],
+      "referencias": [
+        "267aa2fdb6e5427593c53ac7e48ba0f0",
+        "73ae551e048b42029d1f9bedf84deca6",
+        "90dabe4b491244c7a78e7d0f577ddf36",
+        "92245e4fc9c6468aaf630b23eb3c2f64",
+        "9499ef41845f46e48b024723f397e5e7",
+        "PAY-4E003F003E43",
+        "PAY-5991FF451796",
+        "PAY-67D99AB0ED4A",
+        "PAY-C8B90072D157",
+        "PAY-CFC280F06AF4",
+        "b635b56658314fa7a29da135332f0d2b",
+        "d0483536cf5948218bde514e1caeed67",
+        "pedido=1021"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P09",
+      "viewport": "movil",
+      "dimensiones": {
+        "opciones": {
+          "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "device_scale_factor": 2.625,
+          "is_mobile": true,
+          "has_touch": true
+        },
+        "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+      },
+      "criterio": "CA09",
+      "inicio": "2026-11-29T18:59:30-03:00",
+      "fin": "2026-11-29T18:59:32-03:00",
+      "estado": "aprobada",
+      "esperado": "Contrato: 404 sin datos para 1002 y pedido null en GraphQL; 409 para 1001. Datos: 1001 y 1002 sin cambios.",
+      "observado": "Se cumplieron las 6 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como ana",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "leer pedido ajeno: 404 sin datos",
+          "esperado": "404 sin order",
+          "observado": "(404, {'detail': 'Pedido no encontrado'})",
+          "ok": true
+        },
+        {
+          "criterio": "cancelar pedido ajeno: 404",
+          "esperado": "404",
+          "observado": "404",
+          "ok": true
+        },
+        {
+          "criterio": "GraphQL pedido ajeno: null",
+          "esperado": "data.pedido = null",
+          "observado": "{'data': {'pedido': None}}",
+          "ok": true
+        },
+        {
+          "criterio": "cancelar pedido pagado: 409",
+          "esperado": "409",
+          "observado": "(409, 'Este pedido ya fue pagado: no se puede cancelar desde la web. Escríbenos para gestionarlo.')",
+          "ok": true
+        },
+        {
+          "criterio": "sin cambios en la base",
+          "esperado": "[{'id': 1001, 'user_id': 'USR-001', 'estado': 'pagado', 'actualizado': '2026-11-29 21:57:54'}, {'id': 1002, 'user_id': 'USR-003', 'estado': 'pendiente_pago', 'actualizado': '2026-11-29 21:57:54'}]",
+          "observado": "[{'id': 1001, 'user_id': 'USR-001', 'estado': 'pagado', 'actualizado': '2026-11-29 21:57:54'}, {'id': 1002, 'user_id': 'USR-003', 'estado': 'pendiente_pago', 'actualizado': '2026-11-29 21:57:54'}]",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E148",
+        "RUN02-E149",
+        "RUN02-E150",
+        "RUN02-E151",
+        "RUN02-E152"
+      ],
+      "x_request_ids": [
+        "0a62d2f0ab5f4db5a20b3faf813e95a7",
+        "10a57051ab9d4ccf937874126ce0f608",
+        "25fc9d12b8f64fa29134f53b6ee0367b",
+        "4f32b85c32504086a2435ae383296dcd",
+        "8838d07f424a46d8ab7d05a90ed508ff",
+        "c6595539623d4e0dae3dbd4b10784a05",
+        "d621e054e63c41198b51a93161ce266c",
+        "e5b09c2a32ce413090e0dc921d489e4b",
+        "fbc0beea633c4ec5a85bc73aac381f06"
+      ],
+      "referencias": [
+        "25fc9d12b8f64fa29134f53b6ee0367b",
+        "4f32b85c32504086a2435ae383296dcd",
+        "c6595539623d4e0dae3dbd4b10784a05",
+        "d621e054e63c41198b51a93161ce266c",
+        "fbc0beea633c4ec5a85bc73aac381f06"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P10",
+      "viewport": "movil",
+      "dimensiones": {
+        "opciones": {
+          "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "device_scale_factor": 2.625,
+          "is_mobile": true,
+          "has_touch": true
+        },
+        "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+      },
+      "criterio": "CA10",
+      "inicio": "2026-11-29T18:59:32-03:00",
+      "fin": "2026-11-29T18:59:36-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: pedidos visibles y aviso de datos incompletos; luego, pagos visibles sin aviso. Contrato: GraphQL 200 con errors y luego sin errors.",
+      "observado": "Se cumplieron las 7 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como ana",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "Mis pedidos cargado",
+          "esperado": "filas visibles",
+          "observado": "filas visibles",
+          "ok": true
+        },
+        {
+          "criterio": "GraphQL entrega datos parciales con errors",
+          "esperado": "200 con errors",
+          "observado": "(200, 2)",
+          "ok": true
+        },
+        {
+          "criterio": "la interfaz advierte datos incompletos",
+          "esperado": "aviso visible",
+          "observado": "Algunos datos no se pudieron cargar (pago o imágenes). Se muestran los disponibles.",
+          "ok": true
+        },
+        {
+          "criterio": "los pedidos se siguen mostrando",
+          "esperado": ">= 1 fila",
+          "observado": "2",
+          "ok": true
+        },
+        {
+          "criterio": "pagos visibles otra vez",
+          "esperado": "«Aprobado» en #1001",
+          "observado": "«Aprobado» en #1001",
+          "ok": true
+        },
+        {
+          "criterio": "sin aviso tras recuperarse",
+          "esperado": "sin aviso",
+          "observado": "sin aviso",
+          "ok": true
+        }
+      ],
+      "notas": [
+        "2026-11-29T18:59:32-03:00 preparación del fallo: payments detenido",
+        "2026-11-29T18:59:34-03:00 payments levantado de nuevo"
+      ],
+      "evidencias": [
+        "RUN02-E153",
+        "RUN02-E154",
+        "RUN02-E155",
+        "RUN02-E156",
+        "RUN02-E157"
+      ],
+      "x_request_ids": [
+        "0c98c2dddcda40bbba109d04c885d865",
+        "1ec65687195949cc81162ab54408b86c",
+        "3d24cd2e0e2c46109258584e9cf47537",
+        "650f1e9d2c904beebd88374ebf295f03",
+        "89ad9c099d1246e3b5252d542532254d",
+        "a0d05044e9b64f0c8d305da692eaef78",
+        "c0416856e927455b829ab99fafeb8312",
+        "cc99162cfcff48b383cb6dece5f7773b",
+        "ccb5251173dc4f8ba6c01c7b6f3281d4",
+        "d4d28d9b2adc4980878201b95a46ec88",
+        "e5e0d815b0364fd1b19a9bdb3659363d",
+        "f7e7ee740bdd4601a7c03c3c14aff9e0",
+        "f95988725fc14c819b44cae534284db1"
+      ],
+      "referencias": [
+        "650f1e9d2c904beebd88374ebf295f03",
+        "89ad9c099d1246e3b5252d542532254d",
+        "ccb5251173dc4f8ba6c01c7b6f3281d4"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P11",
+      "viewport": "movil",
+      "dimensiones": {
+        "opciones": {
+          "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "device_scale_factor": 2.625,
+          "is_mobile": true,
+          "has_touch": true
+        },
+        "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+      },
+      "criterio": "CA11",
+      "inicio": "2026-11-29T18:59:36-03:00",
+      "fin": "2026-11-29T18:59:38-03:00",
+      "estado": "aprobada",
+      "esperado": "Contrato: ambas con errors y sin data útil.",
+      "observado": "Se cumplieron las 3 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como ana",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "consulta con 12 alias rechazada",
+          "esperado": "errors y sin datos",
+          "observado": "(200, [{'message': '12 aliases found. Allowed: 10'}])",
+          "ok": true
+        },
+        {
+          "criterio": "pedidosAdmin rechazado para el rol user",
+          "esperado": "errors y sin datos",
+          "observado": "(200, [{'message': 'Se requiere el rol admin', 'locations': [{'line': 1, 'column': 9}], 'path': ['pedidosAdmin']}])",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E158",
+        "RUN02-E159",
+        "RUN02-E160"
+      ],
+      "x_request_ids": [
+        "10eca5a0863f424d81674103db723b71",
+        "6b7f7491d8054debbf6f1f20548ef6b9",
+        "8122a4669dc847e3bde08db63e1a868b",
+        "a986d61f5a574a018bad129b841f627c",
+        "a9898c5336514315bcfee079bc3b78e6",
+        "c9c4cca4334749a487d6e832be91258f",
+        "e1cc37b2a43a49a0a41642e6369e8491"
+      ],
+      "referencias": [
+        "6b7f7491d8054debbf6f1f20548ef6b9",
+        "8122a4669dc847e3bde08db63e1a868b",
+        "c9c4cca4334749a487d6e832be91258f"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P12",
+      "viewport": "movil",
+      "dimensiones": {
+        "opciones": {
+          "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "device_scale_factor": 2.625,
+          "is_mobile": true,
+          "has_touch": true
+        },
+        "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+      },
+      "criterio": "CA12",
+      "inicio": "2026-11-29T18:59:38-03:00",
+      "fin": "2026-11-29T18:59:42-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: «Datos guardados.» y valores nuevos tras recargar y en la sesión nueva. Contrato: PUT /api/clients/me 200. Datos: fila de clients actualizada.",
+      "observado": "Se cumplieron las 8 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02mper",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "Mis datos cargado",
+          "esperado": "correo precargado",
+          "observado": "correo precargado",
+          "ok": true
+        },
+        {
+          "criterio": "«Datos guardados.»",
+          "esperado": "Datos guardados.",
+          "observado": "Datos guardados.",
+          "ok": true
+        },
+        {
+          "criterio": "persiste al recargar",
+          "esperado": "Ñuñoa",
+          "observado": "Ñuñoa",
+          "ok": true
+        },
+        {
+          "criterio": "sesión iniciada como r02mper",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "Mis datos cargado",
+          "esperado": "correo precargado",
+          "observado": "correo precargado",
+          "ok": true
+        },
+        {
+          "criterio": "persiste en una sesión nueva",
+          "esperado": "{'pTelefono': '+56977776666', 'pDireccion': 'Los Aromos 45, depto 12', 'pComuna': 'Ñuñoa'}",
+          "observado": "{'pTelefono': '+56977776666', 'pDireccion': 'Los Aromos 45, depto 12', 'pComuna': 'Ñuñoa'}",
+          "ok": true
+        },
+        {
+          "criterio": "clients guarda los valores",
+          "esperado": "{'pTelefono': '+56977776666', 'pDireccion': 'Los Aromos 45, depto 12', 'pComuna': 'Ñuñoa'}",
+          "observado": "{'pTelefono': '+56977776666', 'pDireccion': 'Los Aromos 45, depto 12', 'pComuna': 'Ñuñoa'}",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E161",
+        "RUN02-E162",
+        "RUN02-E163",
+        "RUN02-E164",
+        "RUN02-E165",
+        "RUN02-E166"
+      ],
+      "x_request_ids": [
+        "04e3ad19cf704db59b8685ca31edffd6",
+        "3654000a1f7648968abda25386db5652",
+        "3c32f5a707c84a16ab119c1aa4322a1e",
+        "43abafd111274250a3620b2d9a73833c",
+        "79f9345719c04feaa262a8b36b49e85e",
+        "8369a5b82e3c4305854edd5c9f07d35b",
+        "86a89420fe4142119f9e85ca1096a10a",
+        "995112d9ea654aea9c9f970f83ab3d0f",
+        "9ea5cb51a5c24283ae62324d3b20a963",
+        "ba0eb08ec78d4eb6a30f1dd3d57432d7",
+        "d8b8a5bff80b49978bbeeec3d6cc9fed",
+        "d9d4e5d9a9a7466d8b78881a0ac83069",
+        "e44bd286241749fc9c1216d806ebff6e",
+        "f92624d954f24adc8899669ca4299ecc",
+        "fce878489a5747f3b88003ec06ef2520"
+      ],
+      "referencias": [
+        "79f9345719c04feaa262a8b36b49e85e",
+        "995112d9ea654aea9c9f970f83ab3d0f",
+        "9ea5cb51a5c24283ae62324d3b20a963",
+        "e44bd286241749fc9c1216d806ebff6e"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P13",
+      "viewport": "movil",
+      "dimensiones": {
+        "opciones": {
+          "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "device_scale_factor": 2.625,
+          "is_mobile": true,
+          "has_touch": true
+        },
+        "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+      },
+      "criterio": "CA13",
+      "inicio": "2026-11-29T18:59:42-03:00",
+      "fin": "2026-11-29T18:59:44-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: mensaje de correo en uso. Contrato: 409. Datos: fila del usuario de prueba sin cambios.",
+      "observado": "Se cumplieron las 6 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02mper",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "Mis datos cargado",
+          "esperado": "correo precargado",
+          "observado": "correo precargado",
+          "ok": true
+        },
+        {
+          "criterio": "mensaje de error",
+          "esperado": "mensaje distinto de «Datos guardados.»",
+          "observado": "mensaje distinto de «Datos guardados.»",
+          "ok": true
+        },
+        {
+          "criterio": "PUT /api/clients/me responde 409",
+          "esperado": "409",
+          "observado": "409",
+          "ok": true
+        },
+        {
+          "criterio": "mensaje comprensible",
+          "esperado": "menciona el correo",
+          "observado": "Ese correo ya está registrado",
+          "ok": true
+        },
+        {
+          "criterio": "perfil sin cambios",
+          "esperado": "{'nombre': 'Cliente r02mper', 'email': 'r02mper@example.com', 'telefono': '+56977776666', 'direccion': 'Los Aromos 45, depto 12', 'comuna': 'Ñuñoa'}",
+          "observado": "{'nombre': 'Cliente r02mper', 'email': 'r02mper@example.com', 'telefono': '+56977776666', 'direccion': 'Los Aromos 45, depto 12', 'comuna': 'Ñuñoa'}",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E167",
+        "RUN02-E168",
+        "RUN02-E169",
+        "RUN02-E170",
+        "RUN02-E171"
+      ],
+      "x_request_ids": [
+        "2cc8c70c77d1456ca9abea398a10a6b1",
+        "2f1aa15ffdb14c749974183a18daf053",
+        "7c2927b15738475c9cbab1848845a1d3",
+        "7c51e0ed0b59445c881ef1581beaa144",
+        "c497c2918a4e4f7bbe90777fa9a047e4",
+        "f566764f13664d408bb86e05c2791e60"
+      ],
+      "referencias": [
+        "2f1aa15ffdb14c749974183a18daf053",
+        "c497c2918a4e4f7bbe90777fa9a047e4"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P14",
+      "viewport": "movil",
+      "dimensiones": {
+        "opciones": {
+          "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "device_scale_factor": 2.625,
+          "is_mobile": true,
+          "has_touch": true
+        },
+        "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+      },
+      "criterio": "CA14",
+      "inicio": "2026-11-29T18:59:44-03:00",
+      "fin": "2026-11-29T18:59:49-03:00",
+      "estado": "fallida",
+      "esperado": "Interfaz: pide iniciar sesión. Contrato: 401. Datos: teléfono sin cambios.",
+      "observado": "la cuenta pide iniciar sesión: esperado formulario de inicio de sesión visible, observado formulario visible=False; mensaje='Sesión requerida'",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02mper",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "Mis datos cargado",
+          "esperado": "correo precargado",
+          "observado": "correo precargado",
+          "ok": true
+        },
+        {
+          "criterio": "PUT /api/clients/me responde 401",
+          "esperado": "401",
+          "observado": "401",
+          "ok": true
+        },
+        {
+          "criterio": "la cuenta pide iniciar sesión",
+          "esperado": "formulario de inicio de sesión visible",
+          "observado": "formulario visible=False; mensaje='Sesión requerida'",
+          "ok": false
+        },
+        {
+          "criterio": "datos sin cambios",
+          "esperado": "{'nombre': 'Cliente r02mper', 'email': 'r02mper@example.com', 'telefono': '+56977776666', 'direccion': 'Los Aromos 45, depto 12', 'comuna': 'Ñuñoa'}",
+          "observado": "{'nombre': 'Cliente r02mper', 'email': 'r02mper@example.com', 'telefono': '+56977776666', 'direccion': 'Los Aromos 45, depto 12', 'comuna': 'Ñuñoa'}",
+          "ok": true
+        },
+        {
+          "criterio": "sin sesión se pide iniciar sesión",
+          "esperado": "#loginSection visible",
+          "observado": "#loginSection visible",
+          "ok": true
+        },
+        {
+          "criterio": "GET /api/clients/me sin sesión: 401",
+          "esperado": "401",
+          "observado": "401",
+          "ok": true
+        }
+      ],
+      "notas": [
+        "preparación del fallo: sesiones del usuario vencidas en la base (expira = 0)"
+      ],
+      "evidencias": [
+        "RUN02-E172",
+        "RUN02-E173",
+        "RUN02-E174",
+        "RUN02-E175",
+        "RUN02-E176",
+        "RUN02-E177"
+      ],
+      "x_request_ids": [
+        "18e56466c02c46c39424e050d0d517a5",
+        "28dc55703aac44838cff572fa3d860bb",
+        "42be41a57cea470bbf6ec71e3e5f116e",
+        "a710d0f008854e22b3e119457e3ad830",
+        "b24c044d693b4b30a66692ee3630e8cd",
+        "b3d080e4153f4e5da5d3ff82c53981f7",
+        "c039edb80d8542c89fb57e6057c3c675",
+        "e00599d65f7d409f83b5d8cf251fdd93",
+        "f0b31a31457f4f85817e48a5c72bd076"
+      ],
+      "referencias": [
+        "28dc55703aac44838cff572fa3d860bb",
+        "42be41a57cea470bbf6ec71e3e5f116e",
+        "f0b31a31457f4f85817e48a5c72bd076"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P15",
+      "viewport": "movil",
+      "dimensiones": {
+        "opciones": {
+          "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "device_scale_factor": 2.625,
+          "is_mobile": true,
+          "has_touch": true
+        },
+        "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+      },
+      "criterio": "CA15",
+      "inicio": "2026-11-29T18:59:49-03:00",
+      "fin": "2026-11-29T18:59:51-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: sin secciones de admin. Contrato: 403. Datos: 1003 sin cambios.",
+      "observado": "Se cumplieron las 5 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como ana",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "sin secciones de administración",
+          "esperado": "ocultas",
+          "observado": "ocultas",
+          "ok": true
+        },
+        {
+          "criterio": "GET /api/admin/orders: 403",
+          "esperado": "403",
+          "observado": "403",
+          "ok": true
+        },
+        {
+          "criterio": "PATCH estado de 1003: 403",
+          "esperado": "403",
+          "observado": "403",
+          "ok": true
+        },
+        {
+          "criterio": "1003 sin cambios",
+          "esperado": "[{'estado': 'pendiente_pago', 'actualizado': '2026-11-29 21:57:54'}]",
+          "observado": "[{'estado': 'pendiente_pago', 'actualizado': '2026-11-29 21:57:54'}]",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E178",
+        "RUN02-E179",
+        "RUN02-E180",
+        "RUN02-E181",
+        "RUN02-E182"
+      ],
+      "x_request_ids": [
+        "18edd6e719fe416685364d8473749ec4",
+        "4f0643588e0545e781672cb56fc09b03",
+        "7fd074096c03479487e6c2fbf9c2d88c",
+        "8fd136de196d47c9a713935c6f3391b4",
+        "904932e5dcc94a859f84767cbe841606",
+        "d9de2fe66eb348be8ca25bda8df25d6a",
+        "e7bced23566748668dd7d9287cf0c30f"
+      ],
+      "referencias": [
+        "18edd6e719fe416685364d8473749ec4",
+        "7fd074096c03479487e6c2fbf9c2d88c",
+        "8fd136de196d47c9a713935c6f3391b4"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P16",
+      "viewport": "movil",
+      "dimensiones": {
+        "opciones": {
+          "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "device_scale_factor": 2.625,
+          "is_mobile": true,
+          "has_touch": true
+        },
+        "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+      },
+      "criterio": "CA16",
+      "inicio": "2026-11-29T18:59:51-03:00",
+      "fin": "2026-11-29T18:59:55-03:00",
+      "estado": "aprobada",
+      "esperado": "Interfaz: mensaje comprensible y el valor escrito se conserva; luego «Datos guardados.». Contrato: 503 y luego 200.",
+      "observado": "Se cumplieron las 8 verificaciones.",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como r02mper",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "Mis datos cargado",
+          "esperado": "correo precargado",
+          "observado": "correo precargado",
+          "ok": true
+        },
+        {
+          "criterio": "mensaje de error",
+          "esperado": "mensaje visible",
+          "observado": "mensaje visible",
+          "ok": true
+        },
+        {
+          "criterio": "PUT /api/clients/me responde 503",
+          "esperado": "503",
+          "observado": "503",
+          "ok": true
+        },
+        {
+          "criterio": "mensaje comprensible",
+          "esperado": "explica que no se pudo guardar",
+          "observado": "El servicio clients no está disponible",
+          "ok": true
+        },
+        {
+          "criterio": "lo escrito se conserva",
+          "esperado": "+56955554444",
+          "observado": "+56955554444",
+          "ok": true
+        },
+        {
+          "criterio": "guardar funciona al volver clients",
+          "esperado": "Datos guardados.",
+          "observado": "Datos guardados.",
+          "ok": true
+        },
+        {
+          "criterio": "clients guarda el teléfono",
+          "esperado": "+56955554444",
+          "observado": "+56955554444",
+          "ok": true
+        }
+      ],
+      "notas": [
+        "2026-11-29T18:59:52-03:00 preparación del fallo: clients detenido",
+        "2026-11-29T18:59:54-03:00 clients levantado de nuevo"
+      ],
+      "evidencias": [
+        "RUN02-E183",
+        "RUN02-E184",
+        "RUN02-E185",
+        "RUN02-E186",
+        "RUN02-E187",
+        "RUN02-E188"
+      ],
+      "x_request_ids": [
+        "1528ef7577fc450f8422c98baf2b9cd3",
+        "26f51117756040709b238df4bfd4351f",
+        "56f8198a75ff4ffcb3090e497af05f95",
+        "d54e9689a8ac4f15ab0c68ead6dc8a2f",
+        "e6ee8353a497444a940edfd90323de13",
+        "ea491898a54f4dd59b083b5b8cf35d4f",
+        "f2ea894bdede485bad8ab7b8aa0d8441"
+      ],
+      "referencias": [
+        "26f51117756040709b238df4bfd4351f",
+        "56f8198a75ff4ffcb3090e497af05f95",
+        "e6ee8353a497444a940edfd90323de13"
+      ],
+      "motivo": ""
+    },
+    {
+      "prueba": "P17",
+      "viewport": "movil",
+      "dimensiones": {
+        "opciones": {
+          "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "device_scale_factor": 2.625,
+          "is_mobile": true,
+          "has_touch": true
+        },
+        "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+      },
+      "criterio": "CA17",
+      "inicio": "2026-11-29T18:59:55-03:00",
+      "fin": "2026-11-29T19:00:04-03:00",
+      "estado": "fallida",
+      "esperado": "Ancho del documento ≤ ancho del viewport y acción principal visible en cada pantalla, en ambos viewports.",
+      "observado": "Mi cuenta: pedidos y datos: sin desplazamiento horizontal de la página: esperado ancho del documento <= 412 px, observado 654 px",
+      "verificaciones": [
+        {
+          "criterio": "sesión iniciada como ana",
+          "esperado": "Mi cuenta muestra el usuario",
+          "observado": "Mi cuenta muestra el usuario",
+          "ok": true
+        },
+        {
+          "criterio": "Inicio: sin desplazamiento horizontal de la página",
+          "esperado": "ancho del documento <= 412 px",
+          "observado": "412 px",
+          "ok": true
+        },
+        {
+          "criterio": "Catálogo: sin desplazamiento horizontal de la página",
+          "esperado": "ancho del documento <= 412 px",
+          "observado": "412 px",
+          "ok": true
+        },
+        {
+          "criterio": "Catálogo: acción principal visible y usable",
+          "esperado": "#productGrid button[data-add-id]",
+          "observado": "visible",
+          "ok": true
+        },
+        {
+          "criterio": "Detalle de producto: sin desplazamiento horizontal de la página",
+          "esperado": "ancho del documento <= 412 px",
+          "observado": "412 px",
+          "ok": true
+        },
+        {
+          "criterio": "Detalle de producto: acción principal visible y usable",
+          "esperado": "text=Agregar al carrito",
+          "observado": "visible",
+          "ok": true
+        },
+        {
+          "criterio": "Carrito con sesión: sin desplazamiento horizontal de la página",
+          "esperado": "ancho del documento <= 412 px",
+          "observado": "412 px",
+          "ok": true
+        },
+        {
+          "criterio": "Carrito con sesión: acción principal visible y usable",
+          "esperado": "#confirmarBtn",
+          "observado": "visible",
+          "ok": true
+        },
+        {
+          "criterio": "Mi cuenta: pedidos y datos: sin desplazamiento horizontal de la página",
+          "esperado": "ancho del documento <= 412 px",
+          "observado": "654 px",
+          "ok": false
+        },
+        {
+          "criterio": "Mi cuenta: pedidos y datos: acción principal visible y usable",
+          "esperado": "#ordersTable tbody tr",
+          "observado": "visible",
+          "ok": true
+        }
+      ],
+      "notas": [],
+      "evidencias": [
+        "RUN02-E189",
+        "RUN02-E190",
+        "RUN02-E191",
+        "RUN02-E192",
+        "RUN02-E193",
+        "RUN02-E194",
+        "RUN02-E195",
+        "RUN02-E196"
+      ],
+      "x_request_ids": [
+        "0b0a129b11364b089b1d052b38ee10ea",
+        "0bf4de21b080480799a744a87c27cc95",
+        "38320b0efa974dbaa5e898eacc41d2d6",
+        "447e93d1a96a45e5a6bb401a13cf1fdc",
+        "50daf69bc84b4a179a88f3394d2d4a37",
+        "625aa6717f7d4793b13ca7db424a219f",
+        "6c9df951e20d4eef92bb19b76dfae459",
+        "889c4d47dd9a4ad9a51d37887a7f3cd7",
+        "94ac02f776814b2983ab631172c981bf",
+        "a97eb54488ed42919aacecdd4262a68c",
+        "ac71c041fc4e4ae1a9dbebbd661ef0d3",
+        "adf085ef1648414bac44d9e4fdcca666",
+        "af2fe85d82bc48f3a77668c47297a21b",
+        "d075177b78204a4bb91137e3bdaec741",
+        "d3a43fad8ecb4c0db13b7e0794a2f447",
+        "d81cd0b464384a5dbffbd31c763f6d67",
+        "ede8298e533b4ffc91993c29d5c8ee9d",
+        "f3ad38023c804f8b97414bb303e371a0",
+        "fd1f5a4f90e248998636b8e4552aba65",
+        "ff3bf941477645ce9e68cc986336f2e5"
+      ],
+      "referencias": [
+        "94ac02f776814b2983ab631172c981bf"
+      ],
+      "motivo": ""
+    }
+  ]
+}

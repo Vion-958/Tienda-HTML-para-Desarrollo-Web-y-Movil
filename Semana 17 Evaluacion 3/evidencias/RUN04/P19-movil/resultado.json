@@ -1,0 +1,119 @@
+{
+  "prueba": "P19",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA20",
+  "inicio": "2026-11-29T19:22:36-03:00",
+  "fin": "2026-11-29T19:22:44-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: N° de solicitud al cliente; filas «Nueva» y luego «Respondida» para el admin. Datos: 2 filas en clients.solicitudes.",
+  "observado": "Se cumplieron las 8 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "cotización recibida",
+      "esperado": "«Recibimos tu solicitud N° …»",
+      "observado": "«Recibimos tu solicitud N° …»",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje recibido",
+      "esperado": "«Tu mensaje N° … llegó»",
+      "observado": "«Tu mensaje N° … llegó»",
+      "ok": true
+    },
+    {
+      "criterio": "ambas solicitudes quedan en clients",
+      "esperado": "cotizacion y contacto, nuevas",
+      "observado": "[('cotizacion', 'nueva'), ('contacto', 'nueva')]",
+      "ok": true
+    },
+    {
+      "criterio": "sesión iniciada como ernesto",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "el admin ve la cotización",
+      "esperado": "fila «Nueva»",
+      "observado": "fila «Nueva»",
+      "ok": true
+    },
+    {
+      "criterio": "el admin ve el mensaje de contacto",
+      "esperado": "fila visible",
+      "observado": "1",
+      "ok": true
+    },
+    {
+      "criterio": "marcada respondida",
+      "esperado": "Respondida",
+      "observado": "Respondida",
+      "ok": true
+    },
+    {
+      "criterio": "clients guarda «respondida»",
+      "esperado": "respondida",
+      "observado": "[{'estado': 'respondida'}]",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN04-E219",
+    "RUN04-E220",
+    "RUN04-E221",
+    "RUN04-E222",
+    "RUN04-E223",
+    "RUN04-E224",
+    "RUN04-E225"
+  ],
+  "x_request_ids": [
+    "0b55d6a54bb3422a8a0c70e527fbbf6f",
+    "0d2aabf44d6a44118873979db8a04b67",
+    "269396a62fcd4de59a89b42204bceb97",
+    "291a08dfb60b47308003af4e920eb6ce",
+    "3d7380014e8f482ca654c934958b0581",
+    "457c7eccf94d49f4b856d02aa2d652c0",
+    "47d54e4cecd84496b277d1181b9955cc",
+    "4897cd5da4b540e08e105ad7df6c556c",
+    "576d5aa40ca84ffc802d08ea4af5a80f",
+    "914098e970274f4c9b33d6cc5b6b39a7",
+    "975cb4c81ffc4d66b1ec05283fb381e4",
+    "a8452f002d2c45ecbcaedfd9bb3af812",
+    "bad78883dee8496cb63e2ab13b8d1e05",
+    "bd09f0283fc041ca9b850506ca0944cc",
+    "febbeddc16494bc2a1477686e3150b31"
+  ],
+  "referencias": [
+    "0d2aabf44d6a44118873979db8a04b67",
+    "3d7380014e8f482ca654c934958b0581",
+    "576d5aa40ca84ffc802d08ea4af5a80f",
+    "975cb4c81ffc4d66b1ec05283fb381e4",
+    "PAY-00F321B362E8",
+    "PAY-10B7E7BA63B8",
+    "PAY-16418B93589A",
+    "PAY-466C2D1EDC18",
+    "PAY-677B820B87DD",
+    "PAY-6BCAF69A0658",
+    "PAY-6D537AC68D0C",
+    "PAY-7EC5BD947FA5",
+    "PAY-93CF5DF6518D",
+    "PAY-AD0066A7F928",
+    "PAY-F7B1863CB910",
+    "bd09f0283fc041ca9b850506ca0944cc"
+  ],
+  "motivo": ""
+}

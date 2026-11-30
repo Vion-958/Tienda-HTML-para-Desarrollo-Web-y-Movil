@@ -1,0 +1,78 @@
+{
+  "prueba": "P05",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA05",
+  "inicio": "2026-11-29T18:55:50-03:00",
+  "fin": "2026-11-29T18:55:54-03:00",
+  "estado": "fallida",
+  "esperado": "Interfaz: mensaje de catálogo no disponible y ningún producto comprable mientras inventory está detenido; tras levantarlo, productos de la API. Contrato: GET /api/products 503 y luego 200.",
+  "observado": "la interfaz informa que el catálogo no está disponible: esperado mensaje de no disponible, observado Mostrando 6 de 15 producto(s); no hay productos comprables: esperado 0, observado 6 botones «Agregar» activos",
+  "verificaciones": [
+    {
+      "criterio": "el catálogo termina de cargar",
+      "esperado": "estado distinto de «Cargando…»",
+      "observado": "estado distinto de «Cargando…»",
+      "ok": true
+    },
+    {
+      "criterio": "GET /api/products informa la caída",
+      "esperado": "503",
+      "observado": "503",
+      "ok": true
+    },
+    {
+      "criterio": "la interfaz informa que el catálogo no está disponible",
+      "esperado": "mensaje de no disponible",
+      "observado": "Mostrando 6 de 15 producto(s)",
+      "ok": false
+    },
+    {
+      "criterio": "no hay productos comprables",
+      "esperado": "0",
+      "observado": "6 botones «Agregar» activos",
+      "ok": false
+    },
+    {
+      "criterio": "catálogo recuperado",
+      "esperado": "«Mostrando N de M producto(s)»",
+      "observado": "«Mostrando N de M producto(s)»",
+      "ok": true
+    },
+    {
+      "criterio": "GET /api/products vuelve a 200",
+      "esperado": "200",
+      "observado": "200",
+      "ok": true
+    }
+  ],
+  "notas": [
+    "2026-11-29T18:55:50-03:00 preparación del fallo: inventory detenido",
+    "2026-11-29T18:55:52-03:00 inventory levantado de nuevo"
+  ],
+  "evidencias": [
+    "RUN01-E028",
+    "RUN01-E029",
+    "RUN01-E030",
+    "RUN01-E031",
+    "RUN01-E032"
+  ],
+  "x_request_ids": [
+    "150a80431c2049f7b02a0fcf0a2b7449",
+    "6df383cab2a64e59a7ac4f5348241287",
+    "7f96eee9338e4be4b6500cc77df5d95e",
+    "cd1aa5d1fad74b0c9a5aa09e3a4046c0"
+  ],
+  "referencias": [
+    "cd1aa5d1fad74b0c9a5aa09e3a4046c0"
+  ],
+  "motivo": ""
+}

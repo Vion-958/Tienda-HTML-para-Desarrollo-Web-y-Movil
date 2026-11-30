@@ -1,0 +1,108 @@
+{
+  "prueba": "P19",
+  "viewport": "escritorio",
+  "dimensiones": {
+    "opciones": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      }
+    },
+    "descripcion": "Escritorio 1366×768"
+  },
+  "criterio": "CA20",
+  "inicio": "2026-11-29T19:24:03-03:00",
+  "fin": "2026-11-29T19:24:06-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: N° de solicitud al cliente; filas «Nueva» y luego «Respondida» para el admin. Datos: 2 filas en clients.solicitudes.",
+  "observado": "Se cumplieron las 8 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "cotización recibida",
+      "esperado": "«Recibimos tu solicitud N° …»",
+      "observado": "«Recibimos tu solicitud N° …»",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje recibido",
+      "esperado": "«Tu mensaje N° … llegó»",
+      "observado": "«Tu mensaje N° … llegó»",
+      "ok": true
+    },
+    {
+      "criterio": "ambas solicitudes quedan en clients",
+      "esperado": "cotizacion y contacto, nuevas",
+      "observado": "[('cotizacion', 'nueva'), ('contacto', 'nueva')]",
+      "ok": true
+    },
+    {
+      "criterio": "sesión iniciada como ernesto",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "el admin ve la cotización",
+      "esperado": "fila «Nueva»",
+      "observado": "fila «Nueva»",
+      "ok": true
+    },
+    {
+      "criterio": "el admin ve el mensaje de contacto",
+      "esperado": "fila visible",
+      "observado": "1",
+      "ok": true
+    },
+    {
+      "criterio": "marcada respondida",
+      "esperado": "Respondida",
+      "observado": "Respondida",
+      "ok": true
+    },
+    {
+      "criterio": "clients guarda «respondida»",
+      "esperado": "respondida",
+      "observado": "[{'estado': 'respondida'}]",
+      "ok": true
+    }
+  ],
+  "notas": [],
+  "evidencias": [
+    "RUN05-E099",
+    "RUN05-E100",
+    "RUN05-E101",
+    "RUN05-E102",
+    "RUN05-E103",
+    "RUN05-E104",
+    "RUN05-E105"
+  ],
+  "x_request_ids": [
+    "07ea8d21136f469d9a6ade8b33f193bc",
+    "3603c59872404e359bdcc3a6c2888386",
+    "4122e81f879b4e3696a8b5f9bc57e09e",
+    "4dd91e3893894908b01dcbf59616530e",
+    "60c0fe6dfd1f43aa95e03d7672eb8a6d",
+    "642f4af06b6e40be9abe160669ee5391",
+    "819e4797e08c4b86b52e0254cd2f9571",
+    "93e7338e37774de6b15df655a45d437f",
+    "b12dd6c77853474fbba01c35ad81553a",
+    "bf0071cbe90344bb90a981e9161035cd",
+    "c221bf9d0f8a42238607f36d93bee61e",
+    "c47b84eaa76943e08dfb309f7f170fcc",
+    "cf93bc9bae9b4ad79cf03fbf59007a58",
+    "d647b626da864b0daa997e6887700b0c"
+  ],
+  "referencias": [
+    "07ea8d21136f469d9a6ade8b33f193bc",
+    "3603c59872404e359bdcc3a6c2888386",
+    "4122e81f879b4e3696a8b5f9bc57e09e",
+    "4dd91e3893894908b01dcbf59616530e",
+    "819e4797e08c4b86b52e0254cd2f9571",
+    "PAY-33A1DEB36F56",
+    "PAY-46C3E890F72C",
+    "PAY-58F90E6E9405",
+    "PAY-BE5F5586B1FA",
+    "PAY-C989A0B8C0BC"
+  ],
+  "motivo": ""
+}

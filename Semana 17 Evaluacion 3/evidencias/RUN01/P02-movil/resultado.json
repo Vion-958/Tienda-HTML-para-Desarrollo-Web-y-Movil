@@ -1,0 +1,125 @@
+{
+  "prueba": "P02",
+  "viewport": "movil",
+  "dimensiones": {
+    "opciones": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Mobile Safari/537.36",
+      "viewport": {
+        "width": 412,
+        "height": 839
+      },
+      "device_scale_factor": 2.625,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "descripcion": "Móvil emulado Pixel 7 (412×839, DPR 2.625, táctil)"
+  },
+  "criterio": "CA02",
+  "inicio": "2026-11-29T18:56:49-03:00",
+  "fin": "2026-11-29T18:56:54-03:00",
+  "estado": "aprobada",
+  "esperado": "Interfaz: «No hay stock suficiente…» y carrito conservado. Contrato: POST /api/orders 409. Datos: sin pedido nuevo visible; stock igual al que dejó el otro cliente.",
+  "observado": "Se cumplieron las 10 verificaciones.",
+  "verificaciones": [
+    {
+      "criterio": "sesión iniciada como r01mcli",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "detalle de choco-4 cargado",
+      "esperado": "botón de cantidad visible",
+      "observado": "botón de cantidad visible",
+      "ok": true
+    },
+    {
+      "criterio": "sesión iniciada como r01motr",
+      "esperado": "Mi cuenta muestra el usuario",
+      "observado": "Mi cuenta muestra el usuario",
+      "ok": true
+    },
+    {
+      "criterio": "formulario de contacto visible",
+      "esperado": "#contactPanel visible",
+      "observado": "#contactPanel visible",
+      "ok": true
+    },
+    {
+      "criterio": "perfil precargado",
+      "esperado": "correo precargado desde clients",
+      "observado": "correo precargado desde clients",
+      "ok": true
+    },
+    {
+      "criterio": "mensaje de falta de stock",
+      "esperado": "«No hay stock suficiente…»",
+      "observado": "«No hay stock suficiente…»",
+      "ok": true
+    },
+    {
+      "criterio": "POST /api/orders responde 409",
+      "esperado": "409",
+      "observado": "409",
+      "ok": true
+    },
+    {
+      "criterio": "no se crea un pedido visible",
+      "esperado": "1",
+      "observado": "1",
+      "ok": true
+    },
+    {
+      "criterio": "stock sin cambios por el intento rechazado",
+      "esperado": "19",
+      "observado": "19",
+      "ok": true
+    },
+    {
+      "criterio": "el carrito se conserva",
+      "esperado": "choco-4 en el carrito",
+      "observado": "1",
+      "ok": true
+    }
+  ],
+  "notas": [
+    "carrito con 20 unidades de choco-4 (todo el stock disponible)",
+    "otro cliente creó el pedido 1014 (201) antes de la confirmación"
+  ],
+  "evidencias": [
+    "RUN01-E107",
+    "RUN01-E108",
+    "RUN01-E109",
+    "RUN01-E110",
+    "RUN01-E111"
+  ],
+  "x_request_ids": [
+    "0c7b3e72a9f848e183ca6b17b3f9eb0d",
+    "1fa1f4a6bb7f49b09933958d2afdbd7d",
+    "3158734ae8664bccacd14aabf1810c33",
+    "3bef883f8803466fa642ef9bda2fab7e",
+    "3d5c41c746ff48abbf87ae7347ea30b9",
+    "462a975e88f948d9a7fc184ca5d1f671",
+    "5478fe1c94394214b06005e35bf0d3e6",
+    "5fe6baf490bd4cf385707bbc3daca4e0",
+    "6472ea9c53564a56a9d0d69322f4111f",
+    "693bb02d6c914c288c1038668037ea35",
+    "72634fd120ba4cd79969f2448e2e47e4",
+    "7ec15fad417c46039cb6e2cae13d6bfd",
+    "8041bd523b1a4aa4bc04122efe0940c9",
+    "c4a2fcef76e24006b503a73846534f1a",
+    "ccd1c0dfb7d742e3852e01d93db6e809",
+    "d103d8215c3044fb8f8d830e72ad9bb6",
+    "dea8cde128a649d5abc4df2080865f71",
+    "e346a8f5e6c8457ca46e51b8df06f9f9",
+    "fc64276b1f064118bf2297d5997b02a9"
+  ],
+  "referencias": [
+    "3d5c41c746ff48abbf87ae7347ea30b9",
+    "462a975e88f948d9a7fc184ca5d1f671",
+    "693bb02d6c914c288c1038668037ea35",
+    "8041bd523b1a4aa4bc04122efe0940c9",
+    "fc64276b1f064118bf2297d5997b02a9"
+  ],
+  "motivo": ""
+}
